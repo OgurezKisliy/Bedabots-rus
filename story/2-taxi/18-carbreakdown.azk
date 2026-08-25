@@ -1,0 +1,199 @@
+[Narrator]
+|18_35_1>About halfway home, you notice a broken-down car on the side of the road.
+>An older, well-dressed chubby man looms over the open hood, trying to figure out what's wrong with his vehicle.
+>Wait a minute, you know this guy!
+>It's your boss!
+>Spotting an opportunity to make a name for yourself, you approach the scene, and offer to lend him a hand.
+>You've tinkered with a couple of cars back on the farm, maybe you can fix it!
+|18_35_2>He withdraws from the bonnet, the sunlight beaming off of his bald head almost blinding you.
+>The impromptu dazzling is followed up by his well-polished boots giving you a second dose of searing light.
+
+[TokoBoss]
+>I can't make heads or tails of this damn thing.
+>You think you can do better than me, boy?
+>Well then, give'er a go!
+>I'll be on standby to fiddle with the ignition.
+
+[Narrator]
+|18_35_3>The big guy gives you an appraising look-over.
+>You can't tell whether it's frustration or pure ungratefulness, but you don't get the feeling that he's very confident in your abilities...
+>Letting out a displeased sigh, he crawls back into the driver's seat of his car; if only to get off of his weary feet.
+|18_35_4>Taking your boss' place below the bonnet, you give the engine a quick, cursory glance.
+>Wow, this thing's pretty different from anything you've ever worked with before.
+>The engine block looks like something straight out of a science-fiction movie.
+>Your own confidence starts to plummet almost immediately.
+>You don't know how to fix one of these!
+>Keeping your cool, you go off of what little you [i]do[/i] know.
+>Let's start by checking the coolant level.
+|18_35_5>Looks pretty full, and it's not [i]too[/i] hot.
+>A little warm, sure, but nothing out of the ordinary.
+>You doubt this was an overheating issue.
+|18_35_6>But then, what could it be?
+>You try, but fail to locate the oil pan.
+>Maybe it uses some of that special lube that was applied to Shockitty's joints?
+>A sudden exclamation clues you in as to what's really happening here.
+
+[TokoBoss]
+>These damn electric cars!
+>I could have sworn I recharged this thing just last week!
+>...or was that last month?
+
+[Narrator]
+|18_35_7>Oh!
+>Well, that explains a thing or two.
+>You've never really worked with an electric car before.
+>From the sound of it, maybe it's just out of battery power?
+|18_35_8>Wait a minute...
+>Your eyes dart between your Bedabot and what you presume to be the vehicle's empty battery.
+>An idea starts to form in your head, rusty gears slowly turning.
+>Maybe, just maybe, you can get Shockitty to recharge the battery?
+|18_35_9>She seems willing enough to give it a try!
+|18_35_10>You lift Shock off of the ground, and gently place her on top of the bumper, so she can more easily reach the forward-mounted battery.
+>She takes a few moments to inspect the hardware she's working with, simultaneously taking off her insulating finger-covers.
+|18_35_11>Finding a series of emergency charging slots, she slides one conductive set of metal digits inside.
+>Her other hand, she uses to hook into the auxiliary jump-start terminal posts.
+|18_35_12>Plugged in and ready to go, your insecure companion glances back at you for one final inkling of affirmation.
+|18_35_13>You give her an encouraging nod.
+>She's got this!
+>You're sure of it.
+|18_35_14>Her confidence boosted, your Bedabot turns her attention towards the engine anew.
+>She closes her digital eyes, fully concentrating on the task at hand.
+|18_35_15>Energy rapidly shifts about her tiny frame, arm-capacitors drawing power away from the rest of her body!
+>You can almost see the flow of current moving about, tiny crackles of electric potential driving voltage into her hands.
+>Once she's finished re-distributing her stored charge, the transfer commences in earnest.
+|18_35_16>Sparks violently arc off of the jump-start prongs.
+>Shockitty's closed eyes contort into a frown, letting out tiny grunts and huffs and puffs, clearly struggling and straining to meet the big battery's demands.
+|18_35_17>Still, she soldiers on.
+>It doesn't take long for the passage of electricity to stabilize.
+>The car's charge meter slowly starts to budge!
+|18_35_18>As seconds go by, you watch it reach the 5% mark...
+|18_35_19>...and then the 10% mark...
+|18_35_20>...and then the 15% mark, and then...
+>...it suddenly stops moving.
+>Confused, you glance back over to your Bedabot.
+|18_35_21>Shockitty is visibly dazed and drained, only barely able to keep her footing on the bumper.
+>Her finger-prongs are sizzling hot, ear-mounted cooling intakes glowing an ominous, orangy-red.
+|18_35_22>Oh no!
+>She's overexerting herself!
+>Right as you're about to intervene, her shaky legs give out from underneath her.
+|18_35_23>She falls backwards, right into your arms, on the verge of unconsciousness.
+>Then, right on cue, all of her hard work is met with blissful validation.
+|18_35_24>Your boss turns the key in the ignition, and the electrical engine humms to life.
+
+[TokoBoss]
+>Well, damn!
+>You actually managed to fix it!
+>Good job, lad!
+>C'mere, lemme give you a little somethin' for your trouble!
+
+[Narrator]
+>Ignoring your superior, your top priority is to ensure that Shockitty is okay.
+>She looks a little [i]out of it[/i].
+>Must have pushed herself too hard, trying to make her owner look good in front of his boss...
+|18_35_25>After softly cradling her for a little while longer, her digital eyes slowly open once more.
+>Concerned, you ask if she's okay.
+>You get a weak nod in return, though that hardly suffices to dispel your worries.
+>She didn't hurt herself, did she?
+>A quiet, cat-like [color=#d3565b][i]nyo[/i][/color] is all you get in return.
+>You breathe a sigh of relief, your mind at least a little bit put at ease.
+|18_35_26>Grabbing your Bedabot's insulating gloves off of the side of the hood, you slam it shut with a single hand.
+>Spotting a nearby bench, you set Shockitty down on it, leaving her to recover while you talk to your boss.
+>Only now that you've taken care of your most precious friend, do you have time to lend him your ear.
+|18_35_27>Leaning onto the open driver-side window, with a remotely proud look on your face, you hear him out.
+
+[TokoBoss]
+>I'll be honest, I didn't actually expect you'd be able to fix it.
+
+[Narrator]
+>Well, at least he's blunt about his tampered expectations.
+>You can sort of respect that, in a way.
+
+[TokoBoss]
+>People walking around with Bedabots by their side tend to be snooty pricks, not car mechanics.
+|18_35_28>Still, you did well!
+>Say, you're that intern I onboarded last week, aren't you?
+>Colo-nay, or something, right?
+
+[Narrator]
+>He...
+>He doesn't even recognize you...
+>After all of the hard work you've been putting in at the office...
+>After going out of your way to fix his broken-down car...
+>...he doesn't even know your name.
+>Swallowing your pride, putting on your best fake smile, you laboriously correct him.
+>Your last name is [b]Kone[/b].
+
+[TokoBoss]
+|18_35_29>Oh, yeah!
+>Kone.
+>Whatever.
+|18_35_30>Look, kid, I'm gonna be honest with you here.
+>This job you're working?
+>It's a dead end.
+>Truth be told?
+>These office internships are handed out as [b]punishments[/b].
+>They grind you down and work you to the bone, leaving you dead-tired for little pay to boot.
+>They're meant to drive people to quit.
+>Heck, most interns end up leaving the city after just a day or two.
+>Whoever assigned you this job, they really [b]hate[/b] your guts.
+
+[Narrator]
+>Well, yeah.
+>There's no denying that.
+>If you ever get your hands on that bitch of a Bedabot, you're gonna-
+>-but anyway, why's he telling you all of this?
+>It's not like you can just ask for a different job or anything.
+
+[TokoBoss]
+|18_35_31>That's where you're wrong, kiddo.
+
+[Narrator]
+>Before you can ask for an explanation, your boss reaches over to the passenger-side glove compartment.
+>Retrieving what appears to be a document of some sorts, he hands the envelope over to you.
+|18_35_32>Bewildered, you open up the wax-seal-stamped form, though before you have a chance to start reading, your boss explains.
+
+[TokoBoss]
+>That right there is a letter of recommendation.
+>Consider it a promotion, of sorts.
+>As of right now, you are no longer employed by Toko Data Incorporated.
+>You take that form, and you bring it right back to the Azuki Recruitment Bureau.
+>They'll have to find you something more dignified than fetching coffee for desk-jockeys!
+>Tell'em I said you deserve better than that.
+
+[Narrator]
+>Your eyes briefly scan the contents of the official-looking record.
+>As far as you can tell, he isn't playing a prank on you.
+>This stuff looks legit.
+>Only now does reality slowly begin to settle in.
+>You're finally getting a promotion!
+>Overcome by joy, you let out a flabbergasted chuckle!
+>You stammer out a thank you, receiving a slick wink in return.
+
+[TokoBoss]
+|18_35_33>Ah, don't mention it, kid.
+>Truth be told, if you hadn't quit by next week, I was gonna fire you myself.
+|18_35_34>Y'see, I've got this deadbeat brat of a cousin living in the slums.
+>He thinks working's for [i]losers[/i].
+>That no-good punk's been mooching off of my money for way too long!
+>His turn to get put through the wringer, if you catch my drift.
+
+[Narrator]
+>Well then, you're glad you managed to catch your boss [i]before[/i] you got fired.
+>You jokingly tell him to go easy on his cousin.
+
+[TokoBoss]
+>That lazy gangster deserves what's comin' to 'em!
+|18_35_35>But anyway, kid, I've gotta get going.
+>Can't leave the missus waiting for too long, or she'll think I'm seeing another woman.
+>You've heard her nag on the phone, eh?
+>You know what she's like.
+>If you ever need a quick dime, stop on by the office!
+>Always room for a spirited young lad with a Bedabot of his own.
+>Well, if you don't mind running around all day, that is!
+
+[Narrator]
+>With those words and a hearty chuckle, your [i]former[/i] boss revs the engine of his car.
+|18_35_36>You step away from the driver's seat window, and watch him drive off with a perplexed look on your face.
+>Did you really just get promoted?
+>Just like that?
+

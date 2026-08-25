@@ -1,0 +1,89 @@
+[Narrator]
+|34_1>Together with Shockitty,
+ you arrive at the street adjacent to your previous workplace.
+ The weather's a bit better this time around, though the skies are still overcast.
+|34_2>Just like yesterday, Rivet is having a smoke while waiting for you.
+|34_3>When she turns to face you, her eyes briefly flash with some newfound respect.
+|34_4>Then, she notices you holding hands with Shockitty.
+
+[Taxi]
+|34_5>Haaa?┌
+ What's with the stray cat?
+|34_6>Actually, don't answer that.
+ Just get in the damn car.
+|34_8>Let me guess,
+ another [i]friend[/i] you just so happened to meet on the way over here?
+
+[Narrator]
+|34_9>Well, no. Shockitty is yours.
+ She wanted to come along with.
+ You hope that's okay?
+[Taxi]
+|34_10>...Haa-┳
+ 
+ [Narrator]
+|34_11>Rivet's jaded eyes slowly drift from Shockitty to you,
+ then back to her, and back to you again.
+
+[Taxi]
+|34_12>You, a farmboy...
+ ...own a Bedabot?
+
+[Narrator]
+|34_13>Yeah!
+ You are the proud owner of a SH0CK/K1TTY model.
+ Though you like to call her Shockitty.
+|34_14>Rivet falls silent yet again, idly eyeing you up and down.
+
+[Taxi]
+|34_15>%FNAME%, why are you working for Takushi Cab Corp.?
+
+[Narrator]
+|34_16>Huh?
+ What does she mean?
+
+[Taxi]
+|34_17>You have your own personal Bedabot.
+ Why are you an assistant taxi driver?
+
+[Narrator]
+|34_18>Oh. Oh! Yeah, you can see why she's confused.
+ Still, it's kind of a long story.
+ Not one you're particularly keen on sharing right now.
+|34_19>Hey, look!
+ It's your former boss, Mr. Bosu!
+ And he's accompanied by an elderly lady.
+
+[TokoBoss]
+|34_20>Alright, alright, here's your cab, ma.
+ You stay safe, now.
+ I'll come pick you up after work, okay?
+
+[TokoMomUnknown] ## Granny Bosu
+|34_21>Yes, yes, dearie.
+ Do bring your cousin a present, won't you?
+
+[TokoBoss]
+|34_22>A gift?!
+ For that lousy, no-good, deadbeat son of a-
+
+[TokoMomUnknown]
+|34_23>[b]Yatsuro Bosu![/b]
+ You will [b]not[/b] speak ill of your family!
+ One more word out of your mouth, and I'll have to teach you some respect, young man!
+
+[TokoBoss]
+|34_24>Alright, ma. ┠
+ I-I'll get him something, just settle down. ┠┠
+ Now go on, get in the cab. Don't leave the nice people waiting.
+
+[Narrator]
+|34_25>Without even sparing you a glance,
+ your former boss corrals his mother into the back seat.
+ As quickly as he came, he absconds the scene once more.
+
+[TokoMomUnknown]
+|34_26>Hello, dearies. One-way trip to sector W, please.
+ The Watery Willow, to be precise.
+ I'm going to visit my grandson!
+

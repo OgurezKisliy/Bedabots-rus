@@ -1,0 +1,57 @@
+[Narrator]
+|40_1>You crack open the door to Rivet's hospital room just a tiny little bit,
+ to see if she's asleep.
+|40_2>She's not.
+>She looks like shit.
+
+[Taxi]
+|40_4>...%FNAME%?
+
+[Narrator]
+>Her voice is faint and soft, raspy and strained.
+ Prompted to action, you slowly step into the room.
+>Yeah, it's you.
+ You brought her a little gift...
+|40_7>Reaching into your coat-pocket, you produce a tiny air freshener,
+ just like the ones she likes to hang in her car.
+|40_8>You attach it to the IV-stand, the smell of pinecones combating
+ the oppressive odour of anti-septic and anti-biotics.
+
+[Taxi]
+|40_9>...thanks.
+
+[Narrator]
+|40_10>That singular word is laden with far too many emotions for you to process right now.
+ She clearly isn't just referring to the cheap gift-store present.
+ The fact that you kind of saved her life goes completely unspoken.
+|40_11>Instead, you just say that she's welcome.
+ And you have another surprise for her.
+|40_12>Reaching into your other coat pocket, you retrieve Rivet's car keys,
+ and move to place them atop her nightstand.
+
+[Taxi]
+|40_13>Keep-
+|40_14>-...!
+|40_15>...keep them.
+
+[Narrator]
+|40_16>While you don't quite feel like you've [i]earned[/i] this honor,
+ it clearly means a lot to her.
+|40_17>You don't have the heart to object to such a meaningful gesture.
+ Thanking Rivet, you tuck the car keys away again.
+|40_18>Just then, the nurse walks into the room.
+
+[HospitalNurse]
+|40_19>Visiting hours are officially over, mister Kone.
+ Miss DR1V3 here needs her rest.
+
+[Narrator]
+|hideNurse>That she does.
+|hideRivet>You bid your farewell to Rivet,
+ before getting escorted out of the intensive care ward.
+|40_20>Your thoughts numbed with dozens of conflicting emotions, 
+ you empty-mindedly head right back to the taxi.
+|40_21>You slip into the driver's seat,
+ and with Shockitty next to you,
+ you head on back to the Jade Dragon.
+

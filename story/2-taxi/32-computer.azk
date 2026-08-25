@@ -1,0 +1,52 @@
+[Narrator]
+|start>Arriving back home,
+ expecting Shockitty to still be on the couch,
+ you quietly enter your apartment.
+|shocked>You are shocked to find that she's wide awake and seated upright;
+ no longer on the couch!
+|beckoning>Your companion is still plugged in to the charger,
+ looking a lot more lively than she was this morning.
+ She quietly beckons you over, gesturing towards the laptop.
+
+[Shockitty]
+|thinking>It made a noise...
+
+[Narrator]
+|reassuring>Your laptop probably beeped when you received details about tomorrow's job.
+ You tell your Bedabot that everything's okay,
+ though your comforting doesn't seem to quell her concern.
+
+[Shockitty]
+|looking>...says you're going to the slums?
+
+[Narrator]
+|thinkingHarder>Huh?
+ Well, look at that.
+ So it does.
+|droplet>Sector W?
+ That's a bad part of town alright.
+
+[Shockitty]
+|scared>Scary...
+
+[Narrator]
+|talking>You reassure her that there's nothing to worry about.
+ You'll just be dropping off the customer, and be back before dinner.
+ Heck, you might not even be the one driving.
+|tilde>Really, there's no cause for concern.
+|dotdotdot>Despite your best efforts to cheer her up,
+ Shockitty does not look convinced.
+|pickup>In a final bid to ease her anxiety,
+ you tell her that you'll be sleeping together on the couch tonight.
+ If nothing else, at least that'll keep any bad dreams at bay.
+|couch>Not as comfortable as your bed, but it'll do.
+ Especially if it means keeping your beloved Bedabot free of nightmares.
+|couchDots>Wait, do robots even dream?
+|determined>You don't really know, but that's not a risk you're willing to take.
+|couchTilde>As the lights slowly dim, you wish her a good night.
+ Shockitty, still a lil' low on energy, falls asleep all-too-soon.
+|sigh>Only once she's firmly snoozing,
+ do you allow yourself to doze off as well.
+ You had a pretty eventful first day of taxi-work.
+|sleeping>Let's hope tomorrow will be a bit more relaxed.
+

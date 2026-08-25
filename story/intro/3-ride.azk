@@ -1,0 +1,87 @@
+[Narrator]
+|3_15_1>Your ride into the city is a bumpy one.
+>The jaded Bedabot driving your taxi is clearly not used to traversing country-side roads.
+|3_15_2>She's barely tall enough to peer over the dashboard of the futuristic-looking car.
+>Still, her skillful driving inspires confidence.
+|3_15_3>Every turn is made with impeccable, mechanical precision.
+>Dirt paths soon turn into paved streets, which merge into local motorways.
+>Before long, you're cruising down the highway, headed straight for the city.
+>The second leg of your journey is far more tranquil than the first.
+>The Bedabot at the wheel seems a lot more comfortable amidst the rising volume of traffic.
+|3_15_4>She effortlessly weaves through the gaps between cars, a far more competent driver than any human you've ever met.
+>Then again, you're no expert on cars.
+>You've helped your neighbour fix his pick-up truck a few times, but the only vehicle you've ever piloted yourself is your father's old tractor.
+>You almost wrecked it, that one time the lifting arm got caught on a tree.
+>Dad really let you have it for that one.
+>He was [b]livid[/b]!
+>M0MM3 had to intervene to calm him down.
+>In a weird way, you're going to miss the farm life.
+>But, hey, you owe it to yourself to chase your life-long dream.
+>If things really don't end up panning out, you can always go back there.
+
+|3_16_1>Traffic clears up a little as you reach the outskirts of the city itself.
+>Mintai's streets are world-famous for being devoid of congestion.
+>During your final year at school, you wrote a brief paper on the matter.
+|3_16_2>Due to the ingenious way the city is built, just about everything anyone could ever need is always within walking distance, no matter where you are.
+>Despite being heavily invested in the car manufacturing industry, Azuki Corporation actively encourages its employees to stay in shape.
+>Huh.
+>Come to think of it, that sounds eerily similar to your dad making you walk to school every day.
+>At least you're well-prepared for that aspect of city life.
+
+>The closer you creep to your destination, the taller the high-rise buildings on either side of the street seem to grow.
+>The same spires that endlessly beckoned and tempted you when you were a kid.
+>They look every bit as impressive up-close.
+>You must be cutting straight through the center of the city!
+|3_16_3>Indeed, your eyes open wide in amazement, as the taxi drives by the very headquarters of Azuki Corporation!
+>Gold-veined black-marble steps lead up to a massive, luxurious skyscraper.
+>This is the beating heart of Mintai, where the technologies of the future are being shaped.
+>Only a select few of the wealthiest people in the world have ever seen the exclusive top floor of this quantum-age megacomplex.
+>Even the lower levels carry with them a grandeur and prestige that simply isn't found anywhere else in the world.
+>Your hope is that, one day, when you've truly [i]made it[/i], you'll have your very own office in here.
+>Heck, who knows, maybe you'll even make it to the top?
+
+>Sightseeing loosens your lips.
+>When your taxi comes to a halt at yet another red light, you decide to ask your driver a few questions.
+>You haven't really spoken a word since you boarded the vehicle, lost in thought for most of the journey.
+>To change that, you ask her if she's got any pointers for someone new to the city.
+>Y'know, any local customs you should be aware of, or any hotspots you should check out.
+>For the first time since you departed, the Bedabot turns her head to face you, an unamused look on her face.
+
+[TaxiUnknown]
+>I've got one solid piece of advice for you.
+>Whatever you do...
+|3_16_4>...don't become a taxi driver.
+
+[Narrator]
+>A small smile creeps onto the robot's face, as she turns her attention back towards the road.
+>Revving the engine serves to conceal a slight chuckle.
+>You end up feeling like you're at the butt of a joke that you don't quite understand.
+>At the same time, you reckon that's about the most useful hint you'll be getting out of her.
+>Well, it's not like you were planning on starting your own taxi business any time soon.
+>You awkwardly thank the Bedabot for the advice.
+
+[TaxiUnknown]
+>Don't mention it.
+>Next one'll cost'ya.
+
+[Narrator]
+|3_17_1>Not too long after that remark, the car pulls into a temporary parking space.
+>This is it.
+>You've arrived.
+>Apartment block Delta, class J.
+>The only place in a quarter-mile radius that has a vacancy for you to fill.
+>You step out of the taxi, and take a deep breath.
+>Heh.
+>Technology never ceases to amaze you.
+>The air here is every bit as fresh as it was on the country-side.
+>An artificially cultivated environment, that serves to stimulate the senses and broaden the mind.
+>It really is everything the brochures advertised and then some.
+
+|3_17_2>DR1V3 gets out of the cab, to help you get your luggage from the trunk.
+|taxi_pay>Once you've retrieved your belongings, you render payment for the trip, and the two of you part ways.
+>You have a feeling you'll be seeing her again in the future.
+>After all, it's only a matter of time until you need to go somewhere your feet can't carry you.
+>For now, you turn your attention towards the apartment complex.
+>Your new home.
+
+

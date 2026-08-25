@@ -1,0 +1,133 @@
+[Narrator]
+|28_1>After Coco leaves the car,
+ what follows is yet another awkward,
+ lengthy silence between you and Rivet.
+>You idly take in your surroundings,
+ your eyes venturing all over the parking lot.
+ Anything to avoid the disappointed gaze of your mentor.
+ 
+[Taxi]
+|28_3>Haaaaaah ┌┌
+|28_4>. . .
+
+[Narrator]
+|28_5>Rivet reaches into her coat, whipping out a fancy container.
+ She deftly flips it open.
+|28_6>Your attention piqued, you observe as she retrieves an elongated cigarette.
+ This one is fancier than the cheap ones she was smoking out in the rain.
+ Almost like a cigar, but far too long and too thin.
+|28_7>Much to your surprise,
+ Rivet suddenly ignites it with a flashy lighter;
+ without even stepping outside!?
+|28_8>As smoke begins to waft through the interior, a peculiar scent reaches your nose.
+ Something you haven't smelled in a long while.
+ Did she just light a spliff...? ╋
+|28_9>Your curiosity does not go unnoticed.
+
+[Taxi]
+|28_10>Haaah ┌
+|28_11>[b]What?[/b]
+
+[Narrator]
+|28_12>You gesture towards her cigarette,
+ wordlessly asking for an explanation.
+
+[Taxi]
+|28_13>Do we have an issue?
+
+[Narrator]
+|28_14>You stare at her in disbelief for a few seconds straight.
+ Only once you've gathered your thoughts, do you reply.
+|28_15>No.
+ No issues here.
+ Just reminds you of your highschool days, that's all.
+
+[Taxi]
+|28_16>Bet it does, kiddo.
+
+[Narrator]
+>You don't know how to feel about this ro-brat calling you 'kiddo'.
+ This isn't the time for clever retorts, though.
+ Rivet is clearly a little irate.
+|28_18>You don't really know what's gotten into her, 
+ but you presume it's the lack of attention you paid during the drive here.
+ Or maybe it was talking to Coco that made her upset?
+|28_19>She did tell you not to talk to the passenger.
+ Still, that was kinda hard to do with the fare being Coco...┠
+|28_20>At least the kush seems to be calming Rivet down.
+ You're starting to get a slight second-hand buzz. ╋
+|28_21>You consider asking her to roll down a window and maybe-
+
+[Taxi]
+|28_22>You know that C0F33?
+
+[Narrator]
+|28_23>Coco?
+ Yeah, you're friends with her.
+
+[Taxi]
+|28_24>Cute.
+|28_25>So, do you fuck [i]every[/i] robot you meet?
+
+[Narrator]
+|28_26>Huh?! ┿┳┠
+ You struggle to explain that you are [b]not[/b] having sex with Coco!
+ The two of you are just friends -- nothing more, nothing less!!
+|28_27>Okay, maybe you're a little bit more than friends.
+ Like, [b]best[/b] friends.
+ You [i]did[/i] help her out with something pretty big.
+
+[Taxi]
+|28_28>"More than friends"?
+ "Something pretty big"?
+ No need to brag, rookie.┳
+
+[Narrator]
+|28_29>You fumble to refute Rivet's light-hearted teasing.
+ You mention that it's really not like that.
+ You just stop by Coco's place for some hot coffee every morning!
+|28_30>Your mentor, seemingly amused, raises an eyebrow at your easily-misinterpreted words.
+ All-but panicking, you continue to prattle on.
+ You're Coco's number one customer! You get it for free now!
+|28_31>Your misguided attempts at defending yourself are cut short.
+ Rivet's straight-up laughing at you, her dulled eyes filled with glee.
+|28_32>She passes you her spliff.
+|28_33>Do you accept it?
+ 
+## ADD CHOICE HERE
+## YES OR NO
+
+## NO
+[Narrator]
+|28_34>Knowing your limits, you politely decline.
+
+[Taxi]
+|28_35>Hm?
+ What was that?
+
+[Narrator]
+|28_36>Do you accept it?
+## BACK TO CHOICES, NO IS NO LONGER AN OPTION
+
+## YES
+[Narrator]
+|28_37>Just like you did in highschool...
+|28_38>...you take a single, smooth drag to mask your embarrassment.
+
+[Taxi]
+|28_39>Look, I don't care if you're banging some ownerless Bedabot.
+|28_40>Just don't get any ideas with me.
+ Keep it in your pants, hot-shot, and we'll get along just fine.
+
+[Narrator]
+|28_41>Passing back the spliff, you ruminate on her words.
+ Coco is... ownerless? How does that work?
+ You thought she was owned by some coffee-company.
+|28_42>Does this mean Rivet is ownerless, too?
+ She clearly works for Takushi Cab Corp.
+ Maybe they own her?
+|28_43>Wait a minute.
+ Was she upset because she thought you and Coco were...?
+ Oh man, you are way too buzzed for this.
+|28_44>Sinking back into the passenger seat, you drift into a contemplative trance.
+

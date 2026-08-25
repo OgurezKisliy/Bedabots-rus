@@ -1,0 +1,31 @@
+[Narrator]
+|start>. . .
+>. . . .
+>. . . . .
+|alarm>! ! !
+>The loud blaring of your phone's automatically-configured wake-up alarm rouses you from a long and deep slumber.
+|wake>Slowly waking up from the best dream you've had in weeks, you lazily unclutch your precious Shockitty, rolling over to disable the grating noise.
+|yawn>With a loud yawn, you stretch your limbs, your cute Bedabot cuddling up against your naked frame, wordlessly urging you to spend a few more minutes in bed.
+>Alas, no matter how much you'd like to stay here with her forever, you really need to go get ready for work.
+|rise>Lingering on the soft mattress for but a few fleeting moments more, you softly pat your companion on the head, and tell her it's time to get up.
+|sit>The two of you crawl out of opposite ends of the bed.
+>Despite this undeniably having been the most [i]active[/i] night of your stay in Mintai so far, you feel more refreshed than ever.
+|shower>Letting out a loud yawn, you waddle over to the washroom with Shockitty in tow.
+|washed>A steamy morning shower leaves you sparkling clean and ready to face the new day!
+|red>When you return to the living room, you find breakfast being served by your graceful hostess.
+|ogling>Red gives your bulky, towel-wrapped frame a not-so-subtle ogling...
+|attention>...before turning her attention to Shockitty.
+|hiding>Your companion evades the other Bedabot's prying gaze, hiding behind you as best she can.
+|chuckle>Her shyness draws an amused chuckle from the oriental robot's muzzle.
+|glances>You and Red share a few telling glances, the prideful look on your face all-but confirming her every suspicion.
+
+[Panda]
+|talk>Looks like I was right to serve breakfast for two.
+>Enjoy, master %FNAME%.
+
+[Narrator]
+|jealousy>Her words are intonated with a tiny, yet noticeable smidgen of jealousy.
+|bow>Giving you a courteous bow and no room to strike further conversation, Red departs without delay.
+|breakfast>Shrugging indifferently, you take a seat at the dinner table, scarfing down some delicious buttered toast while Shockitty marvels at a croissant.
+|cup>After downing your daily cup of tea, you get dressed, and the two of you get ready to leave the building together.
+|leave>Time for your first day of Bedabot-assisted work!

@@ -1,0 +1,140 @@
+[Narrator]
+|start>. . .
+|zoom>Your flawless parallel parking left Rivet completely dumbstruck.
+ Together with Coco, you herded the astonished robot into Bedabrew.
+|angry>Now, it would seem that a bout of grumpiness has befallen your mentor.
+ You reckon she's upset that you didn't make a fool out of yourself.
+|faceplant>Too bad.┳
+|ding>Oh!
+ The milkshakes must be ready.
+
+[Coffee]
+|31_6>Tadaaah!♪♪♪
+
+[Narrator]
+|31_7>Clinking your glasses together, you toast to the future of Bedabrew.
+|31_8>Once again, Coco endearingly gets chocolate milkshake all over her virtual face.
+
+[Taxi]
+|31_9>. . .
+|31_10>I've got work to get back to.
+|leaving>Thanks for the milkshake.
+ You're off the hook for today, %FNAME%.
+|smoking>Same time tomorrow, near Toko Data.
+ Details have been sent to your inbox.
+
+[Narrator]
+|31_13>With those words, and nothing more, Rivet promptly departs.
+|31_14>With her departure, it feels like a burden has been lifted off of your shoulders.
+|31_15>This whole ordeal, from start to finish, has felt like one big fever dream.
+ At least you managed to make an impression.
+ Whether it's a good or a bad one, you'll find out tomorrow.
+
+[Coffee]
+|31_16>So, she's your boss now?
+
+[Narrator]
+|31_17>Clearing your head, you affirm that yes, you work for Rivet now.
+ You got a promotion.
+
+[Coffee]
+|31_18>Wow. ┫
+ So this is a big day for you, too, huh?
+
+[Narrator]
+|31_19>Yeah.
+ You guess it is.
+ Your first day at your new job. ╋
+|31_20>You can't tell whether Rivet likes you or hates you.
+ But hey, at least you're not an intern anymore.
+|31_21>.................................................................
+ A small stretch of content silence blooms between the two of you.
+ .................................................................
+|31_22>Having emptied your milkshake, you grab Rivet's untouched glass...
+|31_23>...and have a little sip.
+ Unsurprisingly, it's [b]amazing[/b]!
+|31_24>Then, a question that's been brewing at the back of your mind casually slips out.
+|31_25>Is it true that Coco is... ownerless?
+|31_26>For a moment, Coco looks like she's taken aback-
+|31_27>-before letting out a soft, quiet sigh.
+
+[Coffee]
+|31_28>Yeah.
+ I don't have an owner.
+|31_29>Not anymore, that is.
+
+[Narrator]
+|31_30>Oh?
+ She used to have an owner?
+
+[Coffee]
+|31_31>Well, yeah!
+ All Bedabots have an owner at some point.
+|31_32>Mine was a sweet lady who...
+
+[Narrator]
+|31_33>Coco falls silent.
+ You can tell that this is a touchy subject for her.
+|31_34>With a gentle nod and a soft smile,
+ you give her all the time that she needs.
+
+[Coffee]
+|31_35>. . .
+|31_36>She didn't have any family.
+ So when she... [i]passed away[/i]...
+ ...I inherited all of her stuff -- including myself.
+|31_37>That's how I became ownerless.
+ I've been free to follow my dreams ever since.
+|31_38>Er, wait- self-owned, I guess...?
+|31_39>My dream was to open my very own coffee shop.
+ I moved to Mintai, bought this lovely place,
+ and then we met on the opening day.♪
+
+[Narrator]
+|31_40>You're very happy that you stopped on by.
+
+[Coffee]
+|31_41>Yeah...┫
+ I'm very happy to have met you, too!
+|31_42>You know...┠
+ uhm...┠┠
+|31_43>Evenifyouhadn'tgivenmeallofthatmoney
+ you'dstillbemybestfriendinthe[b]wholewideworld[/b]!!!
+
+[Narrator]
+|31_44>Best friends. ┫
+ You wonder if maybe, one day, the two of you can grow to become something more.
+|31_45>Sure, Rivet might have been teasing you a bit earlier,
+ but you can't deny that you're at least a little bit interested.
+|31_46>You're not about to tell Coco that, though.
+|31_47>Instead, you give a heartfelt thank you.
+ As for the money?
+|31_48>Anyone in your position would have done the same thing.
+|31_49>A blatant lie, but one you're both willing to believe right now.
+|thumbsup>And hey, with her new opening hours,
+ she'll do just fine by herself, right?
+
+[Coffee]
+|31_51>Yeah, it's gonna be great!!
+ I'll have so many customers to serve!
+ I can't wait!♪
+|31_52>I'll always have time for you, though, %FNAME%.┫
+ Feel free to stop on by whenever! ┻
+|31_53>And umm-
+|31_54>Uhhhhmmmmmmmmm.........┠┠┠
+|31_55>If you ever have something you need to get off your chest, y-you can tell me.
+
+[Narrator]
+>Something you need to get off your chest?
+ Well, of course you'll tell her when something's bothering you.
+ After all, she's your [b]best friend[/b]!
+
+[Coffee]
+|31_56>Then it's a promise!
+ We'll be best friends forever!!
+
+[Narrator]
+|31_57>You sure will.
+|31_58>Bidding Coco farewell, you step out the door, and head back to your apartment.
+ Time to go see what Shockitty's up to.
+

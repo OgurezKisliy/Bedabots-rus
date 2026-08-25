@@ -1,0 +1,39 @@
+[Narrator]
+|start>You wake up after a long, blissful nap with plenty of pleasant dreams to keep you company.
+|wake>You slowly rouse from your slumber, feeling the most rested you've ever been in your entire life.
+>The luxurious bed, the constant supply of fresh, enriched air and your perfectly dim, sound-proof bedroom have all cumulated in some amazing sleep!
+|morning_shower>Well ahead of schedule, you have a morning shower and dress up for work.
+|breakfast>As promised, Red personally brings you breakfast, though she's too late for it to be breakfast in bed.
+>Her self-brewed tea is incredible.
+|leave>Coffee, however?
+|coffee_exterior>You know just where to get your morning cup of that.
+|coffee_interior>Instead of heading straight for work, you stop by Bedabrew!
+|coffee_leave>Coco is overjoyed to see you, though she understands that you don't have time to stay.
+|coffee_hide>You get a disposable tumbler of caffeinated goodness to drink on the go.
+>Delicious, as always!
+|work>At 9AM sharp, you arrive at the headquarters of Toko Data Incorporated, an Azuki subsidiary.
+>Time for your first day of work in the big city!
+
+|triple_dots>. . .
+
+>A few hours into your new job, you perfectly understand why this position was left open.
+>Your orientation consisted of your disinterested boss telling you to download a floor plan onto your phone.
+|8_27_1>Ever since, you've been frantically bolting around from department to department.
+|8_27_2>You hand out mail, you relay messages between the different teams, you answer customer support calls, and you become well-versed in the usage of toilet plungers.
+|8_27_3>People aren't even interested in getting to know your name.
+|8_27_4>To them, you are [i]the intern[/i].
+|8_27_5>The office bitch, that they can shovel any unwanted task on to.
+|8_27_6>Even your nametag has your role front and center, with your actual name written underneath in tiny print.
+|8_27_7>You would never have imagined that all of your years of walking to school were to prepare you for running up and down flights of stairs in a high-rise building.
+>Bet dad didn't have that in mind when he wouldn't let you take the tractor.
+>Around noon, things finally calm down a bit, and you get to take a little break.
+>That doesn't last for long.
+|8_27_8>Even before the majority of your [i]co-workers[/i] have returned from the lunch room, you're already being tasked to mop up a spill.
+|8_27_9>The afternoon is every bit as hectic as the morning was.
+|8_27_10>By the end of your shift, you are left tired, exhausted, dirty and weary.
+|27_end>You don't even have the energy left to stop by Bedabrew on your way home.
+|entry>Arriving at your apartment, you toss your clothing in the Bedabot-attended laundry basket, take a shower, and then melt away into the couch.
+|couch>The remainder of your evening is spent empty-mindedly staring at the television screen, already half-asleep.
+|bed>Before you can recover from your exhausted daze, it's already time to go to bed.
+|dim>At least your pillow's nice and soft...
+

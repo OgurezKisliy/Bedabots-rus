@@ -1,0 +1,89 @@
+[Narrator]
+>You strike up a conversation with one of the many salesmen around.
+>Despite being an older guy, he clearly knows what he's talking about when it comes to Bedabots.
+>He speaks with passion about the differences between the three models you're interested in.
+>Nothing he says manages to change your mind, however.
+|pay>Within the span of a few minutes, your order for a discounted SH0CK/K1TTY has been placed.
+>Happy with his sale -- even if it's just a cheap model -- the employee picks up the standby-mode Shockitty put on display in the showroom, and carries it over to the maintenance station.
+|13_33_1>After some brief configuration, a vaguely humanoid-looking set of automated mechanical machinery begins to perform a routine checkup on your chosen Bedabot.
+
+>The clerk disappears into one of many backrooms to fetch an accessory kit, allowing you to marvel at the advanced technology put on display.
+>The maintenance machine autonomously brushes, cleans, polishes and lubricates every single last part of your Bedabot-to-be.
+>Her limbs are detached from the central torso one-by-one, all bearings and joints given a thorough application of futuristic industrial lube.
+>Unlike the sticky black stuff you're used to working with, this appears to be some kind of odourless, transparent, viscous liquid.
+>According to a nearby information panel, it'll form into a slippery [i]gel[/i] once it starts to settle.
+>An exceptionally smooth surface that'll last for decades to come, slickening locomotion and lessening wear.
+>Wow, even the lube in Mintai is decades ahead of anything you've ever seen on the countryside!
+
+|13_33_2>After the maintenance tool finishes its polishing pass, a few data-links are plugged into the still-dormant Bedabot.
+>Her systems suddenly spring to life, extremities twitching and shuddering as streams of data flash across her retina-displays!
+>According to the info stand, this is supposed to be part of the [i]boot sequence[/i].
+>The standby robot and the maintenance machine are working in tandem to check the operational status of all of her parts.
+>"This is to ensure your new companion won't come with any defects." or so the text you're reading assures.
+>Exactly as the panel details, the showroom model's erratic motions soon come to a halt.
+>A pleasant, feminine, robotic voice emanates not from the Bedabot, but from the maintenance machinery she's attached to.
+
+[MaintenanceMachine]
+>Startup check complete.
+>All systems nominal.
+>Thank you for choosing Azuki Maintenance Services.
+
+[Narrator]
+>With those words and a pneumatic hiss, the data link between the two robots is severed.
+>The data-stream pops out of existence, leaving an empty void in its wake.
+>For a few moments, the Bedabot falls silent, entirely still and unmoving, in utter peace and tranquility.
+|13_33_3>Then, a pair of pretty eyes slowly begin to light up, sentience gradually, yet tangibly awakening inside of the soft-synthetic shell.
+|unlock>Shockitty has successfully booted.
+>Not just [i]any[/i] SH0CK/K1TTY.
+>[b]Your[/b] Shockitty.
+>Your very own Bedabot!
+>You empty-mindedly stare at her in bewildered amazement.
+
+|13_33_4>The salesman returns from the backroom, just in time to witness her take her first few steps out of the maintenance machine.
+>Shockitty quietly takes in her surroundings, curiously looking around while softly stretching her limbs.
+>You marvel at her pristine body, glinting, gleaming and shining in the dealership's sparkling light.
+|13_33_5>You admire her electrically conductive hands, fitted with removable, protective, red-colored finger-covers, like a pair of fashionable, insulating gloves.
+|13_33_6>You fawn all over the Bedabot's dainty, plug-heeled feet, tip-tapping across the showroom floor. 
+>They look so cool!!
+|13_33_7>When she pivots to regard the clerk, you get a good look at her soft, synthetic rear, perfectly accentuated by a slender tail.
+>She's everything you ever dreamed of and then some.
+>The two of you haven't even spoken yet, but you're already more than certain that this is the best money you've ever spent.
+|13_33_8>That's when Shockitty turns to face you, her gorgeous blue eyes snapping you out of your daydreaming daze.
+>You put on your biggest, best, most confident and heart-felt of smiles, trying to appear as kind-hearted as you possibly can.
+
+>. . .
+
+|13_33_9>Shockitty's gaze falls upon a huge, muscular giant of a man, ominously towering over her, with a creepy, forced grin on his face.
+>For an awkward split-second or two, she stares in disbelief at your massive frame, refusing to accept the data her eyes are relaying.
+>Her once-neutral posture swiftly shifts to a more reserved one, her entire body starting to shiver and shake in abject horror!
+>She squeals and mewls in shock, even her tail standing at attention as she is overcome by fear at the sight of her new [i]master[/i].
+|13_33_10>Beset by fright, the scared Bedabot retreats behind the cover of the Azuki clerk, hiding behind his legs.
+>What just happened?
+>Was it something you said?
+>The salesman gives you an indifferent shrug.
+>He's earned his keep.
+>She's your problem now.
+>Stepping away from the cowering cat, he puts her accessory kit on the counter, leaving you to figure out how to best approach your new companion.
+|13_33_11>Dropping down to a kneeling position, trying to look at least a little bit less intimidating, you extend your hand and call out for Shockitty.
+>She has nothing to worry about!
+>You're her new owner!
+>You're going to play games together and go to work together, and have all sorts of fun!
+>Your appeasement does not seem to be working.
+>The Bedabot continues to shy away from you, frightened by your -- admittedly kind of poor -- first impression.
+|13_33_12>Unable to get through to her, you briefly consider your options.
+>Do you ask the clerk for some fresh fish and a bowl of milk?
+>Or maybe you can shine a laser pointer to divert her attention?
+>Does the accessory kit come with any cat toys, or do you have to buy those separately?
+
+>As you ponder the situation some more, your thoughts drift to Coco, and how she'd deal with this situation.
+>Wait a minute...
+>That's it!
+|13_33_13>Coco!
+>Once more, you take a knee.
+>This time, you ask Shockitty if she'd like to come see a friend of yours.
+>A fellow Bedabot, just like her!
+>That last bit finally manages to snag her attention.
+>Her ears turn towards you, slowly followed by the rest of her head.
+>While still apprehensive, it seems like you've at least managed to intrigue the scaredy-cat.
+>Time to see if Coco can help Shockitty realize that you're not a monster after all!
+

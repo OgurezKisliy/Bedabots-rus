@@ -1,0 +1,107 @@
+[Narrator]
+|26_1>Today is a rainy day.
+ En route to Sampo Street, the sky erupts into a proper downpour.
+|26_2>When you get there, you find a familiar face smoking in the rain.
+|26_3>It's the robot girl who drove you into town!
+|26_4>You give her a friendly greeting!
+
+[TaxiUnknown]
+|26_5>. . .
+
+[Narrator]
+|26_6>Briefly eyeing you up-and-down, the Bedabot takes another slow drag of her smoke.
+
+[TaxiUnknown]
+|26_7>Get in the car.
+
+[Narrator]
+|26_8>Her dreary tone leaves little room for discussion.
+ With the smile wiped off of your face, you politely do as you are told.
+|hide_outside>As she settles into the driver's seat, you slip into the passenger side of the cab.
+|26_10>. . .
+>What follows is a bout of awkward silence, 
+ only broken by the ever-persistent pitter-patter
+ of rain against the roof and the windshield.
+>.....
+>For the better half of a minute,
+ the two of you sit next to each other in awkward silence,
+ neither of you so much as speaking a single word.
+>Maybe you should-
+
+[TaxiUnknown]
+|26_20>Haaaaah ┌
+|26_21>When I drove you into town,
+ what's the one thing I told you [b]not[/b] to do?
+
+[Narrator]
+|26_22>Huh? When she drove you into town?
+ You can't quite recall... feels like it's been a lifetime since then.
+ You've really been through a lot this past week-and-a-half.
+|26_23>Your silence speaks volumes.
+
+[TaxiUnknown]
+|26_24>I told you [b]not[/b] to become a taxi driver.
+
+[Narrator]
+|26_25>Oh. Oh yeah!
+ You kinda remember now.
+|26_26>Looks like you've inadvertently ended up doing the one thing she told you [b]not[/b] to do.
+ In your defense, you didn't really have much of a say in the matter.
+ You didn't choose this job, it was sort of [i]thrust upon you[/i].
+|26_27>You get the feeling that's not what your new boss would like to hear, though.
+ You wisely decide not to argue with her.
+>Instead, you end up asking the first question that comes to mind.
+ Why not? What's so bad about being a taxi driver?
+|26_28>Another deep sigh of mixed defeat and exasperation tells you
+ that your superior holds some deep-rooted feelings on the matter.
+
+[TaxiUnknown]
+|26_29>If you [b]really[/b] need to know,
+ FIRST of all, the BIGGEST thing,
+ being a taxi driver is the MOST-
+|26_30>-ah, shit.
+ There's our fare.
+|26_31>Keep your eyes in front.
+ Don't talk to the passenger.
+ Focus on my driving, and try to learn a thing or two.
+
+[Taxi]
+|26_32>Name's Rivet, by the way.
+
+[Narrator]
+>Rivet must be eager to show off her skills.
+ Her frown turns into a tiny smirk.
+>You manage to utter your own name,
+ right before the passenger-side rear door swings open.
+
+[CoffeeUnknown]
+|26_35>Two-way trip to city hall, please!
+ I've got a meeting to get to.
+
+[Narrator]
+|26_36>Wait a minute.
+ You know that voice!
+ Could it be...
+
+[Coffee]
+|26_37>%FNAME%? What are you doing here?
+ Are you going to city hall, too?
+
+[Narrator]
+|26_38>It's Coco!
+ You eagerly explain that this is your new job!
+ You're an assistant taxi driver now.
+
+[Coffee]
+|26_39>Wow! ♪ Already promoted?!
+ That's amazing! ♪♪ I'm so happy for you!
+ If I'd known, I'd have brought you a coffee.
+
+[Narrator]
+|26_40>Uh-oh.
+ Rivet's disappointment is almost palpable,
+ though she doesn't bother correcting your behavior.
+>Rolling her eyes, she starts the car.
+ The engine whirrs to life.
+ She pulls out of the parking spot, and away you go!
+

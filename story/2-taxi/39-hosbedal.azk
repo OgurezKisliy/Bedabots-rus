@@ -1,0 +1,89 @@
+[Narrator]
+|39_1>You come to a screeching halt right in front of
+ the hosbedal's emergency drop-off point.
+|39_2>Hopping out, you frantically shout for help.
+|39_3>A squad of medical Bedabots rushes out, pushing a gurney right up to the car.
+ You show them Rivet, who has finally passed out from fluid loss
+ (or maybe it was your driving that did the trick).
+|39_4>While the team hurriedly transport her inside,
+ their lead sternly instructs you to clear the driveway.
+|39_5>After swiftly parking the car, you rush inside the hosbedal-
+|39_6>-only to get taken to a waiting room.
+|39_7>The comfort of a leather chair means little in the face of crippling uncertainty.
+|39_8>Time ticks by at an agonizingly slow rate while you brace for news.
+|39_9>Various people -- and their Bedabots -- come and go.
+ Some of the robots have broken parts, others have glitchy systems.
+|39_10>None are as severely wounded as Rivet was.
+ The worst you see is a missing arm, which is replaced in short order.
+|39_11>Noon turns into afternoon.
+ Still no news.
+|39_12>You wash the black blood off of your face in the bathroom.
+ You subsist on vending machine snacks, cups of water and cheap soda.
+ None of it seems to ease your frayed nerves.
+|39_13>You pace around frantically.
+ A concerned medical professional offers you some calming sedatives.
+ You decline the meds, but the point is taken.
+|39_14>Hours stretch by.
+|39_15>You find some less-worrying passtimes, like cooing Shockitty.
+ No matter how often you ask, the nurses simply have no news to share.
+|39_16>The doctors are doing the best they can,
+ and you'll be the first to know when Rivet's condition changes;
+ be it for better or for worse.
+|39_17>The drive-by plays over and over again in your head.
+ You haven't felt like this since the day Teki got ambushed.
+|39_18>Exhausted.
+ Drained.
+ Light-headed and nauseous.
+|39_19>It isn't until the sun starts to set outside,
+ that a nurse calls out your name.
+
+[HospitalNurse]
+|39_20>Mister... Kone?
+
+[Narrator]
+|39_21>Swallowing deeply, steeling yourself for the worst possible outcome,
+ you rise from your seat and approach her.
+
+[HospitalNurse]
+|39_22>I have some good news for you!
+ Your DR1V3 is in a stable condition.
+
+[Narrator]
+|39_23>Oh thank goodness!
+ You breathe an audible sigh of relief.
+|39_24>You're too haggard to correct the nurse in calling Rivet [i]yours[/i].
+ Right now, you're just happy that she's not dead.
+ Drained and weary, you simply nod and listen.
+
+[HospitalNurse]
+|39_25>The bullets hit some vitals.
+ There was extensive damage to the model's internals,
+ but the doctors and technicians managed to piece most of the parts back together.
+|39_26>The hip module is unfortunately beyond recovery.
+ This part is, sadly, no longer in production.
+ Finding a replacement will be expensive...
+|39_27>Apart from the hip, the likelihood of any permanent harm is exceptionally low.
+ The road to recovery will be a lengthy one, but she's going to make it.
+|39_28>You never know with these things,
+ but I'd say she has a near ninety-nine percent chance
+ of being able to return to duty in a week or two!
+
+[Narrator]
+|39_29>Just two weeks?! That's amazing!
+ She was a wreck when you brought her in.
+ You were worried that she wasn't going to make it at all.
+
+[HospitalNurse]
+|39_30>Oh, yes!
+ It's a good thing you drove her here as fast as you could.
+ Just a few minutes later, and she might not have been seen lucky.
+
+[Narrator]
+|39_31>You learned how to drive from the best.
+
+[HospitalNurse]
+|39_32>Your Bedabot has been moved to the intensive care section.
+ The doctors say she's stable enough for a quick visit.
+|39_33>Want to pop your head for a few minutes?
+ Or would you rather let her rest up?
+

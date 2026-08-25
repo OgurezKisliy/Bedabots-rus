@@ -1,0 +1,194 @@
+[Narrator]
+>You are %FNAME% Kone.
+>You are a young man, born on a farmstead on the distant outskirts of a corporation-controlled megacity.
+|1_1_1>You grew up with your father and his robotic companion, an Azuki Corporation Bedabot of model M0MM3.
+>You have no recollection of your real mother, but M0MM3 was always there to take care of you.
+>Your father is very fortunate to be the owner of such an advanced piece of technology.
+>You've always wondered how he managed to afford his personal Bedabot-assistant.
+
+[Dad]
+>I'll tell you one day, when you're all grown up.
+
+
+[Narrator]
+|1_1_2>Over the course of your childhood, you were infatuated with the shining lights of the coastal holdings of Azuki Corporation, formally known as the city of Mintai.
+>For as long as you can remember, the city's floodlights have drawn in your imagination like a moth to flame.
+>Monolithic structures, beaming corporate logos as far as the moon itself, act as captivating beacons.
+>You practically begged your father to be allowed to go study at a fancy inner-city high school, yet he adamantly refused.
+|1_1_3>In the end, you wound up getting schooled at a rural town, not too far away from your home.
+>Commuting by foot never sat well with you, but dad insisted.
+
+[Dad]
+>All that walking will prepare you for life on the farm!
+
+
+[Narrator]
+|1_end>. . .
+|1_2_1>Your early school life was drab and boring.
+>You never quite excelled in any one field, nor did you ever lag behind the pace of your education.
+|1_2_2>A perfectly average student, in a class full of farm kids.
+>The only thing exceptional about you, were your hopes and dreams.
+>Your ever-persistent ambition to move to the city.
+>There was only one other kid in your class who had urban aspirations.
+
+|1_2_3>Teki Kodomo.
+>A rich boy, born into an affluent family.
+>Major stakeholders in the Azuki Corporation, the Kodomo estate were wealthy beyond belief.
+>As such, it was surprising to see one of their younger members enrolled in a public school in the middle of nowhere.
+>Normally, people of their status would either receive home schooling, or go through a rigorous education fit solely for the elite.
+
+|1_2_4>Teki lived in his family's countryside manor, was driven to school by his own bodyguard, wore clothing more expensive than your dad's entire farm, and always brought the latest toys to school.
+>He stuck out like a sore thumb.
+>Lacking the country charm, his snobbish attitude left the two of you at odds more than a few times.
+>Still, his combination of money and wits had all the kids at school -- and even many of the teachers -- practically fawning over him.
+>The not-so-humble star of the village.
+
+|1_2_5>Despite the hotshot city-slicker's presence, life went on as usual.
+>Every weekday followed the same routine.
+>You woke up, went to school, came back home, did your homework and then helped out around the farm.
+|1_2_6>Eager to shake things up a bit, one day, you decided to take the scenic route when walking home from school.
+>Little did you know, that this would come to be a defining moment of your teenaged years.
+|2_end>. . .
+
+
+>You remember it as though it were yesterday.
+|1_3_1>It was a swelteringly hot summer afternoon.
+>The sun was shining brightly, barely a cloud in the sky.
+>The dirt road you were walking down was flanked by verdant meadows on either side.
+>Wheat and corn fields blossomed in the distance, dotting the rural countryside.
+>A tiny patch of woodland up ahead looked like the perfect place to take a breather, with plenty of shade to bask in.
+|1_3_2>That's when the city-slicker's chauffeured car sped on by, kicking up a cloud of dust.
+|1_3_3>You could have sworn you heard Teki laughing at you from the back seat.
+|1_3_4>That's when it happened.
+|1_3_5>The moment the rich boy's vehicle drove into the woodland, a van concealed amidst the foliage revved up its engine.
+|1_3_6>As dust settled around you, the loud sound of squealing tyres was followed by the crashing of metal against metal.
+
+|3_end>It all happened so fast.
+>One moment, Teki's armored car was speeding down the road.
+|1_4_1>The next, it had been rammed into a ditch, slamming head-first into a nearby tree.
+|1_4_2>His bodyguard, at the wheel, was dead on impact.
+>A group of armed, masked men swarmed from the treeline, converging upon the disabled vehicle.
+>Scared beyond belief, you hid behind a nearby rock.
+>The ambushers, luckily, had failed to notice you.
+>The back door of the crashed-out car was forced open.
+|1_4_3>You watched with bated breath as your fellow student was dragged out into the road.
+>Guns were held to his head.
+>Bringing up a hand-held camera, the group recorded themselves posturing in front of the rich kid, like a bunch of terrorists making a propaganda video.
+>One of them, presumably their leader, began reading a prepared speech off a crude piece of paper.
+>On the verge of watching an execution live and in the flesh, you turned your head away.
+>Your eyes landed on the crashed-out car.
+>There, you noticed something the guerillas had not.
+|1_4_4>The car's dented trunk quietly popped open.
+|1_4_5>A pair of glinting eyes peered from the darkness.
+|1_4_6>While you couldn't quite see what it was, [i]something[/i] snuck out of the boot.
+
+
+|1_5_1>A small, dark figure rushed into cover, swiftly assessing the situation.
+>Some kind of humanoid robot?
+>Was it holding a [i]sword[/i]?
+|1_5_2>Using the woodland terrain to conceal its advance, it crept closer to the armed men.
+|1_5_3>Right as the insurgents were about to pull the trigger on Teki...
+|1_5_4>...the unknown combatant sprang into action.
+|1_5_5>The android moved at an almost-impossible speed.
+>You could only barely track its lightning-fast motions as it dashed from terrorist to terrorist.
+>Its steel blade gleamed in rays of sunlight, filtering in through the canopy, as it swung from target to target.
+>Wherever the tiny robot struck, bleeding men collapsed to the ground.
+|1_5_6>The ambushers had become the ambushed.
+>The assassins, reduced to victims.
+|1_5_7>Only the last few remaining guerillas could muster a modicum of resistance.
+>Gunfire rang throughout the shaded grove.
+>Their low-calibre rounds couldn't even dent the machine's hardened frame.
+|1_5_8>The battle was over before it had even begun.
+>The terrorists never stood a chance.
+|5_end>. . .
+
+|1_6_1>As the dust began to settle, you finally got a good look at Teki's saviour.
+>She stood defiantly in the middle of the road.
+>[b]A Bedabot?![/b]
+|1_6_2>She was unlike any robot you'd ever seen before!
+>Blackened frame, armed and dangerous, capable of wiping out an entire squad in just a few seconds...
+>...this must have been a military model!
+>You were so flabbergasted by her appearance, that you must have ogled her for seconds on end before finally realizing...
+|1_6_3>...that she was [i]looking right at you[/i].
+>Her crimson gaze met your own.
+|1_6_4>Your heart skipped a beat, as you stared death itself in the eyes.
+>For a few tense moments, you feared for your very life.
+>Awash with existential dread, your mouth fell agape out of pure fright.
+>Was she going to [i]kill you[/i]?
+
+|hb1>. . .
+|hb2>. . .
+
+[Tabby]
+|6_end>Unit N1NJA-Tabby reporting. Code 10-17. All hostiles eliminated. Area secured. Requesting backup.
+
+[Narrator]
+|1_7_1>With those words spoken in a robotic tone, the Bedabot holstered her weapons.
+>You let out an audible sigh of relief, as she turned to face away from you.
+|1_7_2>Her attention fell upon the thoroughly traumatized Teki.
+>She kneeled next to him, carefully inspecting his wounds.
+>He was shaken, but not in any mortal danger.
+>A small, grazing bullet-wound was bandaged via a torn-off shirt-sleeve.
+>In a far more tender and caring manner, the android addressed the rich kid.
+
+[Tabby]
+>Young master, you appear to be injured. Please sit still. Backup is en-route.
+>Medical personnel will be here to assist you shortly.
+>There is no need to worry. You are safe now.
+
+[Narrator]
+>[i]Master[/i]?
+>That word stuck out to you, above all else.
+>Did that mean [i]he[/i] owned her?
+>No, surely not!
+>Kodomo or not, he was far too young to be in control of a military-grade robot.
+>Before you could further ponder the matter, a distant whirring caught your attention.
+|1_7_3>Casting your eyes up to the skies, you witnessed an entire fleet of helicopters closing in.
+
+|7_end>One by one, they touched down in the surrounding fields.
+|1_8_1>With the blades still spinning, groups of mixed Bedabot-human military forces spilled from the aerial transports.
+>In a matter of minutes, it felt like an entire army had arrived!
+>Teki really wasn't kidding when he bragged about how important he was.
+>The soldiers converged upon the scene of the car crash.
+>While medics rushed to the rich kid's aid, the others immediately set to establishing a perimeter.
+|1_8_2>A gruff looking, camo-green military Bedabot found you hiding behind the same rock that had kept you safe throughout the encounter.
+>You were sternly told to [b]leave[/b].
+>She didn't need to ask you twice.
+|8_end>. . .
+
+
+>The assassination attempt was the talk of the town for years to come.
+>Your friends refused to believe that you were there to witness it first-hand.
+>Even your dad couldn't tell whether or not you were yanking his chain, at first.
+>You knew what you'd seen.
+>You had some bad dreams for a while, but eventually, you grew over it.
+>Life went on.
+>Teki never showed up at school again.
+>You figure he was taken back to the city.
+
+|1_9_1>It wasn't until a few months later, that the news reported on the incident.
+>According to the official story, the attack was orchestrated by various sub-factions within the Azuki Corporation.
+>Many members of the Kodomo estate were simultaneously attacked.
+>Few made it out alive.
+|1_9_2>In retaliation, the remaining Kodomo systematically purged large parts of the company's upper echelons.
+>They ultimately assumed complete control over the conglomerate.
+>A covert war between the elites, disguised as a brutal corporate take-over.
+|1_9_3>Just like that, your former classmate had become the primary heir to a globe-spanning empire.
+>Not that it would make too much of a difference for him.
+>He was already filthy rich beforehand.
+>What did he care about a few extra zeroes being added to his bank account?
+>Not much, although the fame associated with being Azuki's soon-to-be CEO rapidly got to his head.
+>From that point onwards, you regularly began to see Teki on television.
+>He turned into a true hot-shot macho, throwing money around while never missing an opportunity to appear on camera.
+>You did not envy N1NJA, presumably still in charge of the idiot's security.
+|9_end>. . .
+
+|1_10_1>That brings us to the current day.
+|1_10_2>Ever since you finished high school a few years ago, you've been diligently working on your father's farm.
+>Your dreams to live in the city never fully faded, but they have remained just that: dreams.
+>You are kept in tip-top physical condition by the copious amounts of manual labour your father has you do.
+>Today, your old man has something important he wants to talk to you about.
+|1_10_3>Best not to keep him waiting.
+>(You have reached the end of this scene. Hold the continue button to proceed.)
+
+

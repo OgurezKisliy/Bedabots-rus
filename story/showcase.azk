@@ -1,0 +1,39 @@
+
+## Commentary.	Anything past ## in a line will be ignored.
+[Shockitty]					## Character name. Applies standardized styles to all subsequent text until a new character name is encountered.
+>This is what I'm saying!	## A standard line of dialogue. Will be rendered according to the current speaker's style. May include BBcode.
+ I'm also saying this!		## Multiple lines of dialogue will be shown on new lines in the same textbox.
+>This is a new textbox!		## Use > to start a new piece of text.
+>							## This indicates a blank, empty, standalone storyline.
+|identifier>You can programmatically hook into this!		## Identifiers allow for code hooking. They will not be rendered.
+[Narrator] |example>This does not work!						## Any text after a character name will be discarded.
+															## Blank lines are ignored.
+>Your first name is %FNAME%.								## %FNAME% inserts the player character's first name.
+You have %CASH% yen on hand.								## %CASH% inserts the player character's current amount of money.
+
+=>|question1|		## This is a goto statement. It will attach to the previous line, and make sure the next line shown is the line with identifier question1.
+>Due to the goto statement, these three lines will be skipped!
+>Note that the last line of a story file may NOT contain a goto statement, for that automatically ends the scene.
+>Similarly, the first line of a story file may also NOT contain a goto statement.
+
+|question1>This is a multiple-choice question!									## It's the same as any other line with an identifier. What makes it a choice, is the following three lines referencing it.
++*|question1|=>|choice1| This is a repeatable choice. 							## It belongs to question1, and leads to choice1. It must be defined after question1.
+-*|question1|=>|choice2| This is a non-repeatable choice. 						## It will remain present, but be locked after use. It belongs to question1, and leads to choice2.
+x*|question1|=>|choice3| This is a choice that will disappear after use.		## It belongs to question1, and leads to choice3.
+
+|choice1>This is what will be shown when the first choice is selected.
+>It can be seen multiple times, because it loops back to the question.
+=>|question1|
+
+|choice2>This is what will be shown when the second choice is selected.
+>It can only be seen once, despite looping back to the question.
+=>|question1|
+
+|choice3>This is what will be shown when the third choice is selected.
+>It can only be seen once, because it does not loop back to the question.
+>Even if it looped back to the question, the third choice would no longer be present.
+
+>abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
+abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
+abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
+abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---

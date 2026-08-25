@@ -1,0 +1,159 @@
+[Narrator]
+|6_24_1>Still bewildered by your reception at the recruitment office, you saunter back down the sidewalk towards the Jade Dragon.
+>With midday having come and gone, the city is slowly settling into a calm and cozy afternoon vibe.
+>Even while the sun is still out, an air of peace and quiet lingers about the streets.
+>Mintai [i]is[/i] known as the most serene city of its size, but it's still a peculiar thing to witness.
+>Millions of people live and work here, yet the pervading aura is one of utter tranquility.
+>Of course, you don't suppose this peacefulness extends to the less fortunate parts of town.
+>During your undisturbed stroll, you get plenty of time to inspect the futuristic architecture surrounding you.
+>Many buildings have countless of interesting details littered across their facades.
+>One doodad, in particular, manages to draw your attention above all else.
+>A hand-painted banner, suspended just over the entryway to a dainty little first floor bistro.
+
+|6_24_2>[b]〔Bedabrew〕[/b]┫
+>┷The one and only coffee shop operated entirely by a Bedabot.┿
+>[b]☆ Grand opening day! ☆[/b]
+>┓ Have a cup, have a smile, come and stay for a while! ┛
+
+[Narrator]
+>The dainty and soulful demeanour of the manually crafted advertisement has you hooked.
+>You decide to celebrate your first day in the big city, by checking out this newly opened restaurant!
+|6_24_3>Striding through the open door, you are met with a charming, rustic interior, reminiscent of your hometown!
+>As opposed to the sleek, modern design that seems to run rampant in Mintai, this place has a more laid-back feeling to it.
+>Wooden chairs line up to cozy tables, floorboards creak underneath your footsteps, and even the wallpaper looks like something straight out of your homestead.
+>The only thing out-of-place is the high-tech Bedabot sweeping the floor.
+>Despite the country aesthetics -- or perhaps [i]because[/i] of them -- the place looks to be pretty darn empty.
+>The maid-robot doesn't notice you at first, a sad look on her screen-face.
+>Her rendered eyes light up as she finally spots you. ##her one and only customer!
+
+[Coffee]
+|6_24_4>Oh!
+>A customer!
+>Hello!!!
+>Please, come, take a seat!
+
+[Narrator]
+>The robot's voice is laden with genuine enthusiasm.
+>She speaks in a hurried, over-eager manner that comes across just shy of [i]desperate[/i].
+|6_24_5>The Bedabot rushes towards you, grabbing your hand and all-but tugging you towards the nearest seat.
+>The very instant you take your seat, she continues to rattle on.
+
+[Coffee]
+>Welcome to Bedabrew!
+>My name is Coco.
+>Can I take your order, please?
+>Or would you like some time to figure out what you want?
+>My triple-distilled ristretto reserve is the best around!
+>You can ask me about anything that's on our menu!
+|6_24_6>Oh, right, the menus haven't been printed yet...
+|6_24_7>Uh, you can ask me for anything, and I'll do my best to get you it!
+>So, what'll it be, Sir?
+
+[Narrator]
+>Coco is clearly more than a little happy to finally have someone to serve.
+>Her passion is instantly endearing and plenty infectious.
+|24_end>Unable to resist her charm, you order a cup of coffee with a splash of milk.
+
+[Coffee]
+|6_25_1>Coming right up!
+
+[Narrator]
+|6_25_2>With those words and a courteous bow, the Bedabot storms off to the cafe[ovl]´[/ovl][po][po]'s[/po][/po][po]backroom.[/po]
+|6_25_3>As the door shuts behind her, a cacophony of industrious noise begins to reverberate across the dining room.
+>At first you are greeted with sounds of grinding, cooking machinery whirring to life, and steam being vented.
+>Relatively [i]normal[/i] noises for a coffee shop.
+|6_25_4>Then, you start hearing the beating of a hammer on metal.
+|tableware>The clattering of tableware.
+|saw>A saw cutting through wood.
+|whip>A whip being cracked?
+|jackhammer>...is that a jackhammer?
+>You start to grow concerned as ever-more outlandish sounds reach your ears.
+>You've half a mind to go check up on Coco, to see if she's okay.
+|6_25_5>Right as you're about to get up off of your seat, a loud [b][i]DING[/i][/b] echoes throughout the dining room.
+>The kitchen abruptly falls silent.
+|6_25_6>Mere moments later, with a large, proud, beaming smile on her electronic visage, the Bedabot emerges with your hot drink on a dainty little plate.
+>You decide not to raise a fuss about the tiny kitchen-fire raging behind her.
+>You're certain the sprinkler system has it handled.
+>Besides, you don't want to ruin this moment for the obviously-inexperienced robot girl.
+|6_25_7>Your coffee is placed before you with another dignified bow.
+|6_25_8>Thrilled about her own performance, Coco stands next to your table with her head held high and her chest puffed out.
+|6_25_9>Under her prying gaze, you bring the cup to your mouth, and take the tiniest of sips.
+>. . .
+>Damn, this coffee's pretty good!
+>Heck, it might just be the best cup you've ever had!
+>Despite all of her clumsiness, the Bedabot clearly knows her business when it comes to brewing hot drinks.
+|6_25_10>When you give her an appreciative nod, she practically squeals out in delight!
+
+[Coffee]
+>I'm very glad you like it, Mister!
+>You're actually my very first customer!
+
+[Narrator]
+>Curious, you ask when Bedabrew opened.
+
+[Coffee]
+>Just this morning!
+
+[Narrator]
+>Yet, nobody stopped by until you did?
+
+[Coffee]
+>Nope!
+>City council says I'm not allowed to open up until 8:30 in the morning.
+>By then, people are already rushing to work!
+>I tried standing outside to beckon customers in, but they all kinda brushed me off...
+>Say, would you mind us taking a picture together?
+>Just something to commemorate the occasion!
+>Can only have a first client once, right?
+
+[Narrator]
+|25_end>You don't see the harm in that.
+|6_26_1>Giving your coffee another sip, you observe as the Bedabot rushes to grab an old-fashioned digital camera.
+>Sprinting back your way, she wraps one arm around you, pulling you in close.
+
+[Coffee]
+>Say 'coffee'!
+
+[Narrator]
+|6_26_2>Before you even have a chance to smile, a bright flash illuminates both of your faces.
+>The deed is done.
+>Coco flips the camera around, to show you the picture she took.
+|6_26_3>On the device's screen, you notice something peculiar.
+>While the Bedabot is shown in full detail, you are kind of depicted as...
+>...a grey [i]figure[/i]?
+>You ask what all that is about.
+>Why are you [i]blurred out[/i]?
+
+[Coffee]
+>Huh?
+>Oh, you mean the privacy filter?
+>In Mintai, all recording devices are automatically configured to conceal the identity of Azuki employees!
+>It helps preserve the reputation of the company, or at least that's what they say.
+>Are you new to the city, Mister?
+
+[Narrator]
+>Yes, you [i]are[/i] new to the city.
+>Still, you have to test this out for yourself.
+>You whip out your cellphone, and snap a quick picture of yourself.
+|6_26_4>Much to your surprise, you are indeed blurred out!
+>A grey blob, with almost no recognizable features.
+>You've seen this kind of stuff before, on the news.
+>You always figured it was added in post-production.
+>Technology really [i]has[/i] come a long way, hasn't it?
+>Well, you [i]do[/i] have a walking, talking, coffee-making robot standing right in front of you.
+>You guess it hasn't really dawned on you yet, just how futuristic this city really is.
+>Living here's going to be [b]awesome[/b]!
+>You empty your cup of coffee, and thank the Bedabot for her exquisite service.
+>She gives you another courteous bow, as you rise to your feet.
+
+[Coffee]
+|6_26_5>Thank you for visiting Bedabrew!
+>Please come again soon!
+
+[Narrator]
+>You definitely will.
+
+## Apostrophe example: cafe[ovl]´[/ovl][po][po]attached[/po][/po][po]detached[/po]
+## Does NOT play nicely with line breaks, so watch out.
+
+
