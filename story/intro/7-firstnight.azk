@@ -1,22 +1,22 @@
-[Narrator]
-|outside>After your stop at Bedabrew, you leisurely return to the Jade Dragon.
-|inside>Red informs you that all of your luggage has been safely transported and unpacked.
-|upstairs>You thank her for her service, before making your way up to your room.
-|entry>One brief biometric scan later, you are standing in the middle of your brand-new apartment.
-|wardrobe>This all still feels like a dream.
-|center>In the span of a single day, your life has changed forevermore.
-|overview>Even if you [i]do[/i] end up going back to the farm, the things you've seen and experienced so far have already left their mark.
->Mintai really is something else!
-|couch>You take a deep breath of oxygen-rich air, as you settle into your couch.
->Turning on the television, you settle in for the evening.
->Apart from being almost twice the resolution of your TV back home, the channels are all the same.
->A small hint of familiarity, in an otherwise new and exciting world.
->You unwind and relax for a few hours, calming your rampant excitement.
-|dinner>For dinner, you order a room service meal.
->It's inexpensive, steaming hot, and utterly delicious!
->You get the feeling you're going to like it here.
-|bed>Sated and content, you undress and prepare for bed.
->Your new mattress manages to be both the softest and the firmest thing you've ever rested on.
-|dim>The lights in the room automatically dim, as your consciousness slowly fades, and you drift into the land of dreams and wonders.
+[Рассказчик]
+|outside>После вашей остановки в Bedabrew, вы неспешно возвращаетесь в Нефритовый Дракон.
+|inside>Ред информирует вас, что весь ваш багаж был безопасно транспортирован и распакован.
+|upstairs>Вы благодарите её за её службу, прежде чем направиться к своей комнате.
+|entry>Через краткое биометрическое сканирование позже, вы стоите в центре вашей совершенно новой квартиры.
+|wardrobe>Всё это все еще кажется сном.
+|center>В течение одного дня, ваша жизнь изменилась навсегда.
+|overview>Даже если вы [i]действительно[/i] закончите возвращаться на ферму, вещи, которые вы видели и переживали до сих пор, уже оставили свой след.
+>Минтай действительно что-то особенное!
+|couch>Вы делаете глубокий вдох кислородно-богатого воздуха, когда усаживаетесь на диван.
+>Включив телевизор, вы усаживаетесь на вечер.
+>Помимо того, что разрешение почти в два раза выше, чем у вашего телевизора дома, каналы все те же.
+>Небольшая подсказка знакомости, в ином случае новом и захватывающем мире.
+>Вы расслабляетесь и отдыхаете несколько часов, успокаивая свое пылкое волнение.
+|dinner>На ужин вы заказываете еду из номера.
+>Это недорого, парящее горячее и совершенно вкусное!
+>Вы получаете чувство, что вам это здесь понравится.
+|bed>Насыщенный и довольный, вы раздеваетесь и готовитесь ко сну.
+>Ваш новый матрас удается быть как самым мягким, так и самым твердым вещью, на которой вы когда-либо отдыхали.
+|dim>Огни в комнате автоматически затемняются, когда ваше сознание медленно угасает, и вы дрейфуете в страну снов и чудес.
 
 

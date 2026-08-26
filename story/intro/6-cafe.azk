@@ -1,159 +1,159 @@
-[Narrator]
-|6_24_1>Still bewildered by your reception at the recruitment office, you saunter back down the sidewalk towards the Jade Dragon.
->With midday having come and gone, the city is slowly settling into a calm and cozy afternoon vibe.
->Even while the sun is still out, an air of peace and quiet lingers about the streets.
->Mintai [i]is[/i] known as the most serene city of its size, but it's still a peculiar thing to witness.
->Millions of people live and work here, yet the pervading aura is one of utter tranquility.
->Of course, you don't suppose this peacefulness extends to the less fortunate parts of town.
->During your undisturbed stroll, you get plenty of time to inspect the futuristic architecture surrounding you.
->Many buildings have countless of interesting details littered across their facades.
->One doodad, in particular, manages to draw your attention above all else.
->A hand-painted banner, suspended just over the entryway to a dainty little first floor bistro.
+[Рассказчик]
+|6_24_1>Все еще ошеломленный вашим приемом в офисе по набору персонала, вы неспешно возвращаетесь по тротуару к Нефритовому Дракону.
+>Когда полдень прошел, город медленно переходит в спокойную и уютную атмосферу послеобеденного времени.
+>Даже пока солнце еще на небе, атмосфера мира и покоя сохраняется на улицах.
+>Минтай [i]известен[/i] как самый спокойный город своего размера, но это все еще удивительное зрелище.
+>Миллионы людей живут и работают здесь, но преобладающая аура - это абсолютное спокойствие.
+>Конечно, вы не предполагаете, что это спокойствие распространяется на менее благополучные части города.
+>Во время вашей уединенной прогулки, у вас есть много времени, чтобы осмотреть футуристическую архитектуру, окружающую вас.
+>Многие здания имеют бесчисленное количество интересных деталей, разбросанных по их фасадам.
+>Одна безделушка, в частности, привлекает ваше внимание больше всего остального.
+>Рукописный баннер, подвешенный прямо над входом в маленький бистро на первом этаже.
 
 |6_24_2>[b]〔Bedabrew〕[/b]┫
->┷The one and only coffee shop operated entirely by a Bedabot.┿
->[b]☆ Grand opening day! ☆[/b]
->┓ Have a cup, have a smile, come and stay for a while! ┛
+>┷Единственная кофейня, управляемая полностью Bedabot.┿
+>[b]☆ День великого открытия! ☆[/b]
+>┓ Выпейте чашку, улыбнитесь, приходите и оставайтесь на некоторое время! ┛
 
-[Narrator]
->The dainty and soulful demeanour of the manually crafted advertisement has you hooked.
->You decide to celebrate your first day in the big city, by checking out this newly opened restaurant!
-|6_24_3>Striding through the open door, you are met with a charming, rustic interior, reminiscent of your hometown!
->As opposed to the sleek, modern design that seems to run rampant in Mintai, this place has a more laid-back feeling to it.
->Wooden chairs line up to cozy tables, floorboards creak underneath your footsteps, and even the wallpaper looks like something straight out of your homestead.
->The only thing out-of-place is the high-tech Bedabot sweeping the floor.
->Despite the country aesthetics -- or perhaps [i]because[/i] of them -- the place looks to be pretty darn empty.
->The maid-robot doesn't notice you at first, a sad look on her screen-face.
->Her rendered eyes light up as she finally spots you. ##her one and only customer!
+[Рассказчик]
+>Изящное и душевное поведение вручную созданной рекламы привлекает вас.
+>Вы решаете отпраздновать свой первый день в большом городе, посетив этот недавно открытый ресторан!
+|6_24_3>Шагая через открытую дверь, вы встречаете очаровательный, деревенский интерьер, напоминающий ваш родной город!
+>В отличие от элегантного, современного дизайна, который, кажется, разгуливает в Минтае, это место имеет более расслабленное ощущение.
+>Деревянные стулья выстраиваются к уютным столам, половицы скрипят под вашими шагами, и даже обои выглядят как что-то прямо из вашего дома.
+Единственная вещь, не вписывающаяся в обстановку - это высокотехнологичный Bedabot, подметющий пол.
+>Несмотря на деревенскую эстетику -- или, возможно, [i]из-за[/i] них -- место выглядит довольно пустым.
+Робот-горничная сначала не замечает вас, грустное выражение на её экран-лице.
+>Её отображенные глаза загораются, когда она наконец замечает вас. ##её единственный и единственный клиент!
 
-[Coffee]
-|6_24_4>Oh!
->A customer!
->Hello!!!
->Please, come, take a seat!
+[Кофе]
+|6_24_4>Ох!
+>Клиент!
+>Привет!!!
+>Пожалуйста, проходите, садитесь!
 
-[Narrator]
->The robot's voice is laden with genuine enthusiasm.
->She speaks in a hurried, over-eager manner that comes across just shy of [i]desperate[/i].
-|6_24_5>The Bedabot rushes towards you, grabbing your hand and all-but tugging you towards the nearest seat.
->The very instant you take your seat, she continues to rattle on.
+[Рассказчик]
+>Голос робота пропитан подлинным энтузиазмом.
+Она говорит в спешном, чрезмерно оживленном манере, которая передается чуть менее [i]отчаянной[/i].
+|6_24_5>Bedabot спешит к вам, хватая вашу руку и почти волоча вас к ближайшему месту.
+В самый момент, когда вы занимаете свое место, она продолжает болтать.
 
-[Coffee]
->Welcome to Bedabrew!
->My name is Coco.
->Can I take your order, please?
->Or would you like some time to figure out what you want?
->My triple-distilled ristretto reserve is the best around!
->You can ask me about anything that's on our menu!
-|6_24_6>Oh, right, the menus haven't been printed yet...
-|6_24_7>Uh, you can ask me for anything, and I'll do my best to get you it!
->So, what'll it be, Sir?
+[Кофе]
+>Добро пожаловать в Bedabrew!
+>Меня зовут Коко.
+>Могу я принять ваш заказ, пожалуйста?
+>Или вы хотите немного времени, чтобы понять, что вы хотите?
+>Мой тройной дистиллированный ристретто резерв - лучший вокруг!
+>Вы можете спросить меня о чем угодно, что есть в нашем меню!
+|6_24_6>Ох, верно, меню еще не напечатаны...
+|6_24_7>Э-э, вы можете спросить меня о чем угодно, и я сделаю все возможное, чтобы получить это для вас!
+>Так что же это будет, сэр?
 
-[Narrator]
->Coco is clearly more than a little happy to finally have someone to serve.
->Her passion is instantly endearing and plenty infectious.
-|24_end>Unable to resist her charm, you order a cup of coffee with a splash of milk.
+[Рассказчик]
+>Коко, очевидно, более чем немного счастлива, что наконец-то есть кто-то, кому можно прислуживать.
+Её страсть мгновенно очаровательна и довольно заразна.
+|24_end>Не в состоянии сопротивляться её очарованию, вы заказываете чашку кофе с каплей молока.
 
-[Coffee]
-|6_25_1>Coming right up!
+[Кофе]
+|6_25_1>Сейчас приготовлю!
 
-[Narrator]
-|6_25_2>With those words and a courteous bow, the Bedabot storms off to the cafe[ovl]´[/ovl][po][po]'s[/po][/po][po]backroom.[/po]
-|6_25_3>As the door shuts behind her, a cacophony of industrious noise begins to reverberate across the dining room.
->At first you are greeted with sounds of grinding, cooking machinery whirring to life, and steam being vented.
->Relatively [i]normal[/i] noises for a coffee shop.
-|6_25_4>Then, you start hearing the beating of a hammer on metal.
-|tableware>The clattering of tableware.
-|saw>A saw cutting through wood.
-|whip>A whip being cracked?
-|jackhammer>...is that a jackhammer?
->You start to grow concerned as ever-more outlandish sounds reach your ears.
->You've half a mind to go check up on Coco, to see if she's okay.
-|6_25_5>Right as you're about to get up off of your seat, a loud [b][i]DING[/i][/b] echoes throughout the dining room.
->The kitchen abruptly falls silent.
-|6_25_6>Mere moments later, with a large, proud, beaming smile on her electronic visage, the Bedabot emerges with your hot drink on a dainty little plate.
->You decide not to raise a fuss about the tiny kitchen-fire raging behind her.
->You're certain the sprinkler system has it handled.
->Besides, you don't want to ruin this moment for the obviously-inexperienced robot girl.
-|6_25_7>Your coffee is placed before you with another dignified bow.
-|6_25_8>Thrilled about her own performance, Coco stands next to your table with her head held high and her chest puffed out.
-|6_25_9>Under her prying gaze, you bring the cup to your mouth, and take the tiniest of sips.
+[Рассказчик]
+|6_25_2>С этими словами и вежливым поклоном, Bedabot уходит в [ovl]´[/ovl][po][po]кафетерия[/po][/po][po]заднюю комнату.[/po]
+|6_25_3>Когда дверь закрывается за ней, какофония трудолюбивого шума начинает отскакивать по всей столовой.
+>Сначала вас встречают звуки шлифовки, работающего кулинарного оборудования и выпуска пара.
+>Относительно [i]нормальные[/i] шумы для кофейни.
+|6_25_4>Затем вы начинаете слышать удары молотка по металлу.
+|tableware>Стук посуды.
+|saw>Пила, режущая дерево.
+|whip>Плёск хлыста?
+|jackhammer>...это отбойный молоток?
+>Вы начинаете беспокоиться, поскольку всё более вычурные звуки достигают ваших ушей.
+>У вас есть полмысли пойти проверить Коко, чтобы увидеть, в порядке ли она.
+|6_25_5>Как раз когда вы собираетесь подняться со своего места, громкий [b][i]ДИНЬ[/i][/b] эхом раздается по всей столовой.
+Кухня внезапно затихает.
+|6_25_6>Спустя несколько мгновений, с большой, гордой, лучезарной улыбкой на её электронном лице, Bedabot появляется с вашим горячим напитком на маленьком изящном блюде.
+>Вы решаете не поднимать шум о крошечном пожаре на кухне, бушующем позади неё.
+>Вы уверены, что система спринклеров имеет это в руках.
+>Кроме того, вы не хотите испортить этот момент для очевидно-неопытной девушки-робота.
+|6_25_7>Ваш кофе размещается перед вами с еще одним достойным поклоном.
+|6_25_8>Взволнованная своим собственным выступлением, Коко стоит рядом с вашим столом с головой, поднятой вверх, и надутой грудью.
+|6_25_9>Под её выискивающим взглядом, вы приносите чашку ко рту и делаете самый крошечный глоток.
 >. . .
->Damn, this coffee's pretty good!
->Heck, it might just be the best cup you've ever had!
->Despite all of her clumsiness, the Bedabot clearly knows her business when it comes to brewing hot drinks.
-|6_25_10>When you give her an appreciative nod, she practically squeals out in delight!
+>Черт, этот кофе довольно хорош!
+>К черту, это может быть просто лучшая чашка, которую вы когда-либо имели!
+>Несмотря на всю её неуклюжесть, Bedabot, очевидно, знает свое дело, когда дело доходит до приготовления горячих напитков.
+|6_25_10>Когда вы даете ей одобрительный кивок, она практически визжит от восторга!
 
-[Coffee]
->I'm very glad you like it, Mister!
->You're actually my very first customer!
+[Кофе]
+>Я очень рада, что вам это нравится, сэр!
+>Вы на самом деле мой самый первый клиент!
 
-[Narrator]
->Curious, you ask when Bedabrew opened.
+[Рассказчик]
+>Любопытный, вы спрашиваете, когда открылся Bedabrew.
 
-[Coffee]
->Just this morning!
+[Кофе]
+>Только этим утром!
 
-[Narrator]
->Yet, nobody stopped by until you did?
+[Рассказчик]
+>И все же, никто не заходил, пока вы не пришли?
 
-[Coffee]
->Nope!
->City council says I'm not allowed to open up until 8:30 in the morning.
->By then, people are already rushing to work!
->I tried standing outside to beckon customers in, but they all kinda brushed me off...
->Say, would you mind us taking a picture together?
->Just something to commemorate the occasion!
->Can only have a first client once, right?
+[Кофе]
+>Нет!
+>Городской совет говорит, что мне не разрешается открываться до 8:30 утра.
+>К тому времени люди уже спешат на работу!
+>Я пыталась стоять снаружи, чтобы привлечь клиентов, но все они как-то отмахнулись от меня...
+>Скажите, вы не против, если мы сделаем фотографию вместе?
+>Просто что-то, чтобы увековечить этот случай!
+>Можно иметь первого клиента только один раз, верно?
 
-[Narrator]
-|25_end>You don't see the harm in that.
-|6_26_1>Giving your coffee another sip, you observe as the Bedabot rushes to grab an old-fashioned digital camera.
->Sprinting back your way, she wraps one arm around you, pulling you in close.
+[Рассказчик]
+|25_end>Вы не видите вреда в этом.
+|6_26_1>Делая еще один глоток вашего кофе, вы наблюдаете, как Bedabot спешит схватить старомодную цифровую камеру.
+>Бегая обратно к вам, она обвивает одну руку вокруг вас, притягивая вас близко.
 
-[Coffee]
->Say 'coffee'!
+[Кофе]
+>Скажите 'кофе'!
 
-[Narrator]
-|6_26_2>Before you even have a chance to smile, a bright flash illuminates both of your faces.
->The deed is done.
->Coco flips the camera around, to show you the picture she took.
-|6_26_3>On the device's screen, you notice something peculiar.
->While the Bedabot is shown in full detail, you are kind of depicted as...
->...a grey [i]figure[/i]?
->You ask what all that is about.
->Why are you [i]blurred out[/i]?
+[Рассказчик]
+|6_26_2>Прежде чем вы даже получаете шанс улыбнуться, яркий всплеск освещает оба ваших лица.
+Сделка сделана.
+Коко переворачивает камеру, чтобы показать вам фотографию, которую она сделала.
+|6_26_3>На экране устройства вы замечаете что-то странное.
+>В то время как Bedabot показан в полной детализации, вы как бы изображены как...
+>...серая [i]фигура[/i]?
+>Вы спрашиваете, что всё это значит.
+>Почему вы [i]размыты[/i]?
 
-[Coffee]
->Huh?
->Oh, you mean the privacy filter?
->In Mintai, all recording devices are automatically configured to conceal the identity of Azuki employees!
->It helps preserve the reputation of the company, or at least that's what they say.
->Are you new to the city, Mister?
+[Кофе]
+>Хм?
+>Ох, вы имеете в виду фильтр конфиденциальности?
+>В Минтае все устройства записи автоматически настраиваются для сокрытия личности сотрудников Azuki!
+>Это помогает сохранить репутацию компании, или по крайней мере, это то, что они говорят.
+>Вы новичок в городе, сэр?
 
-[Narrator]
->Yes, you [i]are[/i] new to the city.
->Still, you have to test this out for yourself.
->You whip out your cellphone, and snap a quick picture of yourself.
-|6_26_4>Much to your surprise, you are indeed blurred out!
->A grey blob, with almost no recognizable features.
->You've seen this kind of stuff before, on the news.
->You always figured it was added in post-production.
->Technology really [i]has[/i] come a long way, hasn't it?
->Well, you [i]do[/i] have a walking, talking, coffee-making robot standing right in front of you.
->You guess it hasn't really dawned on you yet, just how futuristic this city really is.
->Living here's going to be [b]awesome[/b]!
->You empty your cup of coffee, and thank the Bedabot for her exquisite service.
->She gives you another courteous bow, as you rise to your feet.
+[Рассказчик]
+>Да, вы [i]новичок[/i] в городе.
+>Тем не менее, вы должны протестировать это для себя.
+>Вы вытаскиваете свой сотовый телефон и делаете быструю фотографию себя.
+|6_26_4>К вашему великому удивлению, вы действительно размыты!
+>Серое пятно, с почти нет узнаваемых черт.
+>Вы видели этот вид вещей раньше, в новостях.
+>Вы всегда думали, что это было добавлено в пост-продакшене.
+>Технологии действительно [i]прошли долгий путь[/i], не так ли?
+>Ну, вы [i]действительно[/i] имеете ходящего, говорящего, готовящего кофе робота, стоящего прямо перед вами.
+>Вы предполагаете, что это еще не действительно проникло в вас, насколько футуристичен этот город на самом деле.
+>Жить здесь будет [b]круто[/b]!
+>Вы опустошаете свою чашку кофе и благодарите Bedabot за её изысканное обслуживание.
+>Она дает вам еще один вежливый поклон, когда вы поднимаетесь на ноги.
 
-[Coffee]
-|6_26_5>Thank you for visiting Bedabrew!
->Please come again soon!
+[Кофе]
+|6_26_5>Спасибо за посещение Bedabrew!
+>Пожалуйста, приходите снова скоро!
 
-[Narrator]
->You definitely will.
+[Рассказчик]
+>Вы определенно будете.
 
-## Apostrophe example: cafe[ovl]´[/ovl][po][po]attached[/po][/po][po]detached[/po]
-## Does NOT play nicely with line breaks, so watch out.
+## Пример апострофа: кафе[ovl]´[/ovl][po][po]прикрепленный[/po][/po][po]отсоединенный[/po]
+## НЕ играет хорошо с разрывами строк, поэтому будьте осторожны.
 
 

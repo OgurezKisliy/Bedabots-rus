@@ -1,113 +1,112 @@
-[Narrator]
-|35_1>The ride to the slums is as smooth as any other.
- You truly, genuinely try your hardest to focus on Rivet's driving, but...
-|35_2>...much like Coco the day before, the old lady keeps on demanding your attention.
- Margaret, or so she's introduced herself,
- keeps chattering on and on about her various relatives.
+[Рассказчик]
+|35_1>Поездка в трущобы такая же плавная, как и любая другая.
+Вы по-настоящему, искренне пытаетесь изо всех сил сфокусироваться на вождении Ривет, но...
+|35_2>...точно как Коко днем ранее, пожилая леди продолжает требовать вашего внимания.
+Маргарет, так она представилась,
+продолжает болтать и болтать о своих различных родственниках.
 
-[TokoMom] ## Margaret Bosu
-|35_4>My grandson's finally getting a job!
- He's never been much for working, that boy.
- He probably hasn't even tried to visit a recruitment office.
-|35_5>But my son, bless his heart, gave his cousin a shot at an internship!
+[TokoMom] ## МаргаретБосу
+|35_4>Мой внук наконец-то получает работу!
+Он никогда не был склонен к работе, этот мальчик.
+Вероятно, он даже не пытался посетить офис по подбору персонала.
+|35_5>Но мой сын, благослови его сердце, дал своему кузину шанс на стажировку!
 
-[Narrator]
-|35_6>An internship, huh? Well, you know a thing or two about those.
- You decide [i]not[/i] to shatter the old lady's hopes.
-|35_7>Instead, you nod and smile politely,
- hoping you'll actually get a chance to learn something new at some point.
- The surrounding scenery gradually changes as the taxi drives through sector M. ## Slide in new environment with delay.
-|35_8>High-rise skyscrapers give way to small-but-still-tall apartment complexes.
- This is where a majority of Mintai's lower middle class live.
->A far cry from the futuristic sleekness of sector J,
- but a comfortable and cozy place to live nonetheless.
->The streets are dotted with many different local stores and bistros,
- completing the residential feeling.
->There are less Bedabots walking around than what you're used to,
- but you still see one here and there.
->While rather densely packed,
- the concrete jungle occasionally makes way for a couple of parks and playgrounds.
->There's even some soccer fields and tennis courts abound.
- A happy worker is a productive worker.
-
-[TokoMom]
-|35_14>When I was a little girl, this place used to be the bustling heart of the city!
- My mom would take me and my brothers here so they could practice their sports.
- I used to be quite the cheerleader back in the day, you know?
-
-[Narrator]
-|35_15>You really don't want to imagine this old lady in a cheerleader uniform.
-|35_16>Endearingly patting Shockitty, you make sure your Bedabot's doing okay.
- She doesn't seem too scared.
- Then again, you haven't really hit the slums yet.
-|35_17>Just then, the cab crosses into sector R.
- The city's aging industrial center. ## Slide in new environment with delay.
-|35_18>You get a good look at the huge central railway depot,
- where lumbering mechanical beasts dump
- hundreds of thousands of tonnes of raw material each day.
->The roads below are congested with all sorts of aging trucks,
- ferrying goods to-and-from the many heavy factories dotting the landscape.
->A lot of the people living in sector M work here.
- Not the most glorious of jobs, but it's a living like any other.
+[Рассказчик]
+|35_6>Стажировка, huh? Ну, вы знаете пару вещей об этом.
+Вы решаете [i]не[/i] разрушать надежды пожилой леди.
+|35_7>Вместо этого, вы киваете и улыбаетесь вежливо,
+надеясь, что у вас действительно будет шанс узнать что-то новое в какой-то момент.
+Окружающий пейзаж постепенно меняется по мере того, как такси едет через сектор M. ## Слайд в новую среду с задержкой.
+|35_8>Небоскребы высокого класса уступают место небольшим, но всё ещё высоким жилым комплексам.
+Это то, где большинство низшего среднего класса Минтая живет.
+Далеко от футуристической элегантности сектора J,
+но тем не менее комфортное и уютное место для жизни.
+Улицы усеяны многими различными местными магазинами и бистро,
+завершая жилую атмосферу.
+Там меньше Bedabots, гуляющих вокруг, чем к чему вы привыкли,
+но вы всё ещё видите одного здесь и там.
+Хотя довольно плотно упаковано,
+бетонные джунгли иногда уступают место нескольким паркам и игровым площадкам.
+Там даже есть некоторые футбольные поля и теннисные корты повсюду.
+Счастливый рабочий - продуктивный рабочий.
 
 [TokoMom]
-|35_21>My husband, rest his soul, worked at the Shirogami Steel Mill for fourty-seven years.
- He was a foreman, until he got the black-lung.
- Then, they transferred him to the office department.
-|35_22>The air here used to be a lot less clean, you know.
- Once upon a time, all those factories belched revolting smoke out into the skies!
- The smog was so thick, you could hardly see your own hands.
-|35_23>Nowadays?
- Barely a fraction of what it was before.
+|35_14>Когда я была маленькой девочкой, это место было шумным сердцем города!
+Моя мама брала меня и моих братьев сюда, чтобы они могли практиковать свой спорт.
+Я раньше была довольно хорошей болельщицей в старые времена, знаете ли?
 
-[Narrator]
-|35_24>Back home, you did read a bit about Azuki's environmental lobbying.
- Forcing factories to install filters and to reduce their emissions and stuff.
->You figured it was all just a bunch of posturing,
- or maybe just a way for them to hamstring their competition.
->If Margaret's telling the truth,
- though, then perhaps the change in policy wasn't all that bad.
- Heck, even if the company had ill intentions, you can't argue with the results.
->Despite being a heavily industrialized zone,
- the skies are clear and the air is breathable.
- Way better than unrestricted pollution, that's for sure.
->Taking an exit ramp off of the highway, the taxi enters sector W. ## Slide in new environment with delay.
- The old, historical city center.
-|35_29>Sector W is widely considered to be a [i]less opulent[/i] part of town.
- That is to say, it's a neglected slum that's home to
- some of the least savory residents of Mintai City.
->The outskirts bordering the industrial district are still somewhat in good shape.
- Sure, there's plenty of liquor stores, fast food and pawn shops around,
- but it still feels like a very livable place.
->Heck, some of the ancient brick-built homes look kind of cozy.
- The true dystopia of the ghetto does not sink in until
- Rivet drives you a bit deeper into the sector.
->The further you go, the more urban decay you witness.
-|35_33>Boarded up windows, abandoned building,
- a copious amount of graffiti littering walls and alleyways.
- Yeah, this really is the bad part of town.
->At least the roads are well-maintained, and there aren't any homeless people around.
- Apparently, Azuki offers free residence to those destitute enough to live here.
->Sure, this might not be the best or the most lawful of districts,
- but at least people won't freeze to death that way.
->Judging by the Azuki logo adorning the many soup kitchens you drive by,
- you reckon even basic sustenance is provided.
->Kind of nice, to see that the poor aren't completely abandoned
- by the wealthy elites in their massive towers.
-|35_38>Shockitty is practically shaking in fear,
- though Margaret doesn't share that sentiment.
- She is entirely undeterred by the sights and sounds of the slums.
+[Рассказчик]
+|35_15>Вы действительно не хотите представлять эту пожилую леди в форме болельщицы.
+|35_16>Очаровательно поглаживая Shockitty, вы убеждаетесь, что ваш Bedabot в порядке.
+Она, кажется, не слишком напугана.
+С другой стороны, вы действительно ещё не попали в трущобы.
+|35_17>Вот тогда такси пересекает в сектор R.
+Стареющий промышленный центр города. ## Слайд в новую среду с задержкой.
+|35_18>Вы хорошо смотрите на огромный центральный железнодорожный депозит,
+где ленивые механические звери выгружают
+сотни тысяч тонн сырого материала каждый день.
+Дороги ниже перегружены всеми видами старых грузовиков,
+перевозящих товары туда и от многих тяжелых фабрик, усекающих ландшафт.
+Многие люди, живущие в секторе M, работают здесь.
+Не самая славная работа, но это жизнь как и любая другая.
 
 [TokoMom]
->Almost there now!
- Just a couple more streets.
- This is where our entire family used to live, until we moved closer to the shore.
->I'll admit, it's seen better days.
- My favorite stores from back then are all closed now.
- They either relocated to fancier parts of town, or they moved out entirely.
+|35_21>Мой муж, почивший с миром, работал на сталелитейном заводе Широгаме сорок семь лет.
+Он был прорабом, пока не получил чёрного легкого.
+Затем, их перевели в офисный отдел.
+|35_22>Воздух здесь раньше был намного чище, знаете ли.
+Когда-то все эти фабрики изрыгали отвратительный дым в небо!
+Смог был таким густым, что вы едва могли видеть свои собственные руки.
+|35_23>В наши дни?\nЕдва ли доля того, что было раньше.
 
-[Narrator]
->Well, so did she, right?
- Can't blame them for seeking a better life.
- After all, that's what you're doing, too!
+[Рассказчик]
+|35_24>Домой, вы действительно читали немного о экологическом лоббировании Azuki.
+Заставляя фабрики устанавливать фильтры и снижать свои выбросы и т.д.
+>Вы полагали, что это всё просто куча позирования,
+или, может быть, просто способ для них подорвать их конкуренцию.
+>Если Маргарет говорит правду,
+хотя, то, возможно, изменение политики не было таким уж плохим.
+К черту, даже если компания имела плохие намерения, вы не можете спорить с результатами.
+>Несмотря на то, что это зона с высокой степенью индустриализации,
+небо чистое, и воздух пригоден для дыхания.
+Гораздо лучше, чем неконтролируемое загрязнение, это точно.
+>Взъехав на съезд с шоссе, такси въезжает в сектор W. ## Слайд в новую среду с задержкой.
+Старый, исторический центр города.
+|35_29>Сектор W широко считается [i]менее роскошной[/i] частью города.
+Это означает, что это пренебрегаемая трущоба, где живут
+некоторые из самых малопривлекательных жителей города Минтай.
+>Окраины, граничащие с промышленным районом, всё ещё в относительно хорошем состоянии.
+Конечно, здесь есть множество магазинов спиртного, фаст-фудов и ломбардов,
+но это всё ещё кажется очень пригодным для жизни местом.
+>К черту, некоторые из древних домов из кирпича выглядят как-то уютно.
+Истинная дистопия гетто не проникает в сознание, пока
+Ривет не везет вас немного глубже в сектор.
+Чем дальше вы идете, тем больше вы становитесь свидетелем городского упадка.
+|35_33>Закрытые окна, заброшенное здание,
+обильное количество граффити, усекающее стены и переулки.
+Да, это действительно плохая часть города.
+>По крайней мере, дороги хорошо содержатся, и вокруг нет бездомных людей.
+Очевидно, Azuki предлагает бесплатное проживание тем, кто достаточно беден, чтобы жить здесь.
+>Конечно, это может быть не лучший или самый законный район,
+но по крайней мере люди не умрут от мороза таким образом.
+>Оценивая по логотипу Azuki, украшающему многие столовые, мимо которых вы едете,
+вы полагаете, что даже основное питание предоставляется.
+>Как-то приятно видеть, что бедные не полностью заброшены
+богатыми элитами в их огромных башнях.
+|35_38>Shockitty практически дрожит от страха,
+хотя Маргарет не разделяет это чувство.
+Она совершенно не останавливается видами и звуками трущоб.
+
+[TokoMom]
+Почти пришли сейчас!
+Ещё пара улиц.
+Это то, где наша вся семья жила, пока мы не переехали ближе к берегу.
+Я признаю, это пережило лучшие дни.
+Мои любимые магазины с тех пор все закрыты сейчас.
+Они либо переместились в более модные части города, либо ушли полностью.
+
+[Рассказчик]
+>Ну, так же и она, правда?
+Нельзя винить их за стремление к лучшей жизни.
+В конце концов, это то, что вы делаете, тоже!
 

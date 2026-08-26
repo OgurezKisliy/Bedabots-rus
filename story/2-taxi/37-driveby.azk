@@ -1,95 +1,95 @@
-[Narrator]
-|37_1>When you emerge from the apartment, you find Rivet smoking, as always.
-|37_2>Her head turns towards you, a mixture of ridicule and contentment on her face.
-|37_3>That's when it happens.
-|37_4>An old, beat-up, black, four-door SUV pulls up alongside the cab.
-|37_5>Your heart sinks and your eyes shoot open wide
- as a compact firearm is thrust out of the passenger-side window.
+[Рассказчик]
+|37_1>Когда вы выходите из квартиры, вы находите Ривет курящей, как всегда.
+|37_2>Её голова поворачивается к вам, смесь насмешки и удовлетворения на её лице.
+|37_3>Вот тогда это происходит.
+|37_4>Старый, избитый, черный, четырехдверный SUV подъезжает рядом с такси.
+|37_5>Ваше сердце падает, и ваши глаза широко открываются
+когда компактное огнестрельное оружие выталкивается из окна со стороны пассажира.
 
-[ShootyThug]
-|37_6>[b]FUCK THESE ROBOT BITCHES!![/b] ## Call the guy Gunman
+[СтреляющийБандит]
+|37_6>[b]ПОШЛИ ВЫ, ЭТИ РОБОТЫ-СУКИ!![/b] ## Назвать парня Стрелком
 
-[Narrator]
-|37_7>Adrenaline floods your system.
- Beset by past trauma, your body tenses up.
- You are caught like a deer in headlights, staring death in the eyes.
-|38_8>Shockitty immediately springs into action, jumping in front of you.
-|38_9>Her presence snaps you back to reality.
- Both Rivet and you are in mortal danger.
+[Рассказчик]
+|37_7>Адреналин заполняет вашу систему.
+Охваченный прошлой травмой, ваше тело напрягается.
+Вы застыли, как олень в фарах, глядя в глаза смерти.
+|38_8>Shockitty немедленно вступает в действие, прыгая перед вами.
+|38_9>Её присутствие возвращает вас к реальности.
+Обе Ривет и вы находитесь в смертельной опасности.
 
-|choice>What do you do? ## CHOICES
-## SAVE RIVET (WARNING SIGNS)
-## SAVE YOURSELF
-
-
-## SAVE RIVET
-|38_10>In the nick of time, you manage to yell for Rivet to get down.
- The trigger is pulled.
- The loud, deafening noise of automatic gunfire rings throughout the streets.
-|38_11>Rivet manages to dodge out of the way.
- You, however, are not so lucky.
-|38_12>You fall to the ground, your consciousness rapidly fading. ## Maybe even fade the background?
-|38_13>Your life is cut short.
-|38_14>. . . ## Image slowly fades.
-## DO SOME GLITCHING OUT HERE, MAYBE REWIND + TEXT DISAPPEARING
-## THEN BACK TO THE CHOICE
+|choice>Что вы делаете? ## ВЫБОРЫ
+## СПАСТИ РИВЕТ (ЗНАКИ ОПАСНОСТИ)
+## СПАСТИ СЕБЯ
 
 
-## SAVE YOURSELF
-|38_15>In the nick of time, you manage to duck behind Shockitty.
- The trigger is pulled.
- The loud, deafening noise of automatic gunfire rings throughout the streets.
-|38_16>Your Bedabot's military-grade components easily deflect the low-calibre rounds.
-|38_17>Tyres screeching against the asphalt, the gangsters make their getaway.
- Your combat-mode companion gives chase,
- her electric prongs sizzling with lethal intent.
-|38_18>Coming to your senses, you swiftly pat yourself down.
- Thankfully, you don't stumble across any bullet holes in the process.
-|38_19>Rivet, on the other hand, is not so lucky.
-|38_20>She heavily clutches her side, slumping down against the front of her taxi.
- A pained cough has synthetic black blood splattering from her mouth;
- lit cigarette landing on the pavement.
-|38_21>You scramble to your feet and rush over to her!
-|38_22>Panicking, you look her over, and ask her if she's okay.
+## СПАСТИ РИВЕТ
+|38_10>В последнюю минуту вам удаётся закричать Ривет опуститься.
+Спусковой крючок нажат.
+Громкий, оглушительный звук автоматической стрельбы разнесся по улицам.
+|38_11>Ривет удаётся уклониться.
+Вы, однако, не так счастливы.
+|38_12>Вы падаете на землю, ваше сознание быстро угасает. ## Возможно даже, затемнить фон?
+|38_13>Ваша жизнь оборывается.
+|38_14>. . . ## Изображение медленно тускнеет.
+## СДЕЛАТЬ КАКОЕ-ТО ЗАГЛИМЕРЗЬЗДЕСЬ, ВОЗМОЖНО ПЕРЕМОТКА + ИСЧЕЗНОВЕНИЕ ТЕКСТА
+## ЗАТЕМ ВОЗВРАЩАТЬСЯ К ВЫБОРУ
 
-[Taxi]
-|38_23>...the hell does it look like?
-|38_24>No, I'm not okay!
- I got shot, you idiot!
 
-[Narrator]
-|38_25>O-oh, yeah!
- Dumb question.
-|38_26>But it's okay!
- She's going to be okay!
- You're going to call an ambulance and-
+## СПАСТИ СЕБЯ
+|38_15>В последнюю минуту вам удаётся спрятаться за Shockitty.
+Спусковой крючок нажат.
+Громкий, оглушительный звук автоматической стрельбы разнесся по улицам.
+|38_16>Военные компоненты вашего Bedabot легко отражают малокалиберные патроны.
+|38_17>Шины визжат по асфальту, бандиты совершают свой побег.
+Ваш компаньон в боевом режиме преследует их,
+её электрические штырьки шипят со смертельной целью.
+|38_18>Придя в себя, вы быстро проверяете себя.
+К счастью, вы не натыкаетесь на какие-либо пулевые отверстия в процессе.
+|38_19>Ривет, с другой стороны, не так счастлива.
+|38_20>Она крепко зажимает свою сторону, опускаясь на переднюю часть своего такси.
+Больной кашель заставляет синтетическую чёрную кровь брызгать из её рта;
+зажжённая сигарета падает на тротуар.
+|38_21>Вы быстро встаете на ноги и спешите к ней!
+|38_22>В панике вы осматриваете её и спрашиваете, в порядке ли она.
 
-[Taxi]
-|38_27>Get me in the goddamn taxi-
-|38_28>-AND DRIVE ME TO THE FUCKING HOSBEDAL!!!
+[Такси]
+|38_23>...на что это похоже?
+|38_24>Нет, я не в порядке!
+Меня ранили, ты идиот!
 
-[Narrator]
-|38_29>Shockitty returns from her unsucessful chase, a concerned look on her face.
- Her blue eyes have returned, and her typical demeanour along with them.
-|38_30>For a moment, you hesitate, uncertain of what to do.
-|38_31>Then, like it did the day before, you resolve sharpens anew.
- Exhaling deeply, you steady yourself.
-|38_32>You can do this.
-|38_33>With grim determination, you scoop Rivet up off of the ground.
- She's surprisingly heavy, for a Bedabot her size,
- but you're big and strong enough to handle a bit of weight.
-|38_34>You carry your boss over to the side of the car,
- and gently put her down on the back seat.
-|38_35>Despite bleeding all over the upholstery,
- she's cognizant enough to buckle herself in.
-|38_36>You sprint over the to driver's side,
- and hurriedly take your place behind the wheel.
-|38_37>You glance over at Shockitty.
- She gives you a small, affirming nod.
-|38_38>It's just like yesterday.
- You've got this.
->You turn the key in the ignition.
- The engine hums to life.
- Here goes nothing.
+[Рассказчик]
+|38_25>О-ох, да!
+Глупый вопрос.
+|38_26>Но всё в порядке!
+Она будет в порядке!
+Вы собираетесь позвонить в скорую и-
+
+[Такси]
+|38_27>Затащи меня в проклятое такси-
+|38_28>-И ВЕДИ МЕНЯ В ПРОКЛЯТУЮ БОЛЬНИЦУ-БОТА!!!
+
+[Рассказчик]
+|38_29>Shockitty возвращается с её несостоявшегося преследования, с обеспокоенным взглядом на её лице.
+Её синие глаза вернулись, и её обычное поведение вместе с ними.
+|38_30>На мгновение вы колеблетесь, не зная, что делать.
+|38_31>Затем, как и вчера, ваша решимость вновь обостряется.
+Выдыхая глубоко, вы успокаиваете себя.
+|38_32>Вы можете это сделать.
+|38_33>С суровой решимостью, вы поднимаете Ривет с земли.
+Она удивительно тяжёлая для Bedabot её размера,
+но вы достаточно большие и сильные, чтобы справиться с небольшим весом.
+|38_34>Вы несёте вашего босса к стороне машины,
+и нежно кладете её на заднее сиденье.
+|38_35>Несмотря на то, что она истекает кровью по обивке,
+она достаточно осознанна, чтобы пристегнуться.
+|38_36>Вы бежите к водительской стороне,
+и поспешно занимаете своё место за рулём.
+|38_37>Вы бросаете взгляд на Shockitty.
+Она дает вам небольшой, утвердительный кивок.
+|38_38>Это точно как вчера.
+Вы можете это сделать.
+Вы поворачиваете ключ в зажигании.
+Двигатель оживает.
+Пойдем, ничего.
 
 

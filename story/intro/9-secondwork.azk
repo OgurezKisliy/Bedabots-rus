@@ -1,28 +1,28 @@
-[Narrator]
-|start>You have a bit of trouble getting out of bed for your second day of work.
-|wake>The first day has left you absolutely knackered.
-|morning_shower>You already feel like it's time for the weekend to arrive, yet that's still three days away...
-|breakfast>Until then, you have little choice but to drag yourself out of bed, and get ready for work.
-|leave>A shower, some breakfast made by Red, and off you go.
-|bedabrew>Even Coco mentions that you look [i]tired[/i] when you stop by Bedabrew for your much-needed morning cup.
-|work>Part of you had hoped that your first day of work was a bit of an [i]anomaly[/i].
-|hide_work>Perhaps things were just [i]extraordinarily[/i] busy on that day in particular.
+[Рассказчик]
+|start>У вас есть небольшие трудности с тем, чтобы встать с кровати для вашего второго дня работы.
+|wake>Первый день оставил вас абсолютно измученным.
+|morning_shower>Вы уже чувствуете, что пришло время для конца недели, но до него все еще три дня...
+|breakfast>До тех пор, у вас мало выбора, кроме как тащить себя из кровати и готовиться к работе.
+|leave>Душ, некоторый завтрак, сделанный Ред, и вы идете.
+|bedabrew>Даже Коко упоминает, что вы выглядите [i]усталым[/i], когда вы заходите в Bedabrew за вашей очень нужной утренней чашкой.
+|work>Часть вас надеялась, что ваш первый день работы был немного [i]аномалией[/i].
+|hide_work>Возможно, вещи были просто [i]исключительно[/i] заняты в тот день особенно.
 |triple_dots>. . .
->You soon find out that, no.
->It was nothing special.
->[i]Every[/i] day is like that.
-|9_28_1>Once again, you play the roles of a janitor, a receptionist, a call center worker, a secretary and a plumber; all-in-one.
-|9_28_2>Even during lunch-break, you are dragged away from your meal to deal with your boss' angry wife on the phone.
-|9_28_3>She's not the only person to yell at you today.
-|9_28_4>A female co-worker asks you to fetch her a can of [i]Brite[/i].
-|9_28_5>You accidentally bring back a bottle of [i]Sepsi[/i] instead.
-|9_28_6>She goes utterly ballistic.
-|9_28_7>By the end of her enraged rant, you are made to apologize, and reminded how lucky you are to have this job in the first place.
-|9_28_8>Entirely unwarranted, but you grit your teeth and bear it.
-|9_28_9>Of course, both the Brite and the Sepsi are coming out of [i]your[/i] paycheck.
-|9_28_10>When it's finally time to go home, you're almost sleepy enough to doze off on the spot.
-|entry>After a bit of trudging, you arrive back at the Jade Dragon.
->You don't even bother undressing.
-|next_day>You head straight for the bedroom, plunge face-first onto your bed, and drift asleep in a matter of minutes.
+>Вы скоро выясняете, что, нет.
+>Это было ничем особенным.
+>[i]Каждый[/i] день такой.
+|9_28_1>Снова и снова, вы играете роли уборщика, секретаря, рабочего колл-центра, секретаря и сантехника; всё-в-одном.
+|9_28_2>Даже во время перерыва на обед, вы отрываетесь от своей еды, чтобы иметь дело с разозленной женой вашего босса по телефону.
+|9_28_3>Она не единственный человек, который орет на вас сегодня.
+|9_28_4>Женская коллега просит вас принести ей банку [i]Brite[/i].
+|9_28_5>Вы случайно приносите обратно бутылку [i]Sepsi[/i] вместо этого.
+|9_28_6>Она становится совершенно взбешенной.
+|9_28_7>К концу её разгневанного речения, вас заставляют извиниться и напоминают, как вы повезли иметь эту работу в первую очередь.
+|9_28_8>Совершенно неоправданно, но вы сжимаете зубы и терпите это.
+|9_28_9>Конечно, и Brite, и Sepsi берутся из [i]вашего[/i] чека.
+|9_28_10>Когда наконец приходит время идти домой, вы почти достаточно сонливы, чтобы вздремнуть на месте.
+|entry>После немногой тяжёлой ходьбы, вы возвращаетесь в Нефритовый Дракон.
+>Вы даже не тратите время на то, чтобы раздеться.
+|next_day>Вы идете прямо в спальню, падаете лицом в кровать и засыпаете в течение нескольких минут.
 
 

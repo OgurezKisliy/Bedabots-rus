@@ -1,30 +1,30 @@
-[Narrator]
+[Рассказчик]
 |start>. . .
 |shock_dot>.....
 
-[Panda]
+[Панда]
 |red_crawling>┻┻┻
 
-[Narrator]
+[Рассказчик]
 |alarm>!!!!!
-|turn_alarm_off>Eager for your first day at your new job, you get up bright and early.
-|sitting>It would appear that Red has anticipated your newfound work zeal...
-|coughing>...or perhaps she was just trying to sneak into your bedroom again.
- You might have unintentionally foiled her plans, this time.
-|standing>You decide not to pry.
- Red, 「calm and collected」, points out that breakfast is served.
-|living_room>You invite your hostess to take Shockitty's place at the table,
- but she insists that she has [b]other needs[/b] to take care of.
-|breakfast>Oh well, all the more food for you to eat.
-|tea>Breakfast is tasty and filling as per usual! ┻
-|checkup>You check up on Shockitty.
- Still snoozing, and you're not about to wake her.
- You hope she'll be feeling better soon.
-|shower>Keeping an eye on the clock, you hop in for a quick shower.
-|package>When you emerge to get dressed,
- you find a brand new outfit delivered to your doorstep;
- courtesy of Takushi Cab Corp.
-|dressed>You don your new work attire with pride.
- A perfect fit!
-|leave>Hoping to make a good first impression,
- you stride out the door to greet the day head-on.
+|turn_alarm_off>В предвкушении вашего первого дня на новой работе, вы встаете свет и рано.
+|sitting>Кажется, что Ред предвидела ваше новое трудовое рвение...
+|coughing>...или, возможно, она просто пыталась снова прокрасться в вашу спальню.
+Вы, возможно, неосознанно сорвали её планы на этот раз.
+|standing>Вы решаете не вникать.
+Ред, «спокойная и собранная», указывает, что завтрак подан.
+|living_room>Вы приглашаете вашу хозяйку занять место Shockitty за столом,
+ но она настаивает, что у неё есть [b]другие потребности[/b], о которых нужно позаботиться.
+|breakfast>Ну что ж, тем больше еды для вас, чтобы поесть.
+|tea>Завтрак вкусный и сытный, как обычно! ┻
+|checkup>Вы проверяете Shockitty.
+Все еще посапывает, и вы не собираетесь её будить.
+Вы надеетесь, что она скоро почувствует себя лучше.
+|shower>Следя за часами, вы заходите на быстрый душ.
+|package>Когда вы выходите, чтобы одеться,
+ вы находите новый комплект одежды, доставленный к вашей двери;
+ благодаря Takushi Cab Corp.
+|dressed>Вы с гордостью надеваете свою новую рабочую одежду.
+Идеальная посадка!
+|leave>Надеясь произвести хорошее первое впечатление,
+вы шагаете за дверь, чтобы встретить день лицом к лицу.

@@ -1,57 +1,57 @@
-[Narrator]
-|40_1>You crack open the door to Rivet's hospital room just a tiny little bit,
- to see if she's asleep.
-|40_2>She's not.
->She looks like shit.
+[Рассказчик]
+|40_1>Вы приоткрываете дверь в больничную комнату Ривет совсем немного,
+чтобы увидеть, спит ли она.
+|40_2>Она не спит.
+>Она выглядит как дерьмо.
 
-[Taxi]
+[Такси]
 |40_4>...%FNAME%?
 
-[Narrator]
->Her voice is faint and soft, raspy and strained.
- Prompted to action, you slowly step into the room.
->Yeah, it's you.
- You brought her a little gift...
-|40_7>Reaching into your coat-pocket, you produce a tiny air freshener,
- just like the ones she likes to hang in her car.
-|40_8>You attach it to the IV-stand, the smell of pinecones combating
- the oppressive odour of anti-septic and anti-biotics.
+[Рассказчик]
+>Её голос тихий и мягкий, хриплый и напряженный.
+Побужденный к действию, вы медленно входите в комнату.
+>Да, это вы.
+Вы принесли ей маленький подарок...
+|40_7>Достая в карман вашего пальто, вы производите крошечный освежитель воздуха,
+точно такой же, как те, которые она любит вешать в своей машине.
+|40_8>Вы прикрепляете его к стойке для капель, запах шишек противодействует
+угнетающему запаху антисептика и антибиотиков.
 
-[Taxi]
-|40_9>...thanks.
+[Такси]
+|40_9>...спасибо.
 
-[Narrator]
-|40_10>That singular word is laden with far too many emotions for you to process right now.
- She clearly isn't just referring to the cheap gift-store present.
- The fact that you kind of saved her life goes completely unspoken.
-|40_11>Instead, you just say that she's welcome.
- And you have another surprise for her.
-|40_12>Reaching into your other coat pocket, you retrieve Rivet's car keys,
- and move to place them atop her nightstand.
+[Рассказчик]
+|40_10>Это одно слово нагружено слишком многими эмоциями, чтобы вы могли обработать их сейчас.
+Она явно не имеет в виду просто дешёвый подарок из магазина подарков.
+Тот факт, что вы как бы спасли её жизнь, совершенно не озвучен.
+|40_11>Вместо этого, вы просто говорите, что она рада.
+И у вас есть ещё один сюрприз для неё.
+|40_12>Достая в другой карман пальто, вы извлекаете ключи от машины Ривет,
+и перемещаетесь, чтобы положить их на её тумбочку.
 
-[Taxi]
-|40_13>Keep-
+[Такси]
+|40_13>Сохраните-
 |40_14>-...!
-|40_15>...keep them.
+|40_15>...сохраните их.
 
-[Narrator]
-|40_16>While you don't quite feel like you've [i]earned[/i] this honor,
- it clearly means a lot to her.
-|40_17>You don't have the heart to object to such a meaningful gesture.
- Thanking Rivet, you tuck the car keys away again.
-|40_18>Just then, the nurse walks into the room.
+[Рассказчик]
+|40_16>Хотя вы не совсем чувствуете, что вы [i]заслужили[/i] эту честь,
+это, очевидно, много значит для неё.
+|40_17>У вас нет сердца возражать против такого значимого жеста.
+Благодаря Ривет, вы снова убираете ключи от машины.
+|40_18>В этот момент медсестра входит в комнату.
 
-[HospitalNurse]
-|40_19>Visiting hours are officially over, mister Kone.
- Miss DR1V3 here needs her rest.
+[БольничнаяМедсестра]
+|40_19>Часы посещения официально закончились, господин Коне.
+Мисс DR1V3 нуждается в своём отдыхе.
 
-[Narrator]
-|hideNurse>That she does.
-|hideRivet>You bid your farewell to Rivet,
- before getting escorted out of the intensive care ward.
-|40_20>Your thoughts numbed with dozens of conflicting emotions, 
- you empty-mindedly head right back to the taxi.
-|40_21>You slip into the driver's seat,
- and with Shockitty next to you,
- you head on back to the Jade Dragon.
+[Рассказчик]
+|hideNurse>Она действительно.
+|hideRivet>Вы прощаетесь с Ривет,
+прежде чем вас выводят из отделения интенсивной терапии.
+|40_20>Ваши мысли онемели от десятков противоречивых эмоций,
+вы пустомысленно направляетесь прямо к такси.
+|40_21>Вы проскальзываете на водительское сиденье,
+и с Shockitty рядом с вами,
+вы возвращаетесь обратно в Нефритового Дракона.
 

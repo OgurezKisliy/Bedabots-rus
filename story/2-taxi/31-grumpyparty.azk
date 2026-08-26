@@ -1,140 +1,140 @@
-[Narrator]
+[Рассказчик]
 |start>. . .
-|zoom>Your flawless parallel parking left Rivet completely dumbstruck.
- Together with Coco, you herded the astonished robot into Bedabrew.
-|angry>Now, it would seem that a bout of grumpiness has befallen your mentor.
- You reckon she's upset that you didn't make a fool out of yourself.
-|faceplant>Too bad.┳
-|ding>Oh!
- The milkshakes must be ready.
+|zoom>Ваше безупречное параллельное паркование оставило Ривет совершенно ошеломленной.
+Вместе с Коко вы загнали удивленного робота в Bedabrew.
+|angry>Теперь, кажется, приступ хмурости напал на вашего наставника.
+Вы полагаете, что она расстроена тем, что вы не сделали из себя дурака.
+|faceplant>Жаль.┳
+|ding>Ох!
+Молочные коктейли, должно быть, готовы.
 
-[Coffee]
-|31_6>Tadaaah!♪♪♪
+[Кофе]
+|31_6>Таддааах!♪♪♪
 
-[Narrator]
-|31_7>Clinking your glasses together, you toast to the future of Bedabrew.
-|31_8>Once again, Coco endearingly gets chocolate milkshake all over her virtual face.
+[Рассказчик]
+|31_7>Стукая вашими бокалами вместе, вы поднимаете тост за будущее Bedabrew.
+|31_8>В очередной раз, Коко очаровательно размазывает шоколадный молочный коктейль по своему виртуальному лицу.
 
-[Taxi]
+[Такси]
 |31_9>. . .
-|31_10>I've got work to get back to.
-|leaving>Thanks for the milkshake.
- You're off the hook for today, %FNAME%.
-|smoking>Same time tomorrow, near Toko Data.
- Details have been sent to your inbox.
+|31_10>У меня есть работа, на которую нужно вернуться.
+|leaving>Спасибо за молочный коктейль.
+Вы свободны сегодня, %FNAME%.
+|smoking>В то же время завтра, недалеко от Toko Data.
+Детали были отправлены в ваш ящик.
 
-[Narrator]
-|31_13>With those words, and nothing more, Rivet promptly departs.
-|31_14>With her departure, it feels like a burden has been lifted off of your shoulders.
-|31_15>This whole ordeal, from start to finish, has felt like one big fever dream.
- At least you managed to make an impression.
- Whether it's a good or a bad one, you'll find out tomorrow.
+[Рассказчик]
+|31_13>С этими словами, и ничем более, Ривет быстро уходит.
+|31_14>С её уходом, кажется, что бремя было снято с ваших плеч.
+|31_15>Эта вся история, от начала до конца, казалась одним большим лихорадочным сном.
+Хотя бы вам удалось произвести впечатление.
+Хорошее это или плохое, вы узнаете завтра.
 
-[Coffee]
-|31_16>So, she's your boss now?
+[Кофе]
+|31_16>Итак, она теперь ваш босс?
 
-[Narrator]
-|31_17>Clearing your head, you affirm that yes, you work for Rivet now.
- You got a promotion.
+[Рассказчик]
+|31_17>Очищая голову, вы подтверждаете, что да, вы работаете на Ривет теперь.
+Вы получили повышение.
 
-[Coffee]
-|31_18>Wow. ┫
- So this is a big day for you, too, huh?
+[Кофе]
+|31_18>Вау. ┫
+Итак, это большой день и для вас, да?
 
-[Narrator]
-|31_19>Yeah.
- You guess it is.
- Your first day at your new job. ╋
-|31_20>You can't tell whether Rivet likes you or hates you.
- But hey, at least you're not an intern anymore.
+[Рассказчик]
+|31_19>Да.
+Вы полагаете, что это так.
+Ваш первый день на новой работе. ╋
+|31_20>Вы не можете сказать, нравится ли вам Ривет или ненавидит вас.
+Но, эй, по крайней мере, вы больше не стажер.
 |31_21>.................................................................
- A small stretch of content silence blooms between the two of you.
- .................................................................
-|31_22>Having emptied your milkshake, you grab Rivet's untouched glass...
-|31_23>...and have a little sip.
- Unsurprisingly, it's [b]amazing[/b]!
-|31_24>Then, a question that's been brewing at the back of your mind casually slips out.
-|31_25>Is it true that Coco is... ownerless?
-|31_26>For a moment, Coco looks like she's taken aback-
-|31_27>-before letting out a soft, quiet sigh.
+Небольшой отрезок содержательного молчания расцветает между вами двоими.
+.................................................................
+|31_22>После того, как вы опустошили свой молочный коктейль, вы берете нетронутый бокал Ривет...
+|31_23>...и делаете маленький глоток.
+Неудивительно, что это [b]великолепно[/b]!
+|31_24>Затем, вопрос, который долго бурлил в глубине вашего разума, случайно срывается.
+|31_25>Правда ли, что Коко... бесхозяйная?
+|31_26>На мгновение, Коко выглядит так, как будто она поражена-
+|31_27>-прежде чем издать мягкий, тихий вздох.
 
-[Coffee]
-|31_28>Yeah.
- I don't have an owner.
-|31_29>Not anymore, that is.
+[Кофе]
+|31_28>Да.
+У меня нет владельца.
+|31_29>Больше нет, это так.
 
-[Narrator]
-|31_30>Oh?
- She used to have an owner?
+[Рассказчик]
+|31_30>Ох?
+У неё раньше был владелец?
 
-[Coffee]
-|31_31>Well, yeah!
- All Bedabots have an owner at some point.
-|31_32>Mine was a sweet lady who...
+[Кофе]
+|31_31>Ну, да!
+Все Bedabots имеют владельца в какой-то момент.
+|31_32>Мой был милой леди, которая...
 
-[Narrator]
-|31_33>Coco falls silent.
- You can tell that this is a touchy subject for her.
-|31_34>With a gentle nod and a soft smile,
- you give her all the time that she needs.
+[Рассказчик]
+|31_33>Коко замолкает.
+Вы можете сказать, что это деликатная тема для неё.
+|31_34>С нежным кивком и мягкой улыбкой,
+вы даёте ей всё время, которое ей нужно.
 
-[Coffee]
+[Кофе]
 |31_35>. . .
-|31_36>She didn't have any family.
- So when she... [i]passed away[/i]...
- ...I inherited all of her stuff -- including myself.
-|31_37>That's how I became ownerless.
- I've been free to follow my dreams ever since.
-|31_38>Er, wait- self-owned, I guess...?
-|31_39>My dream was to open my very own coffee shop.
- I moved to Mintai, bought this lovely place,
- and then we met on the opening day.♪
+|31_36>У неё не было никакой семьи.
+Поэтому, когда она... [i]умерла[/i]...
+...Я унаследовала всё её имущество - включая себя.
+|31_37>Вот как я стала бесхозяйной.
+Я была свободна следовать своим мечтам с тех пор.
+|31_38>Эр, подожди - самоуправляемая, я думаю...?
+|31_39>Моя мечта была открыть свою собственную кофейню.
+Я переехала в Минтай, купила это прекрасное место,
+и затем мы встретились в день открытия.♪
 
-[Narrator]
-|31_40>You're very happy that you stopped on by.
+[Рассказчик]
+|31_40>Вы очень рады, что вы зашли.
 
-[Coffee]
-|31_41>Yeah...┫
- I'm very happy to have met you, too!
-|31_42>You know...┠
- uhm...┠┠
-|31_43>Evenifyouhadn'tgivenmeallofthatmoney
- you'dstillbemybestfriendinthe[b]wholewideworld[/b]!!!
+[Кофе]
+|31_41>Да...┫
+Я очень рада познакомиться с вами тоже!
+|31_42>Вы знаете...┠
+э-э...┠┠
+|31_43>Дажееслибывынедалимневсетеэтиденьги
+выбылибымоимлучшимдругомв[b]целомширокоммире[/b]!!!
 
-[Narrator]
-|31_44>Best friends. ┫
- You wonder if maybe, one day, the two of you can grow to become something more.
-|31_45>Sure, Rivet might have been teasing you a bit earlier,
- but you can't deny that you're at least a little bit interested.
-|31_46>You're not about to tell Coco that, though.
-|31_47>Instead, you give a heartfelt thank you.
- As for the money?
-|31_48>Anyone in your position would have done the same thing.
-|31_49>A blatant lie, but one you're both willing to believe right now.
-|thumbsup>And hey, with her new opening hours,
- she'll do just fine by herself, right?
+[Рассказчик]
+|31_44>Лучшие друзья. ┫
+Вы гадаете, может быть, однажды вы двое можете вырасти, чтобы стать чем-то большим.
+|31_45>Конечно, Ривет, возможно, дразнила вас немного ранее,
+но вы не можете отрицать, что вы хотя бы немного заинтересованы.
+|31_46>Тем не менее, вы не собираетесь говорить это Коко.
+|31_47>Вместо этого, вы благодарите от всего сердца.
+А что касается денег?
+|31_48>Любой в вашем положении сделал бы то же самое.
+|31_49>Открытая ложь, но одна, в которую вы оба готовы поверить прямо сейчас.
+|thumbsup>И эй, с её новыми часами открытия,
+она будет отлично справляться одна, правда?
 
-[Coffee]
-|31_51>Yeah, it's gonna be great!!
- I'll have so many customers to serve!
- I can't wait!♪
-|31_52>I'll always have time for you, though, %FNAME%.┫
- Feel free to stop on by whenever! ┻
-|31_53>And umm-
-|31_54>Uhhhhmmmmmmmmm.........┠┠┠
-|31_55>If you ever have something you need to get off your chest, y-you can tell me.
+[Кофе]
+|31_51>Да, это будет замечательно!!
+У меня будет так много клиентов для обслуживания!
+Я не могу дождаться!♪
+|31_52>Я всегда буду иметь время для вас, хотя, %FNAME%.┫
+Не стесняйтесь заходить когда угодно! ┻
+|31_53>И эээ-
+|31_54>Ээхххмммммммм.........┠┠┠
+|31_55>Если у вас когда-нибудь будет что-то, что вам нужно выговорить, в-вы можете сказать мне.
 
-[Narrator]
->Something you need to get off your chest?
- Well, of course you'll tell her when something's bothering you.
- After all, she's your [b]best friend[/b]!
+[Рассказчик]
+>Что-то, что вам нужно выговорить?
+Ну, конечно, вы скажете ей, когда что-то беспокоит вас.
+В конце концов, она ваш [b]лучший друг[/b]!
 
-[Coffee]
-|31_56>Then it's a promise!
- We'll be best friends forever!!
+[Кофе]
+|31_56>Тогда это обещание!
+Мы будем лучшими друзьями навсегда!!
 
-[Narrator]
-|31_57>You sure will.
-|31_58>Bidding Coco farewell, you step out the door, and head back to your apartment.
- Time to go see what Shockitty's up to.
+[Рассказчик]
+|31_57>Вы наверняка будете.
+|31_58>Прощаясь с Коко, вы выходите за дверь и направляетесь обратно в свою квартиру.
+Время пойти посмотреть, что делает Shockitty.
 

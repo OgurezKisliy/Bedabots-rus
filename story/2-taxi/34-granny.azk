@@ -1,89 +1,89 @@
-[Narrator]
-|34_1>Together with Shockitty,
- you arrive at the street adjacent to your previous workplace.
- The weather's a bit better this time around, though the skies are still overcast.
-|34_2>Just like yesterday, Rivet is having a smoke while waiting for you.
-|34_3>When she turns to face you, her eyes briefly flash with some newfound respect.
-|34_4>Then, she notices you holding hands with Shockitty.
+[Рассказчик]
+|34_1>Вместе с Shockitty,
+вы прибываете на улицу, прилегающую к вашему предыдущему рабочему месту.
+Погода немного лучше в этот раз, хотя небо по-прежнему пасмурно.
+|34_2>Точно как вчера, Ривет курит, ожидая вас.
+|34_3>Когда она поворачивается, чтобы посмотреть на вас, её глаза на мгновение вспыхивают с некоторым новым уважением.
+|34_4>Затем она замечает, что вы держите за руку с Shockitty.
 
-[Taxi]
-|34_5>Haaa?┌
- What's with the stray cat?
-|34_6>Actually, don't answer that.
- Just get in the damn car.
-|34_8>Let me guess,
- another [i]friend[/i] you just so happened to meet on the way over here?
+[Такси]
+|34_5>Хааа?┌
+Что с бездомной кошкой?
+|34_6>На самом деле, не отвечайте на это.
+Просто сядьте в эту проклятую машину.
+|34_8>Позвольте мне догадаться,
+ещё один [i]друг[/i], которого вы так и встретили по пути сюда?
 
-[Narrator]
-|34_9>Well, no. Shockitty is yours.
- She wanted to come along with.
- You hope that's okay?
-[Taxi]
-|34_10>...Haa-┳
+[Рассказчик]
+|34_9>Ну, нет. Shockitty ваша.
+Она хотела пойти вместе.
+Вы надеетесь, что это нормально?
+[Такси]
+|34_10>...Хаа-┳
  
- [Narrator]
-|34_11>Rivet's jaded eyes slowly drift from Shockitty to you,
- then back to her, and back to you again.
+ [Рассказчик]
+|34_11>Усталые глаза Ривет медленно скользят от Shockitty к вам,
+затем обратно к ней, и снова к вам.
 
-[Taxi]
-|34_12>You, a farmboy...
- ...own a Bedabot?
+[Такси]
+|34_12>Вы, фермерский мальчик...
+...владете Bedabot?
 
-[Narrator]
-|34_13>Yeah!
- You are the proud owner of a SH0CK/K1TTY model.
- Though you like to call her Shockitty.
-|34_14>Rivet falls silent yet again, idly eyeing you up and down.
+[Рассказчик]
+|34_13>Да!
+Вы гордый владелец модели SH0CK/K1TTY.
+Хотя вы называете её Shockitty.
+|34_14>Ривет снова молчит, беззаботно оглядывая вас сверху вниз.
 
-[Taxi]
-|34_15>%FNAME%, why are you working for Takushi Cab Corp.?
+[Такси]
+|34_15>%FNAME%, почему вы работаете в Takushi Cab Corp.?
 
-[Narrator]
-|34_16>Huh?
- What does she mean?
+[Рассказчик]
+|34_16>Хм?
+Что она имеет в виду?
 
-[Taxi]
-|34_17>You have your own personal Bedabot.
- Why are you an assistant taxi driver?
+[Такси]
+|34_17>У вас есть ваш собственный личный Bedabot.
+Почему вы помощник водителя такси?
 
-[Narrator]
-|34_18>Oh. Oh! Yeah, you can see why she's confused.
- Still, it's kind of a long story.
- Not one you're particularly keen on sharing right now.
-|34_19>Hey, look!
- It's your former boss, Mr. Bosu!
- And he's accompanied by an elderly lady.
+[Рассказчик]
+|34_18>Ох. Ох! Да, вы можете видеть, почему она путается.
+Тем не менее, это своего рода длинная история.
+Не та, которую вы особенно желаете поделиться сейчас.
+|34_19>Эй, посмотрите!
+Это ваш бывший босс, господин Босу!
+И он сопровожден пожилой леди.
 
-[TokoBoss]
-|34_20>Alright, alright, here's your cab, ma.
- You stay safe, now.
- I'll come pick you up after work, okay?
+[НачальникТоко]
+|34_20>Ладно, ладно, вот ваше такси, мама.
+Будьте в безопасности.
+Я приду забрать вас после работы, хорошо?
 
-[TokoMomUnknown] ## Granny Bosu
-|34_21>Yes, yes, dearie.
- Do bring your cousin a present, won't you?
+[TokoMomUnknown] ## БабушкаБосу
+|34_21>Да, да, дорогая.
+Принесёте своему кузину подарок, не так ли?
 
-[TokoBoss]
-|34_22>A gift?!
- For that lousy, no-good, deadbeat son of a-
-
-[TokoMomUnknown]
-|34_23>[b]Yatsuro Bosu![/b]
- You will [b]not[/b] speak ill of your family!
- One more word out of your mouth, and I'll have to teach you some respect, young man!
-
-[TokoBoss]
-|34_24>Alright, ma. ┠
- I-I'll get him something, just settle down. ┠┠
- Now go on, get in the cab. Don't leave the nice people waiting.
-
-[Narrator]
-|34_25>Without even sparing you a glance,
- your former boss corrals his mother into the back seat.
- As quickly as he came, he absconds the scene once more.
+[НачальникТоко]
+|34_22>Подарок?!
+За этого жалкого, плохого, бездельника сына -
 
 [TokoMomUnknown]
-|34_26>Hello, dearies. One-way trip to sector W, please.
- The Watery Willow, to be precise.
- I'm going to visit my grandson!
+|34_23>[b]Яцууро Босу![/b]
+Вы [b]не[/b] будете плохо говорить о своей семье!
+Ещё одно слово из вашего рта, и мне нужно будет научить вас некоторому уважению, молодой человек!
+
+[НачальникТоко]
+|34_24>Ладно, мама. ┠
+Я-я дам ему что-то, просто успокойтесь. ┠┠
+Теперь идите, садитесь в такси. Не заставляйте хороших людей ждать.
+
+[Рассказчик]
+|34_25>Даже не бросив на вас взгляд,
+ваш бывший босс загоняет свою мать на заднее сиденье.
+Так же быстро, как он пришёл, он снова убегает со сцены.
+
+[TokoMomUnknown]
+|34_26>Здравствуйте, дорогие. Поездка в один конец в сектор W, пожалуйста.
+Водяная ива, для точности.
+Я собираюсь навестить своего внука!
 

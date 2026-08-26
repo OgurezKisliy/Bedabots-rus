@@ -1,125 +1,125 @@
-[Narrator]
-|29_1>For the better half of an hour,
- you and Rivet sit and smoke,
- completely oblivious to the outside world.
-|29_2>The rain dwindles before stopping completely.
- A distant rainbow emerges, reminding you of home.
- The revelation that Coco is ownerless bounces back and forth through your mind.
-|29_3>You are slightly too inebriated to make much sense of it.
- You thought you knew a decent amount about Bedabots,
- but you guess you still have a lot to learn.
-|29_4>Thinking about Coco, you can practically picture her in your hazy mind.
-|29_5>You imagine her in the distance, emerging from the main entrance.
-|29_6>Walking towards you with a big smile on her face.
- Getting closer, and closer, and-
- Uh- wait.
-|29_7>That's not a hallucination at all!
-|29_8>[b]Coco's coming back![/b]
-|29_9>Voicing your distress, you turn to Rivet.
+[Рассказчик]
+|29_1>Более половины часа,
+вы и Ривет сидите и курите,
+полностью не зная о внешнем мире.
+|29_2>Дождь уменьшает, прежде чем полностью остановиться.
+Дальняя радуга появляется, напоминая вам о доме.
+Открытие того, что Коко бесхозяйная, подпрыгивает взад и вперед через ваш разум.
+|29_3>Вы немного слишком опьянены, чтобы понимать это.
+Вы думали, что вы знаете приличное количество о Bedabots,
+но вы полагаете, что вам все еще есть чему научиться.
+|29_4>Думая о Коко, вы практически можете представить её в вашем затуманенном разуме.
+|29_5>Вы представляете её вдали, выходящую из главного входа.
+|29_6>Идущую к вам с большой улыбкой на её лице.
+Приближающуюся, и приближающуюся, и-
+Ух- подождите.
+|29_7>Это не галлюцинация вообще!
+|29_8>[b]Коко возвращается![/b]
+|29_9>Выражая своё бедствие, вы поворачиваетесь к Ривет.
 
-[Taxi]
-|29_10>Hmmm?
- What's the matter, kiddo?
-|29_11>Don't want your [b][i]girlfriend[/i][/b] to see you like this?
+[Такси]
+|29_10>Хммм?
+В чем дело, малыш?
+|29_11>Не хотите, чтобы ваша [b][i]девушка[/i][/b] видела вас таким?
 
-[Narrator]
+[Рассказчик]
 |29_12>┓┗┗┗
- Struggling for words, your thoughts bounce back-and-forth between Rivet and Coco.
- ┣┣┣┛
+Борясь за слова, ваши мысли прыгают взад и вперед между Ривет и Коко.
+┣┣┣┛
 
-[Taxi]
+[Такси]
 |29_13>┌
 
-[Narrator]
-|29_14>Rivet lets you simmer in distress for a few moments more.
+[Рассказчик]
+|29_14>Ривет позволяет вам вариться в бедствии еще несколько моментов.
 
-[Taxi]
-|29_15>Alright, settle down-
-|29_16>-you wuss!
+[Такси]
+|29_15>Ладно, успокойтесь-
+|29_16>-вы слабак!
 
-[Narrator]
-|29_17>Rivet presses a button, activating the taxi's powerful air circulation system.
-|29_18>A multitude of vents open all around,
- pushing out the smoke while sucking in fresh air from the outside.
-|29_19>In a matter of seconds, the heavy fog starts to lift,
- the car visibly expelling weed fumes.
-|29_20>To take care of the lingering smell,
- your boss reaches into the glovebox to produce
- a car freshener shaped like a pine tree.
+[Рассказчик]
+|29_17>Ривет нажимает кнопку, активируя мощную систему циркуляции воздуха такси.
+|29_18>Множество вентиляционных отверстий открываются вокруг,
+выталкивая дым, втягивая свежий воздух снаружи.
+|29_19>В течение нескольких секунд плотный туман начинает подниматься,
+машина видимо выталкивает дым марихуаны.
+|29_20>Чтобы позаботиться о оставшемся запахе,
+ваш босс достает в перчаточный ящик, чтобы произвести
+освежитель воздуха в форме сосны.
 
-[Taxi]
-|29_21>There we go.
- Good as new.
+[Такси]
+|29_21>Вот и всё.
+Как новый.
 
-[Narrator]
-|29_22>Right on time.
- Coco enters the taxi.
+[Рассказчик]
+|29_22>В самый раз.
+Коко входит в такси.
 
-[Coffee]
-|29_23>I did it! I convinced the council! ♪
- Bedabrew can stay open way longer each day! ♪♪
- Maybe I can get some actual customers now!! ♪♪♪
+[Кофе]
+|29_23>Я сделала это! Я убедила совет! ♪
+Bedabrew может оставаться открытым гораздо дольше каждый день! ♪♪
+Может быть, я смогу получить некоторых настоящих клиентов сейчас!! ♪♪♪
 
-[Narrator]
-|29_24>You give Coco some well-earned congratulations.
- You're super happy for her!
- This is very exciting news!
+[Рассказчик]
+|29_24>Вы даете Коко хорошо заслуженные поздравления.
+Вы супер счастливы за неё!
+Это очень волнующие новости!
 
-[Taxi]
-|29_25>Yeah. Good for you.
- Now, where do you need to go?
+[Такси]
+|29_25>Да. Хорошо для вас.
+Теперь, куда вам нужно пойти?
 
-[Coffee]
-|29_26>Let's go celebrate with some milkshakes!
- Back to Bedabrew, please!
+[Кофе]
+|29_26>Давайте отметим это с молочными коктейлями!
+Назад в Bedabrew, пожалуйста!
 
-[Taxi]
-|29_27>Of course, dear customer.┌
- Let's head back.
-|29_28>%FNAME% Kone, surely you can drive us there, right?
+[Такси]
+|29_27>Конечно, дорогой клиент.┌
+Пойдем назад.
+|29_28>%FNAME% Коне, наверняка вы можете отвезти нас туда, правда?
 
-[Narrator]
-|29_29>H-HUH?!
- She wants [b]you[/b] to drive?!
- After what you just did?
+[Рассказчик]
+|29_29>Г-ГЫ?!
+Она хочет, чтобы [b]вы[/b] везли?!
+После того, что вы только что сделали?
 
-[Taxi]
-|29_30>Is there a problem, rookie?
- You [i]were[/i] paying attention on the way up here, right?
- By now, you should know everything you need to know, [b]right[/b]?
+[Такси]
+|29_30>Есть проблема, новичок?
+Вы [i]обращали внимание[/i] по пути сюда, правда?
+К этому моменту, вы должны знать всё, что нужно знать, [b]правда[/b]?
 
-[Narrator]
-|29_31>W-well┠, you probably [i]could[/i] drive the taxi╋, but you really shouldn't┠-
+[Рассказчик]
+|29_31>Э-ээ┠, вы, вероятно, [i]могли бы[/i] вести такси╋, но вы действительно не должны┠-
 
-[Coffee]
-|29_32>Come on, %FNAME%!
- You can do this!
- [b]I believe in you![/b]
+[Кофе]
+|29_32>Давайте, %FNAME%!
+Вы можете сделать это!
+[b]Я верю в вас![/b]
 
-[Narrator]
+[Рассказчик]
 |29_33>┫
- A tender chord is struck deep inside of you.
-|29_34>Gathering courage, you inhale deeply, filling your lungs with fresh air.
-|29_35>Your nerves steeled and your hazy mind [i]mostly[/i] cleared,
- you accept Rivet's half-hearted challenge,
- surprising both her and yourself.
+Нежная струна поражена глубоко внутри вас.
+|29_34>Собрав мужество, вы глубоко вдыхаете, наполняя свои легкие свежим воздухом.
+|29_35>Ваши нервы укреплены, и ваш затуманенный разум [i]в основном[/i] очищен,
+вы принимаете полуполовинчатый вызов Ривет,
+удивляя как её, так и себя.
 
-[Taxi]
-|29_36>Hmph! Alright, hot-shot.
- Get in the driver's seat.
- Let's see what you're made of.
+[Такси]
+|29_36>Хмф! Ладно, крутой паренек.
+Садитесь на водительское сиденье.
+Давайте посмотрим, из чего вы сделаны.
 
-[Narrator]
-|29_37>Right.
- No backing out now.
-|29_38>Are you really going to be able to drive, though?
- In this state?
-|29_39>Your boss sure does seem to think so.
-|29_40>Or maybe she's just too hard-headed to admit that this is a bad idea.
-|29_41>Whatever the case, she won't fold, and neither will you.
-|29_42>You shrug off the faint look of anxiety on Rivet's face as you grab the wheel.
- If she thinks you're going to back out now, she's dead wrong.
->You turn the key in the ignition.
- The engine hums to life.
- Here goes nothing.
+[Рассказчик]
+|29_37>Правильно.
+Нет возврата сейчас.
+|29_38>Сможете ли вы действительно водить, хотя?
+В этом состоянии?
+|29_39>Ваш босс, кажется, действительно так думает.
+|29_40>Или, может быть, она просто слишком упрямая, чтобы признать, что это плохая идея.
+|29_41>Что бы ни было, она не сложится, и вы тоже нет.
+|29_42>Вы отряхиваете тонкое выражение беспокойства на лице Ривет, когда вы берете руль.
+Если она думает, что вы собираетесь отступить сейчас, она полностью не права.
+Вы поворачиваете ключ в зажигании.
+Двигатель оживает.
+Пойдем, ничего.
 

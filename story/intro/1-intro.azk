@@ -1,194 +1,194 @@
-[Narrator]
->You are %FNAME% Kone.
->You are a young man, born on a farmstead on the distant outskirts of a corporation-controlled megacity.
-|1_1_1>You grew up with your father and his robotic companion, an Azuki Corporation Bedabot of model M0MM3.
->You have no recollection of your real mother, but M0MM3 was always there to take care of you.
->Your father is very fortunate to be the owner of such an advanced piece of technology.
->You've always wondered how he managed to afford his personal Bedabot-assistant.
+[Рассказчик]
+>Вы - %FNAME% Коне.
+>Вы - молодой человек, родившийся на ферме на отдаленной окраине мегаполиса, контролируемого корпорацией.
+|1_1_1>Вы выросли со своим отцом и его роботизированным компаньоном, роботом-компаньоном Bedabot корпорации Azuki модели M0MM3.
+>Вы не помните свою настоящую мать, но M0MM3 всегда была рядом, чтобы заботиться о вас.
+>Ваш отец очень повезло, что он владелец такой продвинутой технологии.
+>Вы всегда задавались вопросом, как он смог позволить себе личного помощника Bedabot.
 
-[Dad]
->I'll tell you one day, when you're all grown up.
-
-
-[Narrator]
-|1_1_2>Over the course of your childhood, you were infatuated with the shining lights of the coastal holdings of Azuki Corporation, formally known as the city of Mintai.
->For as long as you can remember, the city's floodlights have drawn in your imagination like a moth to flame.
->Monolithic structures, beaming corporate logos as far as the moon itself, act as captivating beacons.
->You practically begged your father to be allowed to go study at a fancy inner-city high school, yet he adamantly refused.
-|1_1_3>In the end, you wound up getting schooled at a rural town, not too far away from your home.
->Commuting by foot never sat well with you, but dad insisted.
-
-[Dad]
->All that walking will prepare you for life on the farm!
+[Папа]
+>Я расскажу тебе как-нибудь, когда ты вырастешь.
 
 
-[Narrator]
+[Рассказчик]
+|1_1_2>В течение всего вашего детства вы были увлечены сияющим светом прибрежных владений корпорации Azuki, официально известной как город Минтай.
+>С тех пор, как вы себя помните, прожекторы города привлекали ваше воображение, как мотыль на пламя.
+>Монументальные сооружения, транслирующие корпоративные логотипы вплоть до самой луны, служат завораживающими маяками.
+>Вы практически умоляли отца позволить вам пойти учиться в престижную среднюю школу в центре города, но он решительно отказал.
+|1_1_3>В итоге вы получили образование в сельской деревне, не слишком далеко от вашего дома.
+>Пешая дорога в школу вам не очень нравилась, но папа настоял.
+
+[Папа]
+>Вся эта ходьба подготовит вас к жизни на ферме!
+
+
+[Рассказчик]
 |1_end>. . .
-|1_2_1>Your early school life was drab and boring.
->You never quite excelled in any one field, nor did you ever lag behind the pace of your education.
-|1_2_2>A perfectly average student, in a class full of farm kids.
->The only thing exceptional about you, were your hopes and dreams.
->Your ever-persistent ambition to move to the city.
->There was only one other kid in your class who had urban aspirations.
+|1_2_1>Ваша ранняя школьная жизнь была серой и скучной.
+>Вы никогда не выделялись в какой-либо одной области, но и не отставали от темпа своего образования.
+|1_2_2>Совершенно обычный ученик, в классе, полном детей с ферм.
+>Единственным выдающимся в вас были ваши надежды и мечты.
+>Ваша непрекращающаяся амбиция переехать в город.
+>В вашем классе был только один другой ребенок, который стремился к городской жизни.
 
-|1_2_3>Teki Kodomo.
->A rich boy, born into an affluent family.
->Major stakeholders in the Azuki Corporation, the Kodomo estate were wealthy beyond belief.
->As such, it was surprising to see one of their younger members enrolled in a public school in the middle of nowhere.
->Normally, people of their status would either receive home schooling, or go through a rigorous education fit solely for the elite.
+|1_2_3>Теки Кодомо.
+>Богатый мальчик, родившийся в обеспеченной семье.
+>Крупные акционеры корпорации Azuki, владения семьи Кодомо были богаты не по-детски.
+>В связи с этим было удивительно видеть одного из их младших членов, зачисленного в государственную школу посреди ниоткуда.
+>Обычно люди их статуса либо получали домашнее образование, либо проходили строгое образование, подходящее исключительно для элиты.
 
-|1_2_4>Teki lived in his family's countryside manor, was driven to school by his own bodyguard, wore clothing more expensive than your dad's entire farm, and always brought the latest toys to school.
->He stuck out like a sore thumb.
->Lacking the country charm, his snobbish attitude left the two of you at odds more than a few times.
->Still, his combination of money and wits had all the kids at school -- and even many of the teachers -- practically fawning over him.
->The not-so-humble star of the village.
+|1_2_4>Теки жил в семейном поместье на деревне, его возили в школу собственным телохранителем, носил одежду дороже, чем вся ферма вашего папы, и всегда приносил в школу самые последние игрушки.
+>Он выделялся как белая ворона.
+>Не имея деревенского очарования, его снобистское отношение заставляло вас с ним спорить не раз.
+>Тем не менее, его сочетание денег и ума заставляло всех детей в школе -- и даже многих учителей -- практически обожать его.
+>Не столь скромная звезда деревни.
 
-|1_2_5>Despite the hotshot city-slicker's presence, life went on as usual.
->Every weekday followed the same routine.
->You woke up, went to school, came back home, did your homework and then helped out around the farm.
-|1_2_6>Eager to shake things up a bit, one day, you decided to take the scenic route when walking home from school.
->Little did you know, that this would come to be a defining moment of your teenaged years.
+|1_2_5>Несмотря на присутствие самовлюбленного городского модника, жизнь шла своим чередом.
+>Каждый будний день следовал одному и тому же распорядку.
+>Вы просыпались, шли в школу, возвращались домой, делали домашнее задание, а затем помогали по ферме.
+|1_2_6>В стремлении немного оживить вещи, как-то раз, вы решили пойти домой из школы через живописный маршрут.
+>Мало вы тогда знали, что это станет определяющим моментом ваших подростковых лет.
 |2_end>. . .
 
 
->You remember it as though it were yesterday.
-|1_3_1>It was a swelteringly hot summer afternoon.
->The sun was shining brightly, barely a cloud in the sky.
->The dirt road you were walking down was flanked by verdant meadows on either side.
->Wheat and corn fields blossomed in the distance, dotting the rural countryside.
->A tiny patch of woodland up ahead looked like the perfect place to take a breather, with plenty of shade to bask in.
-|1_3_2>That's when the city-slicker's chauffeured car sped on by, kicking up a cloud of dust.
-|1_3_3>You could have sworn you heard Teki laughing at you from the back seat.
-|1_3_4>That's when it happened.
-|1_3_5>The moment the rich boy's vehicle drove into the woodland, a van concealed amidst the foliage revved up its engine.
-|1_3_6>As dust settled around you, the loud sound of squealing tyres was followed by the crashing of metal against metal.
+>Вы помните это так, словно это было вчера.
+|1_3_1>Это был жаркий летний день.
+>Солнце светило ярко, практически без облаков на небе.
+>Грунтовая дорога, по которой вы шли, была обрамлена сочными лугами с обеих сторон.
+>Пшеничные и кукурузные поля расцвели вдали, украшая сельскую местность.
+>Небольшой участок леса впереди казался идеальным местом, чтобы передохнуть, с множеством тени, чтобы насладиться ею.
+|1_3_2>И вот тогда автомобиль городского модника с водителем промчался мимо, поднимая облако пыли.
+|1_3_3>Вы были уверены, что слышали, как Теки смеялся над вами с заднего сиденья.
+|1_3_4>И вот тогда это произошло.
+|1_3_5>В тот момент, когда автомобиль богатого мальчика въехал в лес, фургон, скрывавшийся среди листвы, завел двигатель.
+|1_3_6>По мере того как пыль оседала вокруг вас, громкий звук визжащих шин сменился стуком металла о металл.
 
-|3_end>It all happened so fast.
->One moment, Teki's armored car was speeding down the road.
-|1_4_1>The next, it had been rammed into a ditch, slamming head-first into a nearby tree.
-|1_4_2>His bodyguard, at the wheel, was dead on impact.
->A group of armed, masked men swarmed from the treeline, converging upon the disabled vehicle.
->Scared beyond belief, you hid behind a nearby rock.
->The ambushers, luckily, had failed to notice you.
->The back door of the crashed-out car was forced open.
-|1_4_3>You watched with bated breath as your fellow student was dragged out into the road.
->Guns were held to his head.
->Bringing up a hand-held camera, the group recorded themselves posturing in front of the rich kid, like a bunch of terrorists making a propaganda video.
->One of them, presumably their leader, began reading a prepared speech off a crude piece of paper.
->On the verge of watching an execution live and in the flesh, you turned your head away.
->Your eyes landed on the crashed-out car.
->There, you noticed something the guerillas had not.
-|1_4_4>The car's dented trunk quietly popped open.
-|1_4_5>A pair of glinting eyes peered from the darkness.
-|1_4_6>While you couldn't quite see what it was, [i]something[/i] snuck out of the boot.
+|3_end>Всё это произошло так быстро.
+>Еще мгновение назад бронированный автомобиль Теки мчался по дороге.
+|1_4_1>В следующее мгновение он врезался в кювет, с головой влетев в ближайшее дерево.
+|1_4_2>Его телохранитель, сидевший за рулем, погиб мгновенно.
+>Группа вооруженных, замаскированных людей набросилась из лесополосы, сходясь к неисправному автомобилю.
+>Напуганный не на шутку, вы спрятались за ближайшим камнем.
+>Нападавшие, к счастью, не заметили вас.
+>Задняя дверь разбитой машины была взломана.
+|1_4_3>Вы затаив дыхание наблюдали, как вашего одноклассника выволокли на дорогу.
+>Пистолеты были направлены на его голову.
+>Подняв ручную камеру, группа записывала себя, позируя перед богатым мальчиком, как кучка террористов, снимающих пропагандистское видео.
+>Один из них, предположительно их лидер, начал читать подготовленную речь с грубого куска бумаги.
+>На грани того, чтобы наблюдать за казнью вживую и в плоти, вы отвернули голову.
+>Ваш взгляд упал на разбитую машину.
+>Там вы заметили то, что не заметили партизаны.
+|1_4_4>Поврежденный багажник машины тихо открылся.
+|1_4_5>Пара сверкающих глаз выглядывали из темноты.
+|1_4_6>Хотя вы не совсем могли понять, что это было, [i]что-то[/i] выкралось из багажника.
 
 
-|1_5_1>A small, dark figure rushed into cover, swiftly assessing the situation.
->Some kind of humanoid robot?
->Was it holding a [i]sword[/i]?
-|1_5_2>Using the woodland terrain to conceal its advance, it crept closer to the armed men.
-|1_5_3>Right as the insurgents were about to pull the trigger on Teki...
-|1_5_4>...the unknown combatant sprang into action.
-|1_5_5>The android moved at an almost-impossible speed.
->You could only barely track its lightning-fast motions as it dashed from terrorist to terrorist.
->Its steel blade gleamed in rays of sunlight, filtering in through the canopy, as it swung from target to target.
->Wherever the tiny robot struck, bleeding men collapsed to the ground.
-|1_5_6>The ambushers had become the ambushed.
->The assassins, reduced to victims.
-|1_5_7>Only the last few remaining guerillas could muster a modicum of resistance.
->Gunfire rang throughout the shaded grove.
->Their low-calibre rounds couldn't even dent the machine's hardened frame.
-|1_5_8>The battle was over before it had even begun.
->The terrorists never stood a chance.
+|1_5_1>Небольшая темная фигура бросилась в укрытие, быстро оценивая ситуацию.
+>Какой-то вид гуманоидного робота?
+>Держала ли она [i]меч[/i]?
+|1_5_2>Используя лесной рельеф для сокрытия своего продвижения, она подкрадывалась ближе к вооруженным людям.
+|1_5_3>Как раз когда повстанцы собирались нажать на курок по Теки...
+|1_5_4>...неизвестный боец перешел в действие.
+|1_5_5>Андроид двигался с почти невозможной скоростью.
+>Вы едва могли отследить её молниеносные движения, когда она мчалась от одного террориста к другому.
+>Её стальной клинок сверкал в лучах солнечного света, проникающих через полог, когда она разила от цели к цели.
+>Где бы ни ударил крошечный робот, кровоточащие мужчины падали на землю.
+|1_5_6>Нападавшие стали застигнутыми врасплох.
+>Ассасины, сведенные к жертвам.
+|1_5_7>Только последние несколько оставшихся партизан смогли оказать хотя бы минимальное сопротивление.
+>Выстрелы разнеслись по всей затененной роще.
+>Их малокалиберные патроны не смогли даже поцарапать усиленный корпус машины.
+|1_5_8>Битва закончилась, даже не начавшись.
+>У террористов не было никаких шансов.
 |5_end>. . .
 
-|1_6_1>As the dust began to settle, you finally got a good look at Teki's saviour.
->She stood defiantly in the middle of the road.
->[b]A Bedabot?![/b]
-|1_6_2>She was unlike any robot you'd ever seen before!
->Blackened frame, armed and dangerous, capable of wiping out an entire squad in just a few seconds...
->...this must have been a military model!
->You were so flabbergasted by her appearance, that you must have ogled her for seconds on end before finally realizing...
-|1_6_3>...that she was [i]looking right at you[/i].
->Her crimson gaze met your own.
-|1_6_4>Your heart skipped a beat, as you stared death itself in the eyes.
->For a few tense moments, you feared for your very life.
->Awash with existential dread, your mouth fell agape out of pure fright.
->Was she going to [i]kill you[/i]?
+|1_6_1>Когда пыль начала оседать, вы наконец хорошо рассмотрели спасителя Теки.
+>Она стояла с вызовом посреди дороги.
+>[b]Bedabot?![/b]
+|1_6_2>Она была не похожа ни на одного робота, которого вы когда-либо видели раньше!
+>Черный корпус, вооруженная и опасная, способная уничтожить целый отряд всего за несколько секунд...
+>...это должна была быть военная модель!
+>Вы были так поражены ее внешностью, что, должно быть, разглядывали её в течение нескольких секунд, прежде чем наконец осознать...
+|1_6_3>...что она [i]смотрела прямо на вас[/i].
+>Её багряный взгляд встретился с вашим.
+|1_6_4>Ваше сердце пропустило удар, когда вы смотрели самой смерти в глаза.
+>В течение нескольких напряженных моментов вы опасались за свою собственную жизнь.
+>Охваченный экзистенциальным ужасом, ваш рот открылся от чистого страха.
+>Собиралась ли она [i]убить вас[/i]?
 
 |hb1>. . .
 |hb2>. . .
 
-[Tabby]
-|6_end>Unit N1NJA-Tabby reporting. Code 10-17. All hostiles eliminated. Area secured. Requesting backup.
+[Тобби]
+|6_end>Подразделение N1NJA-Тобби сообщает. Код 10-17. Все противники уничтожены. Район обезопасен. Запрашиваю подкрепление.
 
-[Narrator]
-|1_7_1>With those words spoken in a robotic tone, the Bedabot holstered her weapons.
->You let out an audible sigh of relief, as she turned to face away from you.
-|1_7_2>Her attention fell upon the thoroughly traumatized Teki.
->She kneeled next to him, carefully inspecting his wounds.
->He was shaken, but not in any mortal danger.
->A small, grazing bullet-wound was bandaged via a torn-off shirt-sleeve.
->In a far more tender and caring manner, the android addressed the rich kid.
+[Рассказчик]
+|1_7_1>С этими словами, произнесенными в роботизированном тоне, Bedabot убрала свое оружие.
+>Вы с облегчением вздохнули вслух, когда она повернулась к вам спиной.
+|1_7_2>Её внимание упало на полностью травмированного Теки.
+>Она присела рядом с ним, внимательно осматривая его раны.
+>Он был потрясен, но не в смертельной опасности.
+>Маленькая царапина от пули была перевязана с оторванным рукавом рубашки.
+>В гораздо более нежной и заботливой манере андроид обратился к богатому мальчику.
 
-[Tabby]
->Young master, you appear to be injured. Please sit still. Backup is en-route.
->Medical personnel will be here to assist you shortly.
->There is no need to worry. You are safe now.
+[Тобби]
+>Юный господин, вы, по-видимому, ранены. Пожалуйста, не шевелитесь. Подкрепление в пути.
+>Медицинский персонал будет здесь, чтобы помочь вам в ближайшее время.
+>Вам не о чем беспокоиться. Теперь вы в безопасности.
 
-[Narrator]
->[i]Master[/i]?
->That word stuck out to you, above all else.
->Did that mean [i]he[/i] owned her?
->No, surely not!
->Kodomo or not, he was far too young to be in control of a military-grade robot.
->Before you could further ponder the matter, a distant whirring caught your attention.
-|1_7_3>Casting your eyes up to the skies, you witnessed an entire fleet of helicopters closing in.
+[Рассказчик]
+>[i]Господин[/i]?
+>Это слово выделилось для вас больше всего на свете.
+>Значит ли это, что [i]он[/i] владеет ею?
+>Нет, наверняка нет!
+>Кодомо или нет, он был слишком молод, чтобы управлять роботом военного класса.
+>Прежде чем вы смогли бы дальше обдумать этот вопрос, отдаленный жужжащий звук привлек ваше внимание.
+|1_7_3>Подняв глаза к небу, вы стали свидетелем того, как весь флот вертолетов приближался.
 
-|7_end>One by one, they touched down in the surrounding fields.
-|1_8_1>With the blades still spinning, groups of mixed Bedabot-human military forces spilled from the aerial transports.
->In a matter of minutes, it felt like an entire army had arrived!
->Teki really wasn't kidding when he bragged about how important he was.
->The soldiers converged upon the scene of the car crash.
->While medics rushed to the rich kid's aid, the others immediately set to establishing a perimeter.
-|1_8_2>A gruff looking, camo-green military Bedabot found you hiding behind the same rock that had kept you safe throughout the encounter.
->You were sternly told to [b]leave[/b].
->She didn't need to ask you twice.
+|7_end>Один за другим они приземлялись на окружающих полях.
+|1_8_1>Пока лопасти все еще вращались, группы смешанных военных сил Bedabot-человек вылились из воздушных транспортов.
+>В течение нескольких минут казалось, что прибыла целая армия!
+>Теки действительно не шутил, когда хвастался тем, как он важен.
+>Солдаты сошлись к месту автомобильной аварии.
+>В то время как медики бросились на помощь богатому мальчику, остальные немедленно занялись установлением периметра.
+|1_8_2>Хмурый на вид, камуфляжный зеленый военный Bedabot нашел вас прячущимся за тем же камнем, который обеспечивал вам безопасность на протяжении всей встречи.
+>Вам резко сказали [b]убираться[/b].
+>Ей не пришлось повторять дважды.
 |8_end>. . .
 
 
->The assassination attempt was the talk of the town for years to come.
->Your friends refused to believe that you were there to witness it first-hand.
->Even your dad couldn't tell whether or not you were yanking his chain, at first.
->You knew what you'd seen.
->You had some bad dreams for a while, but eventually, you grew over it.
->Life went on.
->Teki never showed up at school again.
->You figure he was taken back to the city.
+>Попытка убийства была темой для разговоров в городе на многие годы вперед.
+>Ваши друзья отказывались верить, что вы были там, чтобы стать свидетелем этого лицом к лицу.
+>Даже ваш папа не мог сказать, правда ли это или нет, по крайней мере, сначала.
+>Вы знали, что видели.
+>У вас были плохие сны в течение некоторого времени, но в конечном итоге, вы переросли это.
+>Жизнь шла дальше.
+>Теки больше никогда не появлялся в школе.
+>Вы считаете, что его вернули в город.
 
-|1_9_1>It wasn't until a few months later, that the news reported on the incident.
->According to the official story, the attack was orchestrated by various sub-factions within the Azuki Corporation.
->Many members of the Kodomo estate were simultaneously attacked.
->Few made it out alive.
-|1_9_2>In retaliation, the remaining Kodomo systematically purged large parts of the company's upper echelons.
->They ultimately assumed complete control over the conglomerate.
->A covert war between the elites, disguised as a brutal corporate take-over.
-|1_9_3>Just like that, your former classmate had become the primary heir to a globe-spanning empire.
->Not that it would make too much of a difference for him.
->He was already filthy rich beforehand.
->What did he care about a few extra zeroes being added to his bank account?
->Not much, although the fame associated with being Azuki's soon-to-be CEO rapidly got to his head.
->From that point onwards, you regularly began to see Teki on television.
->He turned into a true hot-shot macho, throwing money around while never missing an opportunity to appear on camera.
->You did not envy N1NJA, presumably still in charge of the idiot's security.
+|1_9_1>Не прошло и нескольких месяцев, как новости сообщили об инциденте.
+>Согласно официальной версии, нападение было организовано различными подфракциями в корпорации Azuki.
+>Многие члены семьи Кодомо были атакованы одновременно.
+>Едва ли кто-то выжил.
+|1_9_2>В ответ на это, оставшиеся в живых Кодомо систематически очистили большие части верхних эшелонов компании.
+>В конечном итоге они взяли под свой полный контроль конгломерат.
+>Скрытая война между элитами, замаскированная под жесткое корпоративное захватывание.
+|1_9_3>Просто так, ваш бывший одноклассник стал главным наследником глобальной империи.
+>Не то, чтобы это имело для него слишком большое значение.
+>Он уже был неимоверно богат заранее.
+>Что его волновало несколько дополнительных нулей, добавленных на его банковский счет?
+>Не очень много, хотя слава, связанная с тем, что он станет генеральным директором Azuki, быстро вскружила ему голову.
+>С этого момента вы регулярно начали видеть Теки по телевидению.
+>Он превратился в настоящего крутого мачо, бросая деньги наветру, не упуская ни одной возможности появиться на камере.
+>Вы не завидовали N1NJA, предположительно все еще отвечающему за безопасность этого idiota.
 |9_end>. . .
 
-|1_10_1>That brings us to the current day.
-|1_10_2>Ever since you finished high school a few years ago, you've been diligently working on your father's farm.
->Your dreams to live in the city never fully faded, but they have remained just that: dreams.
->You are kept in tip-top physical condition by the copious amounts of manual labour your father has you do.
->Today, your old man has something important he wants to talk to you about.
-|1_10_3>Best not to keep him waiting.
->(You have reached the end of this scene. Hold the continue button to proceed.)
+|1_10_1>Это приводит нас к текущему дню.
+|1_10_2>С тех пор, как вы закончили школу несколько лет назад, вы усердно работали на ферме отца.
+>Ваши мечты жить в городе никогда полностью не угасали, но они остались лишь тем: мечтами.
+>Вы поддерживаете отличную физическую форму благодаря огромному количеству ручного труда, который дает вам отец.
+>Сегодня ваш старик имеет что-то важное, о чем он хочет с вами поговорить.
+|1_10_3>Лучше не заставлять его ждать.
+>(Вы достигли конца этой сцены. Удерживайте кнопку продолжения, чтобы перейти.)
 
 

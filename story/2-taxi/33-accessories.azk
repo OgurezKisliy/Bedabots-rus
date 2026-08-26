@@ -1,4 +1,4 @@
-[Narrator]
+[Рассказчик]
 |start>. . .
 
 [Shockitty]
@@ -21,69 +21,69 @@
 |shockBedroom>┗
 |shockPackage>┣
 
-[Narrator]
+[Рассказчик]
 |redEntrance>. . .
 
-[Panda]
+[Панда]
 |redZoom>. . .
 |redTilde>┌
 |redFinger>. . .
 |redDash>┻
 
-[Narrator]
-|koneHardWaking>You wake up bright and early, before your alarm goes off.
- Looks like Red's here to serve you breakfast.
-|koneHardSitting>She was clearly not expecting to find you sleeping on the couch.
- ...Did you accidentally foil her plans again?
-|koneHardAware>Huh?!
- Or maybe not?
-|koneHardTuck>Either you're a deeper sleeper than you thought,
- or Red has gotten better at sneaking around.
- Perhaps a bit of both?
-|koneSitting>Wait.┳
-|koneDotDotDot>Something's wrong.
-|koneQuestionmark>Where's Shockitty?
-|redAndKoneLunge>Wasn't she sleeping right next to you?
- Her charging plug lies unused on the floor.
- Where did she-
-|redAndKoneInterrupted>The sound of a door opening abruptly snags your attention. ## ADD SFX HERE
+[Рассказчик]
+|koneHardWaking>Вы просыпаетесь свет и рано, до того как сработал ваш будильник.
+Кажется, Ред здесь, чтобы подать вам завтрак.
+|koneHardSitting>Она явно не ожидала найти вас спящим на диване.
+ ...Вы случайно не сорвали её планы снова?
+|koneHardAware>Хм?!
+ Или, может быть, нет?
+|koneHardTuck>Либо вы более глубокий спящий, чем вы думали,
+либо Ред стала лучше прятаться.
+Возможно, немного и того, и другого?
+|koneSitting>Подождите.┳
+|koneDotDotDot>Что-то не так.
+|koneQuestionmark>Где Shockitty?
+|redAndKoneLunge>Она же не спала прямо рядом с вами?
+Её зарядный штекер лежит неиспользованным на полу.
+Где она-
+|redAndKoneInterrupted>Звук открывающейся двери внезапно привлекает ваше внимание. ## ДОБАВЬТЕ ЗВУКОВОЙ ЭФФЕКТ ЗДЕСЬ
 |33_30>┐
-|33_31>Your budding worries are soon dismissed,
- when your beloved Bedabot emerges from the bathroom,
- wearing the armor kit from her accessory pack.
-|33_32>She must have snuck out and fetched it from your closet.
- Why did she put that on, though?
-|33_33>Not that you mind her wearing it.
- She looks so cool!
- So-
-|33_34>CUTE!!┻
-|33_35>You figured she wouldn't need any armor,
- since you'll always be there to protect her.
- She looks a lot more confident with her kit on, though.
-|redGlare>Well, maybe not confident enough to face Red.
-|redUpset>Having served breakfast, your hostess rushes off.
- She must have other pressing matters to tend to.
+|33_31>Ваши зарождающиеся опасения вскоре отклоняются,
+когда ваш любимый Bedabot выходит из ванной,
+в комплектующей броне из своего набора аксессуаров.
+|33_32>Она, должно быть, выкралась и взяла это из вашего шкафа.
+Почему она наделала это, хотя?
+|33_33>Не то, чтобы вам не нравилось, что она это носит.
+Она выглядит так круто!
+Так-
+|33_34>МИЛО!!┻
+|33_35>Вы полагали, что ей не нужна броня,
+поскольку вы всегда будете там, чтобы защитить её.
+Она выглядит гораздо более уверенной со своим набором на, хотя.
+|redGlare>Ну, может быть, не достаточно уверенной, чтобы столкнуться с Ред.
+|redUpset>После подачи завтрака, ваша хозяйка спешит прочь.
+У неё, должно быть, есть другие насущные дела, о которых нужно позаботиться.
 
 [Shockitty]
-|shockRunning>Master!
- Slums are dangerous...
+|shockRunning>Господин!
+Трущобы опасны...
 
-[Narrator]
-|reunitedHug>The slums?
-|reunitedQuestionmark>You remind Shockitty that you're going there, but [i]she[/i] isn't.
- Doesn't she need to stay plugged in for a little while longer?
+[Рассказчик]
+|reunitedHug>Трущобы?
+|reunitedQuestionmark>Вы напоминаете Shockitty, что вы идете туда, но [i]она[/i] нет.
+Разве ей не нужно оставаться подключенной на немного дольше?
 
 [Shockitty]
-|reunitedExclamation>Can come...?
- Fully charged...
+|reunitedExclamation>Может прийти...?
+Полностью заряжена...
 
-[Narrator]
-|reunitedDotDotDot>A cursory glance at the charging station confirms her statement.
- Well, she did spend several days cooped up inside.
- Plus, you still feel like you owe her for the whole electric car thing.
-|reunitedThumbsUp>Sure!
- Shockitty can come to work with you.
-|reunitedCarry>You don't really know what Rivet's going to have to say about this, but you'll cross that bridge when you get there.
- Worst case scenario, your Bedabot will have to walk back home on her own.
-|reunitedCarryHeart>You'll cross that bridge when you get there.
- Right now, you need a shower and some breakfast!┫
+[Рассказчик]
+|reunitedDotDotDot>Беглый взгляд на станцию зарядки подтверждает её заявление.
+Ну, она действительно провела несколько дней, запертая внутри.
+К тому же, вы всё ещё чувствуете, что должны ей за всю эту историю с электрической машиной.
+|reunitedThumbsUp>Конечно!
+Shockitty может пойти на работу с вами.
+|reunitedCarry>Вы не действительно знаете, что Ривет должна будет сказать об этом, но вы пересечёте этот мост, когда доберетесь туда.
+В худшем случае, ваш Bedabot должен будет идти домой самостоятельно.
+|reunitedCarryHeart>Вы пересечёте этот мост, когда доберетесь туда.
+Сейчас вам нужен душ и завтрак!┫

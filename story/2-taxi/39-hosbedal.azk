@@ -1,89 +1,89 @@
-[Narrator]
-|39_1>You come to a screeching halt right in front of
- the hosbedal's emergency drop-off point.
-|39_2>Hopping out, you frantically shout for help.
-|39_3>A squad of medical Bedabots rushes out, pushing a gurney right up to the car.
- You show them Rivet, who has finally passed out from fluid loss
- (or maybe it was your driving that did the trick).
-|39_4>While the team hurriedly transport her inside,
- their lead sternly instructs you to clear the driveway.
-|39_5>After swiftly parking the car, you rush inside the hosbedal-
-|39_6>-only to get taken to a waiting room.
-|39_7>The comfort of a leather chair means little in the face of crippling uncertainty.
-|39_8>Time ticks by at an agonizingly slow rate while you brace for news.
-|39_9>Various people -- and their Bedabots -- come and go.
- Some of the robots have broken parts, others have glitchy systems.
-|39_10>None are as severely wounded as Rivet was.
- The worst you see is a missing arm, which is replaced in short order.
-|39_11>Noon turns into afternoon.
- Still no news.
-|39_12>You wash the black blood off of your face in the bathroom.
- You subsist on vending machine snacks, cups of water and cheap soda.
- None of it seems to ease your frayed nerves.
-|39_13>You pace around frantically.
- A concerned medical professional offers you some calming sedatives.
- You decline the meds, but the point is taken.
-|39_14>Hours stretch by.
-|39_15>You find some less-worrying passtimes, like cooing Shockitty.
- No matter how often you ask, the nurses simply have no news to share.
-|39_16>The doctors are doing the best they can,
- and you'll be the first to know when Rivet's condition changes;
- be it for better or for worse.
-|39_17>The drive-by plays over and over again in your head.
- You haven't felt like this since the day Teki got ambushed.
-|39_18>Exhausted.
- Drained.
- Light-headed and nauseous.
-|39_19>It isn't until the sun starts to set outside,
- that a nurse calls out your name.
+[Рассказчик]
+|39_1>Вы приходите к скрипящей остановке прямо перед
+медицинским пунктом скорой помощи.
+|39_2>Выпрыгивая, вы отчаянно кричите о помощи.
+|39_3>Отряд медицинских Bedabot бросается наружу, толкая носилки прямо к машине.
+Вы показываете им Ривет, которая, наконец, потеряла сознание от потери жидкости
+(или, может быть, это было ваше вождение, которое сработало).
+|39_4>Пока команда быстро транспортирует её внутрь,
+их руководитель строго инструктирует вас очистить подъездную дорожку.
+|39_5>После быстрого парковки машины, вы спешите внутрь больницы-
+|39_6>-только чтобы попасть в комнату ожидания.
+|39_7>Удобство кожаного стула не имеет большого значения перед лицом парализующей неопределенности.
+|39_8>Время тикает с мучительно медленной скоростью, пока вы готовитесь к новостям.
+|39_9>Различные люди - и их Bedabot - приходят и уходят.
+Некоторые из роботов имеют сломанные детали, другие имеют глюки систем.
+|39_10>Ни один не был так серьезно ранен, как Ривет.
+Худшее, что вы видели, это отсутствующая рука, которая быстро заменяется.
+|39_11>Полдень превращается в послеобеденное время.
+Всё ещё нет новостей.
+|39_12>Вы моете черную кровь со своего лица в ванной.
+Вы выживаете на закусках из вендинговых автоматов, чашках воды и дешевых газировках.
+Ничто из этого не кажется, чтобы облегчить ваши напряженные нервы.
+|39_13>Вы быстро бегаете туда-сюда.
+Заботливый медицинский работник предлагает вам успокаивающие седативные средства.
+Вы отказываетесь от таблеток, но суть понята.
+|39_14>Часы тянутся.
+|39_15>Вы находите некоторые менее волнующие развлечения, такие как коучинг Shockitty.
+Независимо от того, как часто вы спрашиваете, медсестры просто не имеют новостей, чтобы поделиться.
+|39_16>Врачи делают всё, что в их силах,
+и вы будете первым, кто узнает, когда состояние Ривет изменится;
+будь то к лучшему или к худшему.
+|39_17>Нападение с проездом играет снова и снова в вашей голове.
+Вы не чувствовали себя так с того дня, как Теки был задержан в засаде.
+|39_18>Истощенный.
+Опустошенный.
+Головокружительный и тошнотворный.
+|39_19>Это не вплоть до того момента, когда солнце начинает садиться снаружи,
+что медсестра называет ваше имя.
 
-[HospitalNurse]
-|39_20>Mister... Kone?
+[БольничнаяМедсестра]
+|39_20>Господин... Коне?
 
-[Narrator]
-|39_21>Swallowing deeply, steeling yourself for the worst possible outcome,
- you rise from your seat and approach her.
+[Рассказчик]
+|39_21>Глубоко проглотив, готовясь к наихудшему исходу,
+вы поднимаетесь со своего стула и подходите к ней.
 
-[HospitalNurse]
-|39_22>I have some good news for you!
- Your DR1V3 is in a stable condition.
+[БольничнаяМедсестра]
+|39_22>У меня есть хорошие новости для вас!
+Ваш DR1V3 в стабильном состоянии.
 
-[Narrator]
-|39_23>Oh thank goodness!
- You breathe an audible sigh of relief.
-|39_24>You're too haggard to correct the nurse in calling Rivet [i]yours[/i].
- Right now, you're just happy that she's not dead.
- Drained and weary, you simply nod and listen.
+[Рассказчик]
+|39_23>Ох, слава богу!
+Вы издаете слышимый вздох облегчения.
+|39_24>Вы слишком утомлены, чтобы поправить медсестру, называющую Ривет [i]вашей[/i].
+Сейчас вы просто рады, что она не мертва.
+Опустошенный и уставший, вы просто киваете и слушаете.
 
-[HospitalNurse]
-|39_25>The bullets hit some vitals.
- There was extensive damage to the model's internals,
- but the doctors and technicians managed to piece most of the parts back together.
-|39_26>The hip module is unfortunately beyond recovery.
- This part is, sadly, no longer in production.
- Finding a replacement will be expensive...
-|39_27>Apart from the hip, the likelihood of any permanent harm is exceptionally low.
- The road to recovery will be a lengthy one, but she's going to make it.
-|39_28>You never know with these things,
- but I'd say she has a near ninety-nine percent chance
- of being able to return to duty in a week or two!
+[БольничнаяМедсестра]
+|39_25>Пули попали в некоторые жизненно важные органы.
+Было значительное повреждение внутренних частей модели,
+но врачи и техники смогли собрать большую часть деталей вместе.
+|39_26>Модуль бедра, к сожалению, не подлежит восстановлению.
+Эта часть, к сожалению, больше не находится в производстве.
+Поиск замены будет дорогим...
+|39_27>Помимо бедра, вероятность любого постоянного повреждения исключительно мала.
+Дорога к восстановлению будет долгой, но она справится.
+|39_28>Никто не знает с этими вещами,
+но я бы сказала, что у неё почти девяносто девять процентов шансов
+вернуться к службе через неделю или две!
 
-[Narrator]
-|39_29>Just two weeks?! That's amazing!
- She was a wreck when you brought her in.
- You were worried that she wasn't going to make it at all.
+[Рассказчик]
+|39_29>Всего две недели?! Это замечательно!
+Она была разбитым состоянием, когда вы привели её сюда.
+Вы беспокоились, что она вообще не справится.
 
-[HospitalNurse]
-|39_30>Oh, yes!
- It's a good thing you drove her here as fast as you could.
- Just a few minutes later, and she might not have been seen lucky.
+[БольничнаяМедсестра]
+|39_30>Ох, да!
+Хорошо, что вы привезли её сюда как можно быстрее.
+Ещё несколько минут, и с ней, возможно, не повезло бы.
 
-[Narrator]
-|39_31>You learned how to drive from the best.
+[Рассказчик]
+|39_31>Вы научились водить от лучших.
 
-[HospitalNurse]
-|39_32>Your Bedabot has been moved to the intensive care section.
- The doctors say she's stable enough for a quick visit.
-|39_33>Want to pop your head for a few minutes?
- Or would you rather let her rest up?
+[БольничнаяМедсестра]
+|39_32>Ваш Bedabot был переведен в отделение интенсивной терапии.
+Врачи говорят, что она стабильна для краткого визита.
+|39_33>Хотите зайти на несколько минут?
+Или вы предпочитаете дать ей отдохнуть?
 

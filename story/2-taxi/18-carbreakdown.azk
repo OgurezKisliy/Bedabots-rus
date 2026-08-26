@@ -1,199 +1,199 @@
-[Narrator]
-|18_35_1>About halfway home, you notice a broken-down car on the side of the road.
->An older, well-dressed chubby man looms over the open hood, trying to figure out what's wrong with his vehicle.
->Wait a minute, you know this guy!
->It's your boss!
->Spotting an opportunity to make a name for yourself, you approach the scene, and offer to lend him a hand.
->You've tinkered with a couple of cars back on the farm, maybe you can fix it!
-|18_35_2>He withdraws from the bonnet, the sunlight beaming off of his bald head almost blinding you.
->The impromptu dazzling is followed up by his well-polished boots giving you a second dose of searing light.
+[Рассказчик]
+|18_35_1>Около половины пути домой, вы замечаете сломанную машину на обочине дороги.
+>Пожилой, хорошо одетый пухлый мужчина нависает над открытым капотом, пытаясь выяснить, что не так с его транспортным средством.
+>Подождите минутку, вы знаете этого парня!
+>Это ваш босс!
+>Заметив возможность прославиться, вы подходите к сцене и предлагаете помочь ему.
+>Вы возились с несколькими машинами обратно на ферме, возможно, вы можете починить её!
+|18_35_2>Он отступает от капота, солнечный свет, отраженный от его лысой головы, почти ослепляет вас.
+Этот импровизированный ослепительный свет сопровождается его хорошо отполированными ботинками, дающими вам вторую дозу слепящего света.
 
-[TokoBoss]
->I can't make heads or tails of this damn thing.
->You think you can do better than me, boy?
->Well then, give'er a go!
->I'll be on standby to fiddle with the ignition.
+[НачальникТоко]
+>Я не могу понять с этой проклятой вещью.
+>Думаешь, ты сможешь сделать лучше меня, мальчик?
+>Ну что ж, попробуй!
+>Я буду в режиме ожидания, чтобы покрутить зажигание.
 
-[Narrator]
-|18_35_3>The big guy gives you an appraising look-over.
->You can't tell whether it's frustration or pure ungratefulness, but you don't get the feeling that he's very confident in your abilities...
->Letting out a displeased sigh, he crawls back into the driver's seat of his car; if only to get off of his weary feet.
-|18_35_4>Taking your boss' place below the bonnet, you give the engine a quick, cursory glance.
->Wow, this thing's pretty different from anything you've ever worked with before.
->The engine block looks like something straight out of a science-fiction movie.
->Your own confidence starts to plummet almost immediately.
->You don't know how to fix one of these!
->Keeping your cool, you go off of what little you [i]do[/i] know.
->Let's start by checking the coolant level.
-|18_35_5>Looks pretty full, and it's not [i]too[/i] hot.
->A little warm, sure, but nothing out of the ordinary.
->You doubt this was an overheating issue.
-|18_35_6>But then, what could it be?
->You try, but fail to locate the oil pan.
->Maybe it uses some of that special lube that was applied to Shockitty's joints?
->A sudden exclamation clues you in as to what's really happening here.
+[Рассказчик]
+|18_35_3>Большой парень окидывает вас оценивающим взглядом.
+>Вы не можете сказать, это фрустрация или чистая неблагодарность, но вы не чувствуете, что он очень уверен в ваших способностях...
+>Издавая недовольный вздох, он ползет обратно в водительское сиденье своей машины; хотя бы чтобы отдохнуть от своих усталых ног.
+|18_35_4>Занимая место вашего босса под капотом, вы бегло смотрите на двигатель.
+>Вау, эта вещь очень отличается от всего, с чем вы когда-либо работали раньше.
+>Блок двигателя выглядит как что-то прямо из научно-фантастического фильма.
+>Ваша собственная уверенность начинает падать почти сразу.
+>Вы не знаете, как починить одну из этих!
+>Сохраняя хладнокровие, вы отталкиваетесь от того малого, что вы [i]действительно[/i] знаете.
+>Давайте начнем с проверки уровня охладителя.
+|18_35_5>Выглядит довольно полным, и он не [i]слишком[/i] горячий.
+>Немного теплый, конечно, но ничего необычного.
+>Вы сомневаетесь, что это была проблема перегрева.
+|18_35_6>Но тогда, что это могло быть?
+>Вы пытаетесь, но не можетеlocate масляный поддон.
+>Может быть, он использует немного той специальной смазки, которая была применена к суставам Shockitty?
+>Внезапное возглас подсказывает вам, что на самом деле происходит здесь.
 
-[TokoBoss]
->These damn electric cars!
->I could have sworn I recharged this thing just last week!
->...or was that last month?
+[НачальникТоко]
+>Эти проклятые электрические машины!
+>Я мог бы поклясться, что зарядил эту вещь только на прошлой неделе!
+>...или это был прошлый месяц?
 
-[Narrator]
-|18_35_7>Oh!
->Well, that explains a thing or two.
->You've never really worked with an electric car before.
->From the sound of it, maybe it's just out of battery power?
-|18_35_8>Wait a minute...
->Your eyes dart between your Bedabot and what you presume to be the vehicle's empty battery.
->An idea starts to form in your head, rusty gears slowly turning.
->Maybe, just maybe, you can get Shockitty to recharge the battery?
-|18_35_9>She seems willing enough to give it a try!
-|18_35_10>You lift Shock off of the ground, and gently place her on top of the bumper, so she can more easily reach the forward-mounted battery.
->She takes a few moments to inspect the hardware she's working with, simultaneously taking off her insulating finger-covers.
-|18_35_11>Finding a series of emergency charging slots, she slides one conductive set of metal digits inside.
->Her other hand, she uses to hook into the auxiliary jump-start terminal posts.
-|18_35_12>Plugged in and ready to go, your insecure companion glances back at you for one final inkling of affirmation.
-|18_35_13>You give her an encouraging nod.
->She's got this!
->You're sure of it.
-|18_35_14>Her confidence boosted, your Bedabot turns her attention towards the engine anew.
->She closes her digital eyes, fully concentrating on the task at hand.
-|18_35_15>Energy rapidly shifts about her tiny frame, arm-capacitors drawing power away from the rest of her body!
->You can almost see the flow of current moving about, tiny crackles of electric potential driving voltage into her hands.
->Once she's finished re-distributing her stored charge, the transfer commences in earnest.
-|18_35_16>Sparks violently arc off of the jump-start prongs.
->Shockitty's closed eyes contort into a frown, letting out tiny grunts and huffs and puffs, clearly struggling and straining to meet the big battery's demands.
-|18_35_17>Still, she soldiers on.
->It doesn't take long for the passage of electricity to stabilize.
->The car's charge meter slowly starts to budge!
-|18_35_18>As seconds go by, you watch it reach the 5% mark...
-|18_35_19>...and then the 10% mark...
-|18_35_20>...and then the 15% mark, and then...
->...it suddenly stops moving.
->Confused, you glance back over to your Bedabot.
-|18_35_21>Shockitty is visibly dazed and drained, only barely able to keep her footing on the bumper.
->Her finger-prongs are sizzling hot, ear-mounted cooling intakes glowing an ominous, orangy-red.
-|18_35_22>Oh no!
->She's overexerting herself!
->Right as you're about to intervene, her shaky legs give out from underneath her.
-|18_35_23>She falls backwards, right into your arms, on the verge of unconsciousness.
->Then, right on cue, all of her hard work is met with blissful validation.
-|18_35_24>Your boss turns the key in the ignition, and the electrical engine humms to life.
+[Рассказчик]
+|18_35_7>Ох!
+>Ну, это объясняет кое-что.
+>Вы никогда действительно не работали с электрической машиной раньше.
+>По звуку, возможно, она просто разряжена?
+|18_35_8>Подождите минутку...
+>Ваши глаза бегают между вашим Bedabot и тем, что вы предполагаете, является пустым аккумулятором транспортного средства.
+>Идея начинает формироваться в вашей голове, ржавые шестерни медленно поворачиваются.
+>Возможно, возможно, вы можете заставить Shockitty зарядить аккумулятор?
+|18_35_9>Она, кажется, готова попробовать это!
+|18_35_10>Вы поднимаете Shock с земли и нежно кладете её на бампер, чтобы она могла легче добраться до переднего аккумулятора.
+>Она берет несколько минут, чтобы осмотреть оборудование, с которым она работает, одновременно снимая свои изолирующие напальчники.
+|18_35_11>Найдя серию аварийных слотов зарядки, она вставляет один проводящий набор металлических пальцев внутрь.
+>Её другую руку, она использует, чтобы подключиться кauxiliary стартовым терминальным столбам.
+|18_35_12>Подключенная и готовая к работе, ваш неуверенный компаньон оглядывается назад на вас для последней искры подтверждения.
+|18_35_13>Вы даете ей ободряющий кивок.
+>Она справится с этим!
+>Вы уверены в этом.
+|18_35_14>Её уверенность повышена, ваш Bedabot вновь обращает своё внимание на двигатель.
+>Она закрывает свои цифровые глаза, полностью концентрируясь на задаче.
+|18_35_15>Энергия быстро перемещается вокруг её крошечного корпуса, плечевые-конденсаторы оттягивают мощность от остального её тела!
+>Вы почти можете увидеть поток тока, движущегося вокруг, крошечные трески электрического потенциала,Driving напряжение в её руки.
+>Как только она заканчивает перераспределение своего сохраненного заряда, передача начинается всерьез.
+|18_35_16>Искры насильно дугают от стартовых штырьков.
+>Закрытые глаза Shockitty скривляются в хмурый взгляд, издавая крошечные хрюканья и пыхтения, явно борясь и напрягаясь, чтобы удовлетворить требования большого аккумулятора.
+|18_35_17>Тем не менее, она продолжает.
+>Не требуется много времени, чтобы прохождение электричества стабилизировалось.
+>Счетчик заряда машины медленно начинает двигаться!
+|18_35_18>По мере того как секунды проходят, вы смотрите, как он достигает отметки в 5%...
+|18_35_19>...и затем отметки в 10%...
+|18_35_20>...и затем отметки в 15%, и затем...
+>...он внезапно останавливается.
+>Сбитый с толку, вы оглядываетесь назад на ваш Bedabot.
+|18_35_21>Shockitty заметно ошеломлена и истощена, только едва в состоянии сохранить свою стойку на бампере.
+>Её пальцы-штырьки горячие, ушные-отводы охлаждения светятся зловещим, оранжево-красным.
+|18_35_22>О нет!
+>Она перенапрягает себя!
+>Как раз когда вы собираетесь вмешаться, её дрожащие ноги подкашиваются под ней.
+|18_35_23>Она падает назад, прямо в ваши руки, на грани бессознательности.
+>Затем, как по сигналу, вся её тяжелая работа встречает блаженное подтверждение.
+|18_35_24>Ваш босс поворачивает ключ в зажигании, и электрический двигатель оживает.
 
-[TokoBoss]
->Well, damn!
->You actually managed to fix it!
->Good job, lad!
->C'mere, lemme give you a little somethin' for your trouble!
+[НачальникТоко]
+>Ну, черт возьми!
+>Вы действительно смогли починить её!
+>Хорошая работа, паренек!
+>Иди сюда, дай мне дать тебе что-то за твои хлопоты!
 
-[Narrator]
->Ignoring your superior, your top priority is to ensure that Shockitty is okay.
->She looks a little [i]out of it[/i].
->Must have pushed herself too hard, trying to make her owner look good in front of his boss...
-|18_35_25>After softly cradling her for a little while longer, her digital eyes slowly open once more.
->Concerned, you ask if she's okay.
->You get a weak nod in return, though that hardly suffices to dispel your worries.
->She didn't hurt herself, did she?
->A quiet, cat-like [color=#d3565b][i]nyo[/i][/color] is all you get in return.
->You breathe a sigh of relief, your mind at least a little bit put at ease.
-|18_35_26>Grabbing your Bedabot's insulating gloves off of the side of the hood, you slam it shut with a single hand.
->Spotting a nearby bench, you set Shockitty down on it, leaving her to recover while you talk to your boss.
->Only now that you've taken care of your most precious friend, do you have time to lend him your ear.
-|18_35_27>Leaning onto the open driver-side window, with a remotely proud look on your face, you hear him out.
+[Рассказчик]
+>Игнорируя своего начальника, ваш главный приоритет - убедиться, что Shockitty в порядке.
+>Она выглядит немного [i]не в себе[/i].
+>Должно быть, она слишком сильно напряглась, пытаясь сделать своего владельца хорошим в глазах его босса...
+|18_35_25>После нежного подержания её еще немного дольше, её цифровые глаза медленно открываются вновь.
+>С обеспокоенностью, вы спрашиваете, в порядке ли она.
+>Вы получаете слабый кивок в ответ, хотя это едва ли достаточно, чтобы развеять ваши опасения.
+>Она не поранила себя, правда?
+>Тихое, кошачье [color=#d3565b][i]няо[/i][/color] - всё, что вы получаете в ответ.
+>Вы выдыхаете с облегчением, ваш разум хотя бы немного успокоен.
+|18_35_26>Беря изолирующие перчатки вашего Bedabot с боковой части капота, вы закрываете его одной рукой.
+>Заметив скамейку поблизости, вы садите Shockitty на неё, оставляя ей восстановиться, пока вы разговариваете с вашим боссом.
+>Только теперь, когда вы позаботились о вашем самом драгоценном друге, у вас есть время уделить ему ваше внимание.
+|18_35_27>Опираясь на открытое окно со стороны водителя, с отдаленно гордым взглядом на вашем лице, вы слушаете его.
 
-[TokoBoss]
->I'll be honest, I didn't actually expect you'd be able to fix it.
+[НачальникТоко]
+>Буду честен, я на самом деле не ожидал, что вы сможете починить её.
 
-[Narrator]
->Well, at least he's blunt about his tampered expectations.
->You can sort of respect that, in a way.
+[Рассказчик]
+>Ну, по крайней мере, он прямолинеен в своих измененных ожиданиях.
+>Вы можете в каком-то смысле уважать это.
 
-[TokoBoss]
->People walking around with Bedabots by their side tend to be snooty pricks, not car mechanics.
-|18_35_28>Still, you did well!
->Say, you're that intern I onboarded last week, aren't you?
->Colo-nay, or something, right?
+[НачальникТоко]
+>Люди, ходящие с Bedabots по их стороне, склонны быть высокомерными придурками, а не механиками машин.
+|18_35_28>Тем не менее, вы хорошо сделали!
+>Скажите, вы тот стажер, которого я нанял на прошлой неделе, не так ли?
+>Коло-ней, или что-то в этом роде, правда?
 
-[Narrator]
->He...
->He doesn't even recognize you...
->After all of the hard work you've been putting in at the office...
->After going out of your way to fix his broken-down car...
->...he doesn't even know your name.
->Swallowing your pride, putting on your best fake smile, you laboriously correct him.
->Your last name is [b]Kone[/b].
+[Рассказчик]
+>Он...
+>Он даже не узнает вас...
+>После всей тяжелой работы, которую вы вложили в офис...
+>После того, как вы пошли на жертвы, чтобы починить его сломанную машину...
+>...он даже не знает вашего имени.
+>Проглатывая свою гордость, надевая свою лучшую фальшивую улыбку, вы исправляете его с трудом.
+>Ваша фамилия [b]Коне[/b].
 
-[TokoBoss]
-|18_35_29>Oh, yeah!
->Kone.
->Whatever.
-|18_35_30>Look, kid, I'm gonna be honest with you here.
->This job you're working?
->It's a dead end.
->Truth be told?
->These office internships are handed out as [b]punishments[/b].
->They grind you down and work you to the bone, leaving you dead-tired for little pay to boot.
->They're meant to drive people to quit.
->Heck, most interns end up leaving the city after just a day or two.
->Whoever assigned you this job, they really [b]hate[/b] your guts.
+[НачальникТоко]
+|18_35_29>Ох, да!
+>Коне.
+>Ладно.
+|18_35_30>Слушай, ребенок, я буду честен с тобой здесь.
+>Эта работа, на которой ты работаешь?
+>Это тупик.
+>Правда в том?
+>Эти офисные стажировки выдаются как [b]наказания[/b].
+>Они дробят вас и работают вас до кости, оставляя вас мертво-усталыми за маленькую оплату в довершение всего.
+>Они предназначены, чтобы заставить людей уволиться.
+>К черту, большинство стажеров в конце концов покидают город после всего дня или двух.
+>Кто бы ни назначил вам эту работу, они действительно [b]ненавидят[/b] вас.
 
-[Narrator]
->Well, yeah.
->There's no denying that.
->If you ever get your hands on that bitch of a Bedabot, you're gonna-
->-but anyway, why's he telling you all of this?
->It's not like you can just ask for a different job or anything.
+[Рассказчик]
+>Ну, да.
+>Нет никакого отрицания этого.
+>Если вы когда-нибудь получите руки на эту суку- Bedabot, вы собираетесь-
+>-но в любом случае, почему он говорит вам всё это?
+>Это не так, как будто вы можете просто попросить другую работу или что-то в этом роде.
 
-[TokoBoss]
-|18_35_31>That's where you're wrong, kiddo.
+[НачальникТоко]
+|18_35_31>Вот где вы неправы, малыш.
 
-[Narrator]
->Before you can ask for an explanation, your boss reaches over to the passenger-side glove compartment.
->Retrieving what appears to be a document of some sorts, he hands the envelope over to you.
-|18_35_32>Bewildered, you open up the wax-seal-stamped form, though before you have a chance to start reading, your boss explains.
+[Рассказчик]
+>Прежде чем вы сможете попросить объяснения, ваш босс достает до перчаточного ящика со стороны пассажира.
+>Извлекая то, что выглядит как документ каких-то видов, он передает вам конверт.
+|18_35_32>Сбитый с толку, вы открываете форму с печатью воском, хотя до того, как у вас есть шанс начать читать, ваш босс объясняет.
 
-[TokoBoss]
->That right there is a letter of recommendation.
->Consider it a promotion, of sorts.
->As of right now, you are no longer employed by Toko Data Incorporated.
->You take that form, and you bring it right back to the Azuki Recruitment Bureau.
->They'll have to find you something more dignified than fetching coffee for desk-jockeys!
->Tell'em I said you deserve better than that.
+[НачальникТоко]
+>То, что прямо там, это рекомендательное письмо.
+>Рассматривайте это как повышение, своего рода.
+>Сейчас вы больше не работаете в Toko Data Incorporated.
+>Вы берете эту форму и приносите её прямо в Бюро Подбора Персонала Azuki.
+>Они должны будут найти вам что-то более достойное, чем принесение кофе для сидения за столом!
+>Скажите им, что я сказал, что вы заслуживаете большего, чем это.
 
-[Narrator]
->Your eyes briefly scan the contents of the official-looking record.
->As far as you can tell, he isn't playing a prank on you.
->This stuff looks legit.
->Only now does reality slowly begin to settle in.
->You're finally getting a promotion!
->Overcome by joy, you let out a flabbergasted chuckle!
->You stammer out a thank you, receiving a slick wink in return.
+[Рассказчик]
+>Ваши глаза кратко сканируют содержание официального документа.
+>Насколько вы можете сказать, он не шутит с вами.
+>Эта вещь выглядит легитимной.
+>Только теперь реальность медленно начинает оседать.
+>Вы наконец-то получаете повышение!
+>Подавленный радостью, вы издаете ошеломленный смех!
+>Вы заикаетесь с благодарностью, получая в ответ коварный подмигивание.
 
-[TokoBoss]
-|18_35_33>Ah, don't mention it, kid.
->Truth be told, if you hadn't quit by next week, I was gonna fire you myself.
-|18_35_34>Y'see, I've got this deadbeat brat of a cousin living in the slums.
->He thinks working's for [i]losers[/i].
->That no-good punk's been mooching off of my money for way too long!
->His turn to get put through the wringer, if you catch my drift.
+[НачальникТоко]
+|18_35_33>Ах, не упоминайте об этом, ребенок.
+>Правда в том, если бы вы не уволиться на следующей неделе, я бы сам вас уволил.
+|18_35_34>Видите ли, у меня есть этот бездельник-племянник, живущий в трущобах.
+>Он думает, что работа для [i]неудачников[/i].
+>Этот плохой панк слишком долго жил за мой счет!
+>Его очередь пройти через прядильную машину, если вы улавливаете мой намек.
 
-[Narrator]
->Well then, you're glad you managed to catch your boss [i]before[/i] you got fired.
->You jokingly tell him to go easy on his cousin.
+[Рассказчик]
+>Ну что ж, вы рады, что смогли поймать вашего босса [i]до[/i] того, как вы были уволены.
+>Вы шутя говорите ему быть помягче к его племяннику.
 
-[TokoBoss]
->That lazy gangster deserves what's comin' to 'em!
-|18_35_35>But anyway, kid, I've gotta get going.
->Can't leave the missus waiting for too long, or she'll think I'm seeing another woman.
->You've heard her nag on the phone, eh?
->You know what she's like.
->If you ever need a quick dime, stop on by the office!
->Always room for a spirited young lad with a Bedabot of his own.
->Well, if you don't mind running around all day, that is!
+[НачальникТоко]
+>Этот ленивый гангстер заслуживает того, что ему полагается!
+|18_35_35>Но в любом случае, ребенок, мне нужно идти.
+>Не могу оставить миссис ждать слишком долго, или она подумает, что я вижу другую женщину.
+>Вы слышали, как она ворчит по телефону, да?
+>Вы знаете, какая она.
+>Если вам когда-нибудь понадобится быстрая монета, заходите в офис!
+>Всегда есть место для энергичного молодого парня с собственным Bedabot.
+>Ну, если вы не против бегать весь день, вот это да!
 
-[Narrator]
->With those words and a hearty chuckle, your [i]former[/i] boss revs the engine of his car.
-|18_35_36>You step away from the driver's seat window, and watch him drive off with a perplexed look on your face.
->Did you really just get promoted?
->Just like that?
+[Рассказчик]
+>С этими словами и веселым смехом, ваш [i]бывший[/i] босс заводит двигатель своей машины.
+|18_35_36>Вы отходите от окна водительского сиденья и смотрите, как он уезжает со сбитым с толку взглядом на вашем лице.
+>Вы действительно только что получили повышение?
+>Просто так?
 

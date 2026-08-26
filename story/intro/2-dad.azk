@@ -1,149 +1,149 @@
-[Narrator]
-|2_11_1>Dad and M0MM3 are seated next to each other in the living room.
->Your old man has a serious look on his face, which is quite unlike him.
->You can only barely recognize him without the typical, cheery smile on his face.
->M0MM3, on the other hand, looks cautiously optimistic, if a bit sentimental.
->The two are sending you mixed signals.
->Are you in some kind of trouble?
+[Рассказчик]
+|2_11_1>Папа и M0MM3 сидят рядом в гостиной.
+>У вашего старика серьезное выражение лица, что для него совсем не характерно.
+>Вы с трудом узнаёте его без типичной, веселой улыбки на лице.
+>M0MM3, с другой стороны, выглядит осторожно оптимистично, если немного сентиментально.
+Они подают вам смешанные сигналы.
+>Вы в какой-то беде?
 
-|2_11_2>Dad invites you to take a seat.
->Your immediate instinct is to ask if something's wrong.
+|2_11_2>Папа приглашает вас сесть.
+>Ваша первая мысль - спросить, что-то не так.
 
-[Dad]
->No, no.
+[Папа]
+>Нет, нет.
 
-[Narrator]
->Your father's voice is soothing and calming.
->He sighs deeply, looking to his Bedabot for support.
+[Рассказчик]
+>Голос вашего отца успокаивающий и умиротворяющий.
+>Он глубоко вздыхает, обращаясь за поддержкой к своему Bedabot.
 
-[Dad]
->Look, %FNAME%.
->Last night, M0M and I had a talk.
+[Папа]
+>Слушай, %FNAME%.
+>Вчера вечером M0M и я поговорили.
 
-[Narrator]
->The Bedabot nods, as if to confirm his statement.
+[Рассказчик]
+>Bedabot кивает, как бы подтверждающий его слова.
 
-[Dad]
->I've got something to confess to you.
->Now, this isn't easy for me to do, but you're all grown up now.
->You deserve to know the truth.
+[Папа]
+>Мне нужно вам признаться.
+>Теперь, это нелегко для меня сделать, но вы уже выросли.
+>Вы заслуживаете знать правду.
 
-[Narrator]
->You try your hardest to calm your nerves, entirely clueless as to what this could possibly be about.
+[Рассказчик]
+>Вы пытаетесь изо всех сил успокоить нервы, совершенно не имея представления, о чем это может быть.
 
-[Dad]
->The real reason as to why I never let you go to the city.
+[Папа]
+>Настоящая причина, по которой я никогда не позволял тебе пойти в город.
 
-[Narrator]
-|11_end>Phew. Well, that's a lot better than what you were imagining.
+[Рассказчик]
+|11_end>Фух. Ну, это гораздо лучше, чем то, что вы себе представляли.
 
-[Dad]
->You see, son, once upon a time, [b]I[/b] used to live in the city.
-|2_12_1>I was a low-ranking nobody, working overtime at a dead-end job to make ends meet.
->Not the most pleasant of times.
-|2_12_2>That changed, when I met your mother.
->While not quite a big-shot, she outranked me a dozen times over.
->Every night, after work, we'd go for drinks together at the bar.
->One thing led to another, and, well-
+[Папа]
+>Слушай, сын, когда-то [b]Я[/b] жил в городе.
+|2_12_1>Я был рядовым никем, работая сверхурочно на работе без перспектив, чтобы сводить концы с концами.
+>Не самые приятные времена.
+|2_12_2>Это изменилось, когда я встретил твою мать.
+>Хотя она не была большой шишкой, она превосходила меня в ранге дюжину раз.
+>Каждый вечер, после работы, мы ходили попить в бар.
+>Одно привело к другому, и, ну-
 
-[Narrator]
->Your father lets out a half-hearted chuckle, his eyes tearing up ever-so-slightly.
+[Рассказчик]
+>Ваш отец издает полубезучастный смех, его глаза слегка увлажняются.
 
-[Dad]
->Let's just say, that's how you came to be.
-|2_12_3>Anyway, as much as I hated my job, your mother had it a dozen times worse.
->She was constantly stressed out of her mind.
->Even late into her pregnancy, she was still neck-deep in paperwork from dawn to midnight.
->Day after day, she worked herself to the bone even more than I did.
->Things couldn't go on like that, so one day...
->...we decided to run away.
->To leave the city, and never look back.
+[Папа]
+>Давайте просто скажем, вот так вы и появились на свет.
+|2_12_3>Вообще, насколько я ненавидел свою работу, ваша мать имела её в десять раз хуже.
+>Она постоянно была в стрессе.
+>Даже поздно в её беременности, она все еще по уши в бумажной работе с рассвета до полуночи.
+>День за днем, она работала себя до кости даже больше, чем я.
+>Дела не могли продолжаться так, поэтому как-то раз...
+>...мы решили сбежать.
+>Оставить город и никогда не оглядываться.
 
-[Narrator]
->Dad pauses for a moment, perhaps to bask in the memories.
+[Рассказчик]
+>Папа делает паузу на мгновение, возможно, чтобы насладиться воспоминаниями.
 
-[Dad]
->So, we moved here.
->To this very farm.
-|2_12_4>She was so happy, to finally be able to relax.
->I took care of her as best I could.
->Treated her like a queen.
->She died while giving birth to you, but for the last few days of her life, the two of us were truly happy.
+[Папа]
+>Итак, мы переехали сюда.
+>На эту самую ферму.
+|2_12_4>Она была так счастлива, что наконец-то смогла расслабиться.
+>Я заботился о ней, как мог.
+>Обращался с ней как с королевой.
+>Она умерла, рождая вас, но в последние несколько дней её жизни мы с ней были по-настоящему счастливы.
 
-[Narrator]
-|2_12_5>Your father is having a hard time getting words out, audibly struggling to maintain his composure.
->Still, he is a strong man.
-|12_end>Swallowing deeply, firmly squeezing M0MM3's hand while letting out another sigh, he calms himself enough to continue.
+[Рассказчик]
+|2_12_5>Вашему отцу трудно произносить слова, он с трудом пытается сохранить самообладание.
+>Тем не менее, он сильный человек.
+|12_end>Глубоко глотая, крепко сжимая руку M0MM3 и снова вздыхая, он успокаивает себя достаточно, чтобы продолжить.
 
-[Dad]
-|2_13_1>The day after you were born, a parcel arrived at the farm.
->Your mother's severance package.
->I was almost too heartbroken to even sign for the delivery.
->In hindsight, I'm glad I did.
-|2_13_2>Inside of the box was M0MM3.
->Sent as a parting gift from her friends at the company, to help look after her child.
+[Папа]
+|2_13_1>На следующий день после вашего рождения на ферму пришла посылка.
+>Выходное пособие вашей матери.
+>Я был так разбит сердцем, что с трудом мог даже подписать за доставку.
+>Вспоминая, я рад, что сделал это.
+|2_13_2>Внутри коробки был M0MM3.
+>Отправлено в качестве прощального подарка от её друзей в компании, чтобы помочь позаботиться о её ребенке.
 
-[Narrator]
->So, M0MM3 was a gift from the Azuki Corporation?
->Was that the big revelation your father had to make?
->Silence washes over the room.
-|2_13_3>Dad's Bedabot cooingly rubs his back, encouraging him to continue.
->They had clearly talked about this beforehand, but still, he was having a hard time voicing his thoughts.
->You respectfully give him all the time he needs to continue.
->After a brief pause, your old man looks you right in the eye.
+[Рассказчик]
+>Итак, M0MM3 был подарком от корпорации Azuki?
+>Было ли это большим откровением, которое ваш отец должен был сделать?
+>Тишина накрывает комнату.
+|2_13_3>Bedabot папы ласково трёт его спину, поощряя его продолжить.
+>Они явно говорили об этом заранее, но тем не менее, ему было трудно высказать свои мысли.
+>Вы уважительно даете ему всё время, которое ему нужно для продолжения.
+>После короткой паузы, ваш старик смотрит вам прямо в глаза.
 
-[Dad]
->The reason I didn't want you to move to the city is because...
->...I didn't want you to end up like [i]me[/i].
->The last thing I want, is for you to live an unhappy life.
->I had hoped that keeping you here on the farm, would make you happier than anything the city has to offer.
->But, as always, M0M knew better than me.
+[Папа]
+>Причина, по которой я не хотел, чтобы ты переехал в город, в том, что...
+>...я не хотел, чтобы ты закончил как [i]я[/i].
+Последнее, чего я хочу, - это чтобы ты жил несчастливой жизнью.
+>Я надеялся, что удержание тебя здесь на ферме, сделает тебя счастливее, чем что-либо, что может предложить город.
+>Но, как всегда, M0M знала лучше меня.
 
-[Narrator]
-|2_13_4>The Bedabot is overjoyed to receive praise from her owner.
+[Рассказчик]
+|2_13_4>Bedabot в восторге от похвалы от своего владельца.
 
-[Dad]
->I have never been more joyful, than those few days I spent with your mother, right here in this very house.
->Those days would never have happened, had I not met her in the city.
->It would be wrong of me to deny you the opportunity to find similar happiness for yourself.
+[Папа]
+>Я никогда не был более радостным, чем те несколько дней, которые я провел с твоей матерью, прямо здесь, в этом самом доме.
+>Эти дни никогда бы не произошли, не встретись я с ней в городе.
+>Было бы неправильно с моей стороны лишать тебя возможности найти подобное счастье для себя.
 
-[Narrator]
->Another pause, this time to let his words sink in a bit.
+[Рассказчик]
+>Еще одна пауза, на этот раз, чтобы дать его словам осесть немного.
 
-[Dad]
-|2_13_5>What I'm saying, is that if you still [i]want[/i] to try your luck in the city...
->...I won't stand in your way, son.
+[Папа]
+|2_13_5>То, что я говорю, это то, что если ты всё ещё [i]хочешь[/i] попробовать свои силы в городе...
+>...я не встану у тебя на пути, сын.
 
-[Narrator]
->Despite his words, your father is clearly reluctant to see you go.
->In a way, you are all that he has left of your mother.
->And while you can understand that, going to the city has always been your dream.
->Even without saying a word, your old man knows that you've made up your mind.
+[Рассказчик]
+>Несмотря на его слова, ваш отец явно неохотно видит, как ты уходишь.
+>В каком-то смысле, вы - всё, что у него осталось от твоей матери.
+>И хотя вы можете понять это, поход в город всегда был вашей мечтой.
+>Даже без слова, ваш старик знает, что вы приняли свое решение.
 
-[Dad]
->Hah.
-|2_13_6>Like father, like son.
+[Папа]
+>Хах.
+|2_13_6>Каков отец, таков и сын.
 
-[Narrator]
->A single tear rolls down your father's cheek.
->You've never seen him cry before.
-|2_14_1>Reaching into his pocket, he produces not a handkerchief, but a thickly-stuffed envelope.
->He hands it over to you.
-|2_14_2>Confused, you open it up, to find it stuffed to the brim with cash.
->No way, you can't take this!
+[Рассказчик]
+>Одна слеза катится по щеке вашего отца.
+>Вы никогда не видели, чтобы он плакал раньше.
+|2_14_1>Достая в свой карман, он производит не платок, а плотно набитый конверт.
+>Он передает его вам.
+|2_14_2>Сбитый с толку, вы открываете его, чтобы найти его набитым до краев наличными.
+>Никак, ты не можешь взять это!
 
-[Dad]
->That's all the money your mother left us.
->Never spent a dime of it.
->I think she would have wanted you to have it.
->It's not a huge amount, but it should be enough of a down-payment to rent yourself a small apartment in a nice neighbourhood.
->Just promise me that, should you fall into the same trap I did, you'll come right back home, you hear?
+[Папа]
+>Это все деньги, которые ваша мать оставила нам.
+>Никогда не тратил ни цента из них.
+>Я думаю, она бы хотела, чтобы ты это имел.
+>Это не огромная сумма, но этого должно быть достаточно для аванса, чтобы арендовать себе небольшую квартиру в хорошем районе.
+>Просто пообещай мне, что, если ты попадешь в ту же ловушку, что и я, ты вернешься прямо домой, слышишь?
 
-[Narrator]
->Moved by his emotional speech, you sincerely promise your father that you will.
->From the bottom of your heart, you thank him.
-|2_14_3>In a touching moment, the three of you share a hug.
-|2_14_4>The next day, you set off for the city, looking to make your dreams come true.
->Looking to make your dad proud, and hoping to honor your mother's legacy.
+[Рассказчик]
+>Тронутый его эмоциональной речью, вы искренне обещаете вашему отцу, что сделаете.
+>От всего сердца вы благодарите его.
+|2_14_3>В трогательный момент вы трое делитесь объятиями.
+|2_14_4>На следующий день вы отправились в город, пытаясь осуществить свои мечты.
+>Стремясь сделать вашего папу гордым и надеясь почтить память вашей матери.
 
 

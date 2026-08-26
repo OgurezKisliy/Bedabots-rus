@@ -1,39 +1,39 @@
-[Narrator]
-|start>You wake up after a long, blissful nap with plenty of pleasant dreams to keep you company.
-|wake>You slowly rouse from your slumber, feeling the most rested you've ever been in your entire life.
->The luxurious bed, the constant supply of fresh, enriched air and your perfectly dim, sound-proof bedroom have all cumulated in some amazing sleep!
-|morning_shower>Well ahead of schedule, you have a morning shower and dress up for work.
-|breakfast>As promised, Red personally brings you breakfast, though she's too late for it to be breakfast in bed.
->Her self-brewed tea is incredible.
-|leave>Coffee, however?
-|coffee_exterior>You know just where to get your morning cup of that.
-|coffee_interior>Instead of heading straight for work, you stop by Bedabrew!
-|coffee_leave>Coco is overjoyed to see you, though she understands that you don't have time to stay.
-|coffee_hide>You get a disposable tumbler of caffeinated goodness to drink on the go.
->Delicious, as always!
-|work>At 9AM sharp, you arrive at the headquarters of Toko Data Incorporated, an Azuki subsidiary.
->Time for your first day of work in the big city!
+[Рассказчик]
+|start>Вы просыпаетесь после долгого, блаженного сна с множеством приятных снов, чтобы составить вам компанию.
+|wake>Вы медленно пробуждаетесь от своего сна, чувствуя себя самым отдохнувшим, когда-либо в вашей всей жизни.
+>Роскошная кровать, постоянный запас свежего, обогащенного воздуха и ваша идеально приглушенная, звукоизолированная спальня все накопились в некотором удивительном сне!
+|morning_shower>Значительно опережая график, вы принимаете утренний душ и одеваетесь на работу.
+|breakfast>Как и обещано, Ред лично приносит вам завтрак, хотя она опаздывает для того, чтобы это был завтрак в постели.
+>Её самозаваренный чай невероятен.
+|leave>Кофе, однако?
+|coffee_exterior>Вы знаете, где именно получить свою утреннюю чашку того.
+|coffee_interior>Вместо того, чтобы идти прямо на работу, вы заходите в Bedabrew!
+|coffee_leave>Коко в восторге от того, чтобы видеть вас, хотя она понимает, что у вас нет времени оставаться.
+|coffee_hide>Вы получаете одноразовый стаканчик кофеинового добра, чтобы пить на ходу.
+>Вкусно, как всегда!
+|work>В 9 утра точно, вы прибываете в штаб-квартиру Toko Data Incorporated, дочерней компании Azuki.
+>Время для вашего первого дня работы в большом городе!
 
 |triple_dots>. . .
 
->A few hours into your new job, you perfectly understand why this position was left open.
->Your orientation consisted of your disinterested boss telling you to download a floor plan onto your phone.
-|8_27_1>Ever since, you've been frantically bolting around from department to department.
-|8_27_2>You hand out mail, you relay messages between the different teams, you answer customer support calls, and you become well-versed in the usage of toilet plungers.
-|8_27_3>People aren't even interested in getting to know your name.
-|8_27_4>To them, you are [i]the intern[/i].
-|8_27_5>The office bitch, that they can shovel any unwanted task on to.
-|8_27_6>Even your nametag has your role front and center, with your actual name written underneath in tiny print.
-|8_27_7>You would never have imagined that all of your years of walking to school were to prepare you for running up and down flights of stairs in a high-rise building.
->Bet dad didn't have that in mind when he wouldn't let you take the tractor.
->Around noon, things finally calm down a bit, and you get to take a little break.
->That doesn't last for long.
-|8_27_8>Even before the majority of your [i]co-workers[/i] have returned from the lunch room, you're already being tasked to mop up a spill.
-|8_27_9>The afternoon is every bit as hectic as the morning was.
-|8_27_10>By the end of your shift, you are left tired, exhausted, dirty and weary.
-|27_end>You don't even have the energy left to stop by Bedabrew on your way home.
-|entry>Arriving at your apartment, you toss your clothing in the Bedabot-attended laundry basket, take a shower, and then melt away into the couch.
-|couch>The remainder of your evening is spent empty-mindedly staring at the television screen, already half-asleep.
-|bed>Before you can recover from your exhausted daze, it's already time to go to bed.
-|dim>At least your pillow's nice and soft...
+>Несколько часов в вашей новой работе, вы идеально понимаете, почему эта позиция была оставлена открытой.
+>Ваше ориентирование состояло из вашего безразличного босса, говорящего вам загрузить план этажа на ваш телефон.
+|8_27_1>С тех пор, вы безумно бегаете от отдела к отделу.
+|8_27_2>Вы раздаете почту, вы передаете сообщения между разными командами, вы отвечаете на звонки службы поддержки клиентов, и вы становитесь хорошо знакомым с использованием сантехнических вантузов.
+|8_27_3>Люди даже не заинтересованы в том, чтобы узнать ваше имя.
+|8_27_4>Для них вы [i]стажер[/i].
+|8_27_5>Офисная сука, на которую они могут скинуть любую нежелательную задачу.
+|8_27_6>Даже ваша табличка с именем имеет вашу роль спереди и в центре, с вашим настоящим именем, написанным снизу мелким шрифтом.
+|8_27_7>Вы бы никогда не представили, что все ваши годы ходьбы в школу были для того, чтобы подготовить вас для бега вверх и вниз по лестницам в высотном здании.
+Ставлю, папа не имел этого в виду, когда он не позволял вам взять трактор.
+Вокруг полудня, вещи наконец успокаиваются немного, и вы можете сделать небольшой перерыв.
+Это не длится долго.
+|8_27_8>Даже до того, как большинство ваших [i]коллег[/i] вернулись из столовой, вам уже поручено вытереть пролитое.
+|8_27_9>Послеобеденное время было таким же суетливым, как и утро.
+|8_27_10>К концу вашей смены, вы остаетесь усталыми, истощенными, грязными и изможденными.
+|27_end>У вас даже нет энергии, чтобы зайти в Bedabrew по пути домой.
+|entry>Прибыв в вашу квартиру, вы бросаете свою одежду в корзину для стирки, посещаемую Bedabot, принимаете душ, а затем таете в диван.
+|couch>Остаток вашего вечера проходит в пустом взгляде на экран телевизора, уже наполовину засыпая.
+|bed>Прежде чем вы можете восстановиться от вашего истощенного оцепенения, уже время идти в постель.
+|dim>Хотя бы ваша подушка приятная и мягкая...
 

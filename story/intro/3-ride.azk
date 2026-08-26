@@ -1,87 +1,87 @@
-[Narrator]
-|3_15_1>Your ride into the city is a bumpy one.
->The jaded Bedabot driving your taxi is clearly not used to traversing country-side roads.
-|3_15_2>She's barely tall enough to peer over the dashboard of the futuristic-looking car.
->Still, her skillful driving inspires confidence.
-|3_15_3>Every turn is made with impeccable, mechanical precision.
->Dirt paths soon turn into paved streets, which merge into local motorways.
->Before long, you're cruising down the highway, headed straight for the city.
->The second leg of your journey is far more tranquil than the first.
->The Bedabot at the wheel seems a lot more comfortable amidst the rising volume of traffic.
-|3_15_4>She effortlessly weaves through the gaps between cars, a far more competent driver than any human you've ever met.
->Then again, you're no expert on cars.
->You've helped your neighbour fix his pick-up truck a few times, but the only vehicle you've ever piloted yourself is your father's old tractor.
->You almost wrecked it, that one time the lifting arm got caught on a tree.
->Dad really let you have it for that one.
->He was [b]livid[/b]!
->M0MM3 had to intervene to calm him down.
->In a weird way, you're going to miss the farm life.
->But, hey, you owe it to yourself to chase your life-long dream.
->If things really don't end up panning out, you can always go back there.
+[Рассказчик]
+|3_15_1>Ваша поездка в город была тряской.
+>Уставший Bedabot, ведущий ваше такси, явно не привык к поездкам по сельским дорогам.
+|3_15_2>Она едва достаточно высока, чтобы заглянуть через панель приборов футуристически выглядящей машины.
+>Тем не менее, её искусное вождение вселяет уверенность.
+|3_15_3>Каждый поворот совершается с безупречной, механической точностью.
+>Грунтовые пути вскоре превращаются в асфальтированные улицы, которые сливаются в местные автострады.
+>Не долго думая, вы едете по шоссе, направляясь прямо в город.
+>Вторая часть вашего путешествия гораздо более спокойна, чем первая.
+>Bedabot за рулём выглядит гораздо более комфортно среди растущего объема движения.
+|3_15_4>Она без усилий проницает через пробелы между машинами, гораздо более компетентный водитель, чем любой человек, которого вы когда-либо встречали.
+>С другой стороны, вы не эксперт по машинам.
+>Вы помогли своему соседу починить его пикап несколько раз, но единственное транспортное средство, которым вы когда-либо управляли самостоятельно, это старый трактор вашего отца.
+>Вы почти разбили его, в тот раз, когда подъемный рычаг застрял на дереве.
+>Папа действительно дал вам понять за это.
+>Он был [b]в бешенстве[/b]!
+>M0MM3 должна была вмешаться, чтобы успокоить его.
+>Странно, но вы будете скучать по жизни на ферме.
+>Но, эй, вы должны погнаться за своей мечтой всей жизни.
+>Если дела действительно не сложатся, вы всегда можете вернуться туда.
 
-|3_16_1>Traffic clears up a little as you reach the outskirts of the city itself.
->Mintai's streets are world-famous for being devoid of congestion.
->During your final year at school, you wrote a brief paper on the matter.
-|3_16_2>Due to the ingenious way the city is built, just about everything anyone could ever need is always within walking distance, no matter where you are.
->Despite being heavily invested in the car manufacturing industry, Azuki Corporation actively encourages its employees to stay in shape.
->Huh.
->Come to think of it, that sounds eerily similar to your dad making you walk to school every day.
->At least you're well-prepared for that aspect of city life.
+|3_16_1>Движение немного утихает, когда вы достигаете окраин самого города.
+>Улицы Минтая всемирно известны тем, что лишены заторов.
+>Во время вашего последнего года в школе, вы написали краткую работу по этому вопросу.
+|3_16_2>Из-за гениального способа, которым построен город, почти всё, что кто-либо когда-либо мог нуждаться, всегда находится в пределах пешей доступности, независимо от того, где вы находитесь.
+>Несмотря на то, что корпорация Azuki активно инвестирует в автомобильную промышленность, она активно поощряет своих сотрудников поддерживать форму.
+>Хм.
+>Придя к мысли, это звучит пугающе похоже на то, как ваш папа заставлял вас ходить в школу каждый день.
+>По крайней мере, вы хорошо подготовлены к этому аспекту городской жизни.
 
->The closer you creep to your destination, the taller the high-rise buildings on either side of the street seem to grow.
->The same spires that endlessly beckoned and tempted you when you were a kid.
->They look every bit as impressive up-close.
->You must be cutting straight through the center of the city!
-|3_16_3>Indeed, your eyes open wide in amazement, as the taxi drives by the very headquarters of Azuki Corporation!
->Gold-veined black-marble steps lead up to a massive, luxurious skyscraper.
->This is the beating heart of Mintai, where the technologies of the future are being shaped.
->Only a select few of the wealthiest people in the world have ever seen the exclusive top floor of this quantum-age megacomplex.
->Even the lower levels carry with them a grandeur and prestige that simply isn't found anywhere else in the world.
->Your hope is that, one day, when you've truly [i]made it[/i], you'll have your very own office in here.
->Heck, who knows, maybe you'll even make it to the top?
+>Чем ближе вы подходите к месту назначения, тем выше кажутся небоскребы по обе стороны улицы.
+>Те же шпили, которые бесконечно манили и соблазняли вас, когда вы были ребенком.
+>Они выглядят не менее впечатляюще вблизи.
+>Вы должны быть прокладывая путь прямо через центр города!
+|3_16_3>Действительно, ваши глаза открываются широко в изумлении, когда такси проезжает мимо самой штаб-квартиры корпорации Azuki!
+>Мраморные ступени с золотыми прожилками ведут к массивному, роскошному небоскребу.
+>Это бьющееся сердце Минтая, где формируются технологии будущего.
+>Только избранные из самых богатых людей в мире когда-либо видели эксклюзивный верхний этаж этого мегасооружения квантовой эпохи.
+>Даже нижние уровни несут в себе величие и престиж, которые просто не найдены нигде больше в мире.
+>Ваша надежда в том, что, как-то раз, когда вы действительно [i]сделаете это[/i], у вас будет свой собственный офис здесь.
+>К черту, кто знает, возможно, вы даже доберетесь до верха?
 
->Sightseeing loosens your lips.
->When your taxi comes to a halt at yet another red light, you decide to ask your driver a few questions.
->You haven't really spoken a word since you boarded the vehicle, lost in thought for most of the journey.
->To change that, you ask her if she's got any pointers for someone new to the city.
->Y'know, any local customs you should be aware of, or any hotspots you should check out.
->For the first time since you departed, the Bedabot turns her head to face you, an unamused look on her face.
+>Осмотр достопримечательностей развязывает вам язык.
+>Когда ваше такси останавливается на еще одном красном свете, вы решаете задать своему водителю несколько вопросов.
+>Вы действительно не сказали ни слова с тех пор, как сели в транспортное средство, погруженные в размышления большую часть путешествия.
+>Чтобы изменить это, вы спрашиваете её, есть ли у неё какие-либо указатели для кого-то нового в городе.
+>Знаете ли, любые местные обычаи, о которых вы должны знать, или любые горячие точки, которые вы должны проверить.
+>В первый раз с тех пор, как вы отбыли, Bedabot поворачивает голову, чтобы посмотреть на вас, с недовольным выражением на лице.
 
-[TaxiUnknown]
->I've got one solid piece of advice for you.
->Whatever you do...
-|3_16_4>...don't become a taxi driver.
+[ТаксиНеизвестно]
+>У меня есть один надежный совет для вас.
+>Что бы вы ни делали...
+|3_16_4>...не становитесь водителем такси.
 
-[Narrator]
->A small smile creeps onto the robot's face, as she turns her attention back towards the road.
->Revving the engine serves to conceal a slight chuckle.
->You end up feeling like you're at the butt of a joke that you don't quite understand.
->At the same time, you reckon that's about the most useful hint you'll be getting out of her.
->Well, it's not like you were planning on starting your own taxi business any time soon.
->You awkwardly thank the Bedabot for the advice.
+[Рассказчик]
+>Маленькая улыбка крадется на лицо робота, когда она поворачивает свое внимание обратно к дороге.
+>Гудение двигателя служит для сокрытия легкого смеха.
+>Вы в итоге чувствуете, что вы в конце шутки, которую вы не до конца понимаете.
+>В то же время, вы полагаете, что это, вероятно, самый полезный совет, который вы получите от неё.
+>Ну, это не так, как будто вы планировали начинать свой собственный бизнес по такси в ближайшее время.
+>Вы неловко благодарите Bedabot за совет.
 
-[TaxiUnknown]
->Don't mention it.
->Next one'll cost'ya.
+[ТаксиНеизвестно]
+>Не упоминайте об этом.
+>Следующая обойдется вам.
 
-[Narrator]
-|3_17_1>Not too long after that remark, the car pulls into a temporary parking space.
->This is it.
->You've arrived.
->Apartment block Delta, class J.
->The only place in a quarter-mile radius that has a vacancy for you to fill.
->You step out of the taxi, and take a deep breath.
->Heh.
->Technology never ceases to amaze you.
->The air here is every bit as fresh as it was on the country-side.
->An artificially cultivated environment, that serves to stimulate the senses and broaden the mind.
->It really is everything the brochures advertised and then some.
+[Рассказчик]
+|3_17_1>Не слишком долго после этого замечания, машина въезжает на временное парковочное место.
+>Вот оно.
+>Вы прибыли.
+>Жилой блок Дельта, класс J.
+>Единственное место в радиусе четверти мили, которое имеет вакансию, которую вы можете заполнить.
+>Вы выходите из такси и делаете глубокий вдох.
+>Хех.
+>Технологии никогда не перестают удивлять вас.
+>Воздух здесь такой же свежий, как и на сельской местности.
+>Искусственно культивируемая среда, которая служит для стимуляции чувств и расширения ума.
+>Это действительно всё, что рекламировали брошюры, и даже больше.
 
-|3_17_2>DR1V3 gets out of the cab, to help you get your luggage from the trunk.
-|taxi_pay>Once you've retrieved your belongings, you render payment for the trip, and the two of you part ways.
->You have a feeling you'll be seeing her again in the future.
->After all, it's only a matter of time until you need to go somewhere your feet can't carry you.
->For now, you turn your attention towards the apartment complex.
->Your new home.
+|3_17_2>DR1V3 выходит из такси, чтобы помочь вам получить ваш багаж из багажника.
+|taxi_pay>Как только вы получили свои вещи, вы оплачиваете поездку, и вы расходитесь.
+>У вас есть чувство, что вы увидите её снова в будущем.
+>В конце концов, это только вопрос времени, пока вам не нужно будет пойти в место, куда ваши ноги не могут вас доставить.
+>На данный момент вы обращаете свое внимание на жилой комплекс.
+>Ваш новый дом.
 
 

@@ -1,46 +1,46 @@
-[Narrator]
-|27_1>Rivet's driving is impeccable.
- She weaves through traffic with little effort, despite the rain-slick roads.
- Try as you may, you are unable to properly study the Bedabot's skilled chauffeuring.
-|27_2>Not having seen you in a couple of days,
- Coco has all sorts of things to tell you about.
->It's almost impossible to pay attention to your boss' driving.
- The coffee-making cutie's chatter is too endearing to ignore!
- You guess she's just a little overexcited to see you again.
-|27_4>Thankfully, Rivet doesn't really seem to care that you aren't able to focus.
- Her eyes are set solely on the road, and for good reason.
- Perhaps that can serve as your first lesson.
->Feeling like you've learned at least something,
- you casually ask Coco why she's heading to city hall.
+[Рассказчик]
+|27_1>Вождение Ривет безупречно.
+Она плетется через движение с минимальными усилиями, несмотря на скользкие дождем дороги.
+Хотя вы и пытаетесь, вы не можете должным образом изучать искусственное вождение Bedabot.
+|27_2>Не видя вас пару дней,
+Коко имеет все виды вещей, о которых она может вам рассказать.
+>Почти невозможно обратить внимание на вождение вашего босса.
+Разговоры милой, готовящей кофе, слишком очаровательны, чтобы их игнорировать!
+Вы полагаете, что она просто немного слишком взволнована, чтобы снова увидеть вас.
+|27_4>К счастью, Ривет, похоже, действительно не заботится о том, что вы не можете сфокусироваться.
+Её глаза направлены исключительно на дорогу, и для хорошей причины.
+Возможно, это может служить вашим первым уроком.
+>Чувствуя, что вы научились хотя бы чему-то,
+вы неформально спрашиваете Коко, почему она направляется в ратушу.
 
-[Coffee]
-|27_6>I've got a meeting with the city council!
- It's going to be suuuper important!
- They're revising my business license.
-|27_7>I'm gonna ask if Bedabrew can stay open for longer.
- Maybe then, I'll be able to compete with the other coffee shops. ♪
- I'm so excited, I'll finally be able to stand a chance! ♪♪
+[Кофе]
+|27_6>У меня встреча с городским советом!
+Это будет супер-важно!
+Они пересматривают мою бизнес-лицензию.
+|27_7>Я собираюсь спросить, может ли Bedabrew оставаться открытым дольше.
+Может быть, тогда я смогу конкурировать с другими кофейнями. ♪
+Я так взволнована, я наконец смогу иметь шанс! ♪♪
 
-[Narrator]
-|27_8>Right as Coco finishes speaking,
- the taxi pulls into a parking lot
- adjacent to a large, bustling building.
->Mintai's city hall, better known as the central administration department.
- While not quite as decadent as Azuki's grandiose towers, it is no less important.
->This is where many of the more menial city matters are decided.
- Thousands of lower-ranked officials and clerks work here.
- Through countless meetings and appointments, they ensure the city runs smoothly.
->Recruited from the top ranks of this army of bureaucrats, is the city council.
- While far from the highest authority in Mintai, they oversee smaller businesses.
- Anything from hot-dog stands to convenience stores has to seek their approval.
+[Рассказчик]
+|27_8>Как раз когда Коко заканчивает говорить,
+такси въезжает на парковку
+рядом с большим, оживленным зданием.
+Ратуша Минтая, более известная как центральное административное управление.
+Хотя она не такая декадентская, как грандиозные башни Azuki, она не менее важна.
+Здесь решается множество более рутинных городских дел.
+Тысячи должностных лиц и клерков нижнего ранга работают здесь.
+Через бесчисленные встречи и назначения, они обеспечивают плавную работу города.
+>Набранные из высших рангов этой армии бюрократов, является городской совет.
+Хотя он далек от высшей власти в Минтае, они наблюдают за более мелкими предприятиями.
+Все, от хот-догов до магазинов, должно искать их одобрение.
 
-[Coffee]
-|27_12>Well, this is it!
- I won't be gone for long. ┫
- Wish me luck, %FNAME%! ♪
+[Кофе]
+|27_12>Ну, вот и всё!
+Я не буду отсутствовать надолго. ┫
+Пожелайте мне удачи, %FNAME%! ♪
 
-[Narrator]
-|27_13>With those words,
- Coco hops out of the car and steps into the rain,
- leaving you alone with your disgruntled instructor.
+[Рассказчик]
+|27_13>С этими словами,
+Коко выпрыгивает из машины и ступает под дождь,
+оставляя вас одного с вашим недовольным инструктором.
 

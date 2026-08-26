@@ -1,706 +1,706 @@
 {
-	"dialogue": [
-		{
-			"text": "Like this...?",
-			"probability": 150,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "Nya...",
-			"probability": 125,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "Nyan...",
-			"probability": 125,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "M-move my tail?┠",
-			"probability": 75,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "Shake my...what?",
-			"probability": 75,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "Spread my...what?",
-			"probability": 75,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "I feel so naked...",
-			"probability": 50,
-			"tags": ["SHOW"]
-		},
-		{
-			"text": "Do you like me?",
-			"probability": 50,
-			"tags": ["SHOW"]
-		},
-		
-		
-		
-		{
-			"text": "It's big...",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "So big...",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Master's...",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Master's...┻",
-			"probability": 25,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Will it fit?┠",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Smells good ┫",
-			"probability": 100,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Nya...",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Nyan...",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "So close...",
-			"probability": 100,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Are we gonna...?",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Are you gonna...?",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "It's throbbing ┿",
-			"probability": 75,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Put it in ┫",
-			"probability": 25,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "It's not gonna...",
-			"probability": 25,
-			"tags": ["HOVER"]
-		},
-		{
-			"text": "Be gentle...",
-			"probability": 50,
-			"tags": ["HOVER"]
-		},
-		
-		
-		
-		{
-			"text": "Just the tip...?",
-			"probability": 75,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Feels good ┻",
-			"probability": 75,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "So warm ┫",
-			"probability": 75,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "It's so warm...",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Master's...",
-			"probability": 100,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Master's...┻",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "A human's...",
-			"probability": 40,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "A human's...┻",
-			"probability": 20,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Put it in ┫",
-			"probability": 75,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "My first time┠",
-			"probability": 75,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Our first time ┻",
-			"probability": 75,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "More ┿",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Go deeper...",
-			"probability": 25,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "So thick...",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "It won't fit┠",
-			"probability": 25,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Way too big┠",
-			"probability": 25,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "No way...",
-			"probability": 25,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "%FNAME%...",
-			"probability": 100,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Master...",
-			"probability": 100,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "%FNAME% ┻",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Master ┻",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Nya...",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		{
-			"text": "Nyan...",
-			"probability": 50,
-			"tags": ["PROD"]
-		},
-		
-		
-		
-		{
-			"text": "Just the tip...?",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "My first time┠",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Our first time ┻",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Ah...",
-			"probability": 75,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Mhm...",
-			"probability": 75,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "More...",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Feels nice...",
-			"probability": 75,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Feels good...",
-			"probability": 75,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "More ┻",
-			"probability": 25,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Feels nice ┻",
-			"probability": 25,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Feels good ┻",
-			"probability": 25,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "So good...",
-			"probability": 75,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Go deeper...",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "So thick...",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "%FNAME%...",
-			"probability": 100,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Master...",
-			"probability": 100,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "%FNAME% ┻",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Master ┻",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Love you ┻",
-			"probability": 50,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Nya...",
-			"probability": 25,
-			"tags": ["TIP"]
-		},
-		{
-			"text": "Nyan...",
-			"probability": 25,
-			"tags": ["TIP"]
-		},
-		
-		
-		
-		{
-			"text": "That's only halfway?!",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "So deep!",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Keep going!",
-			"probability": 100,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Ah!",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "More!",
-			"probability": 75,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "More! ┻",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Faster!",
-			"probability": 75,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Faster! ┻",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Go deeper! ┫",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "So thick!",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Feels good ┻",
-			"probability": 75,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Feels great ┻",
-			"probability": 75,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "%FNAME% ┻",
-			"probability": 100,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Master ┻",
-			"probability": 100,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Love you ┻",
-			"probability": 75,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Love you! ┻",
-			"probability": 50,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Make me spark!",
-			"probability": 0,
-			"tags": ["LIGHT", "silly"]
-		},
-		{
-			"text": "Nya!",
-			"probability": 25,
-			"tags": ["LIGHT"]
-		},
-		{
-			"text": "Nyan!",
-			"probability": 25,
-			"tags": ["LIGHT"]
-		},
-		
-		
-		
-		{
-			"text": "Ah! ┫",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Ooh! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Yes! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Oh, yes! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Like that! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Make me yours! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "More! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Keep going! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "More! ┫",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Please! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Getting close! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Faster! ┻",
-			"probability": 75,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "So thick! ┫",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "So deep! ┫",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "So good! ┻",
-			"probability": 75,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "%FNAME%! ┻",
-			"probability": 100,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Master! ┻",
-			"probability": 100,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Love you!! ┻",
-			"probability": 75,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Love you! ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Are you about to...? ┫",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		{
-			"text": "Do it inside. ┻",
-			"probability": 50,
-			"tags": ["HEAVY"]
-		},
-		
-		
-		
-		{
-			"text": "I'm about to-!",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL1"]
-		},
-		{
-			"text": "Ah!! ┻┻┻┻",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL2"]
-		},
-		{
-			"text": "Ohhhh! ┻",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL3"]
-		},
-		{
-			"text": "Fill me! ┻",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL4"]
-		},
-		{
-			"text": "%FNAME%! ┻",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL5"]
-		},
-		{
-			"text": "Master...",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL6"]
-		},
-		{
-			"text": "...I love you ┻",
-			"probability": 100,
-			"tags": ["MUTUAL", "MUTUAL7"]
-		},
-		
-		
-		
-		{
-			"text": "You're about to-?!",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH1"]
-		},
-		{
-			"text": "Ohhhh! ┻",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH2"]
-		},
-		{
-			"text": "Yes!! ┻",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH3"]
-		},
-		{
-			"text": "Fill me! ┻",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH4"]
-		},
-		{
-			"text": "%FNAME%! ┻",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH5"]
-		},
-		{
-			"text": "Master! ┻",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH6"]
-		},
-		{
-			"text": "I love you ┻",
-			"probability": 100,
-			"tags": ["SELFISH", "SELFISH7"]
-		},
-		
-		
-		
-		{
-			"text": "So warm...┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "So full...┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Love you ┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "I love you ┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Master %FNAME% ┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "My master ┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "All yours ┻",
-			"probability": 100,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Seeing sparks...",
-			"probability": 50,
-			"tags": ["POSTMUTUAL"]
-		},
-		{
-			"text": "Go again? ┫",
-			"probability": 50,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Nya ┻",
-			"probability": 10,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Nyan ┻",
-			"probability": 10,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Nya ┫",
-			"probability": 10,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		{
-			"text": "Nyan ┫",
-			"probability": 10,
-			"tags": ["POSTMUTUAL", "POSTSELFISH"]
-		},
-		
-		
-		{
-			"text": "I love you.",
-			"probability": 100,
-			"tags": ["MIS1"]
-		}
-	]
-}
+		"dialogue": [
+			{
+				"text": "Так...?",
+				"probability": 150,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "Ня...",
+				"probability": 125,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "Нян...",
+				"probability": 125,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "П-подвигать хвостиком?┠",
+				"probability": 75,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "Трясти моим... чем?",
+				"probability": 75,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "Раздвинуть мои... что?",
+				"probability": 75,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "Я чувствую себя такой голой...",
+				"probability": 50,
+				"tags": ["SHOW"]
+			},
+			{
+				"text": "Ты мне нравишься?",
+				"probability": 50,
+				"tags": ["SHOW"]
+			},
+			
+			
+			
+			{
+				"text": "Оно большое...",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Такое большое...",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Мастера...",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Мастера...┻",
+				"probability": 25,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Влезет ли?┠",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Хорошо пахнет ┫",
+				"probability": 100,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Ня...",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Нян...",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Так близко...",
+				"probability": 100,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Мы что, собираемся...?",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Ты что, собираешься...?",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Он пульсирует ┿",
+				"probability": 75,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Вставь его ┫",
+				"probability": 25,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Оно не будет...",
+				"probability": 25,
+				"tags": ["HOVER"]
+			},
+			{
+				"text": "Будь нежным...",
+				"probability": 50,
+				"tags": ["HOVER"]
+			},
+			
+			
+			
+			{
+				"text": "Только кончик...?",
+				"probability": 75,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Приятно ┻",
+				"probability": 75,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Так тепло ┫",
+				"probability": 75,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Так тепло...",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Мастера...",
+				"probability": 100,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Мастера...┻",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Человеческого...",
+				"probability": 40,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Человеческого...┻",
+				"probability": 20,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Вставь его ┫",
+				"probability": 75,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Мой первый раз┠",
+				"probability": 75,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Наш первый раз ┻",
+				"probability": 75,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Ещё ┿",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Глубже...",
+				"probability": 25,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Так толсто...",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Не влезет┠",
+				"probability": 25,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Слишком большой┠",
+				"probability": 25,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Никак не получится...",
+				"probability": 25,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "%FNAME%...",
+				"probability": 100,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Мастер...",
+				"probability": 100,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "%FNAME% ┻",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Мастер ┻",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Ня...",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			{
+				"text": "Нян...",
+				"probability": 50,
+				"tags": ["PROD"]
+			},
+			
+			
+			
+			{
+				"text": "Только кончик...?",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Мой первый раз┠",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Наш первый раз ┻",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Ах...",
+				"probability": 75,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Мм...",
+				"probability": 75,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Ещё...",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Приятно...",
+				"probability": 75,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Хорошо...",
+				"probability": 75,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Ещё ┻",
+				"probability": 25,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Приятно ┻",
+				"probability": 25,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Хорошо ┻",
+				"probability": 25,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Так хорошо...",
+				"probability": 75,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Глубже...",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Так толсто...",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "%FNAME%...",
+				"probability": 100,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Мастер...",
+				"probability": 100,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "%FNAME% ┻",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Мастер ┻",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Люблю тебя ┻",
+				"probability": 50,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Ня...",
+				"probability": 25,
+				"tags": ["TIP"]
+			},
+			{
+				"text": "Нян...",
+				"probability": 25,
+				"tags": ["TIP"]
+			},
+			
+			
+			
+			{
+				"text": "Это только половина?!",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Так глубоко!",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Продолжай!",
+				"probability": 100,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Ах!",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Ещё!",
+				"probability": 75,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Ещё! ┻",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Быстрее!",
+				"probability": 75,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Быстрее! ┻",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Глубже! ┫",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Так толсто!",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Хорошо ┻",
+				"probability": 75,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Отлично ┻",
+				"probability": 75,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "%FNAME% ┻",
+				"probability": 100,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Мастер ┻",
+				"probability": 100,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Люблю тебя ┻",
+				"probability": 75,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Люблю тебя! ┻",
+				"probability": 50,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Заставь меня искрить!",
+				"probability": 0,
+				"tags": ["LIGHT", "silly"]
+			},
+			{
+				"text": "Ня!",
+				"probability": 25,
+				"tags": ["LIGHT"]
+			},
+			{
+				"text": "Нян!",
+				"probability": 25,
+				"tags": ["LIGHT"]
+			},
+			
+			
+			
+			{
+				"text": "Ах! ┫",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Ооо! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Да! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Ох, да! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Так! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Сделай меня своей! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Ещё! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Продолжай! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Ещё! ┫",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Пожалуйста! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Скоро кончу! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Быстрее! ┻",
+				"probability": 75,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Так толсто! ┫",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Так глубоко! ┫",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Так хорошо! ┻",
+				"probability": 75,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "%FNAME%! ┻",
+				"probability": 100,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Мастер! ┻",
+				"probability": 100,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Люблю тебя!! ┻",
+				"probability": 75,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Люблю тебя! ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Ты сейчас...? ┫",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			{
+				"text": "Сделай это внутри. ┻",
+				"probability": 50,
+				"tags": ["HEAVY"]
+			},
+			
+			
+			
+			{
+				"text": "Я сейчас-!",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL1"]
+			},
+			{
+				"text": "Ах!! ┻┻┻┻",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL2"]
+			},
+			{
+				"text": "Ооооо! ┻",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL3"]
+			},
+			{
+				"text": "Наполни меня! ┻",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL4"]
+			},
+			{
+				"text": "%FNAME%! ┻",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL5"]
+			},
+			{
+				"text": "Мастер...",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL6"]
+			},
+			{
+				"text": "...я люблю тебя ┻",
+				"probability": 100,
+				"tags": ["MUTUAL", "MUTUAL7"]
+			},
+			
+			
+			
+			{
+				"text": "Ты сейчас-?!",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH1"]
+			},
+			{
+				"text": "Ооооо! ┻",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH2"]
+			},
+			{
+				"text": "Да!! ┻",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH3"]
+			},
+			{
+				"text": "Наполни меня! ┻",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH4"]
+			},
+			{
+				"text": "%FNAME%! ┻",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH5"]
+			},
+			{
+				"text": "Мастер! ┻",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH6"]
+			},
+			{
+				"text": "Я люблю тебя ┻",
+				"probability": 100,
+				"tags": ["SELFISH", "SELFISH7"]
+			},
+			
+			
+			
+			{
+				"text": "Так тепло...┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Так полно...┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Люблю тебя ┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Я люблю тебя ┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Мастер %FNAME% ┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Мой мастер ┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Вся твоя ┻",
+				"probability": 100,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Вижу искры...",
+				"probability": 50,
+				"tags": ["POSTMUTUAL"]
+			},
+			{
+				"text": "Повторим? ┫",
+				"probability": 50,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Ня ┻",
+				"probability": 10,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Нян ┻",
+				"probability": 10,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Ня ┫",
+				"probability": 10,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			{
+				"text": "Нян ┫",
+				"probability": 10,
+				"tags": ["POSTMUTUAL", "POSTSELFISH"]
+			},
+			
+			
+			{
+				"text": "Я тебя люблю.",
+				"probability": 100,
+				"tags": ["MIS1"]
+			}
+		]
+	}
 

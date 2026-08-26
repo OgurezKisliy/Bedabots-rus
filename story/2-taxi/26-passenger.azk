@@ -1,107 +1,107 @@
-[Narrator]
-|26_1>Today is a rainy day.
- En route to Sampo Street, the sky erupts into a proper downpour.
-|26_2>When you get there, you find a familiar face smoking in the rain.
-|26_3>It's the robot girl who drove you into town!
-|26_4>You give her a friendly greeting!
+[Рассказчик]
+|26_1>Сегодня дождливый день.
+По пути на Улицу Сампо, небо erupts в настоящий ливень.
+|26_2>Когда вы туда прибываете, вы находите знакомое лицо, курящее под дождем.
+|26_3>Это девушка-робот, которая отвезла вас в город!
+|26_4>Вы даёте ей дружеское приветствие!
 
-[TaxiUnknown]
+[ТаксиНеизвестно]
 |26_5>. . .
 
-[Narrator]
-|26_6>Briefly eyeing you up-and-down, the Bedabot takes another slow drag of her smoke.
+[Рассказчик]
+|26_6>Кратко оглядывая вас сверху вниз, Bedabot делает ещё одну медленную затяжку своим дымом.
 
-[TaxiUnknown]
-|26_7>Get in the car.
+[ТаксиНеизвестно]
+|26_7>Садитесь в машину.
 
-[Narrator]
-|26_8>Her dreary tone leaves little room for discussion.
- With the smile wiped off of your face, you politely do as you are told.
-|hide_outside>As she settles into the driver's seat, you slip into the passenger side of the cab.
+[Рассказчик]
+|26_8>Её печальный тон оставляет мало места для обсуждения.
+С улыбкой, вытертой с вашего лица, вы вежливо делаете так, как вам сказано.
+|hide_outside>Когда она усаживается на водительское сиденье, вы проскальзываете на пассажирскую сторону такси.
 |26_10>. . .
->What follows is a bout of awkward silence, 
- only broken by the ever-persistent pitter-patter
- of rain against the roof and the windshield.
+>То, что следует, это приступ неловкого молчания,
+прерываемый только постоянно персистирующим цоканьем
+dожда по крыше и лобовому стеклу.
 >.....
->For the better half of a minute,
- the two of you sit next to each other in awkward silence,
- neither of you so much as speaking a single word.
->Maybe you should-
+>Более половины минуты,
+вы двое сидите рядом друг с другом в неловком молчании,
+ни один из вас даже не произнося ни слова.
+>Возможно, вы должны-
 
-[TaxiUnknown]
-|26_20>Haaaaah ┌
-|26_21>When I drove you into town,
- what's the one thing I told you [b]not[/b] to do?
+[ТаксиНеизвестно]
+|26_20>Хаааах ┌
+|26_21>Когда я везла вас в город,
+что та единственная вещь, которую я сказала вам [b]не[/b] делать?
 
-[Narrator]
-|26_22>Huh? When she drove you into town?
- You can't quite recall... feels like it's been a lifetime since then.
- You've really been through a lot this past week-and-a-half.
-|26_23>Your silence speaks volumes.
+[Рассказчик]
+|26_22>Хм? Когда она везла вас в город?
+Вы не совсем вспоминаете... кажется, это было вечность назад.
+Вы действительно прошли через многое за прошедшую неделю и полторы.
+|26_23>Ваше молчание говорит само за себя.
 
-[TaxiUnknown]
-|26_24>I told you [b]not[/b] to become a taxi driver.
+[ТаксиНеизвестно]
+|26_24>Я сказала вам [b]не[/b] становиться водителем такси.
 
-[Narrator]
-|26_25>Oh. Oh yeah!
- You kinda remember now.
-|26_26>Looks like you've inadvertently ended up doing the one thing she told you [b]not[/b] to do.
- In your defense, you didn't really have much of a say in the matter.
- You didn't choose this job, it was sort of [i]thrust upon you[/i].
-|26_27>You get the feeling that's not what your new boss would like to hear, though.
- You wisely decide not to argue with her.
->Instead, you end up asking the first question that comes to mind.
- Why not? What's so bad about being a taxi driver?
-|26_28>Another deep sigh of mixed defeat and exasperation tells you
- that your superior holds some deep-rooted feelings on the matter.
+[Рассказчик]
+|26_25>Ох. Ох, да!
+Вы вроде бы помните теперь.
+|26_26>Похоже, вы невольно сделали ту самую вещь, которую она сказала вам [b]не[/b] делать.
+В вашу защиту, у вас не было большого выбора в этом вопросе.
+Вы не выбирали эту работу, она была своего рода [i]навязана вам[/i].
+|26_27>Вы чувствуете, что это не то, что ваш новый босс хотел бы услышать, хотя.
+Вы мудрости решаете не спорить с ней.
+>Вместо этого, вы в конце концов задаете первый вопрос, который приходит в голову.
+Почему нет? Что такого плохого в том, чтобы быть водителем такси?
+|26_28>Ещё один глубокий вздох смешанной поражённости и разочарования говорит вам,
+что ваш superior имеет некоторые глубоко укоренившиеся чувства по этому вопросу.
 
-[TaxiUnknown]
-|26_29>If you [b]really[/b] need to know,
- FIRST of all, the BIGGEST thing,
- being a taxi driver is the MOST-
-|26_30>-ah, shit.
- There's our fare.
-|26_31>Keep your eyes in front.
- Don't talk to the passenger.
- Focus on my driving, and try to learn a thing or two.
+[ТаксиНеизвестно]
+|26_29>Если вы [b]действительно[/b] нужно знать,
+ПЕРВОЕ дело, ВЕЛИЧАЙШАЯ вещь,
+быть водителем такси - это ПОСЛЕДНЕЕ-
+|26_30>-ах, черт.
+Вот наш пассажир.
+|26_31>Держите глаза впереди.
+Не разговаривайте с пассажиром.
+Сосредоточьтесь на моей езде, и попытайтесь чему-то научиться.
 
-[Taxi]
-|26_32>Name's Rivet, by the way.
+[Такси]
+|26_32>Имя Ривет, кстати.
 
-[Narrator]
->Rivet must be eager to show off her skills.
- Her frown turns into a tiny smirk.
->You manage to utter your own name,
- right before the passenger-side rear door swings open.
+[Рассказчик]
+>Ривет, должно быть, желает показать свои навыки.
+Её хмурый взгляд превращается в крошечную ухмылку.
+>Вы удаётесь произнести своё собственное имя,
+прямо перед тем, как задняя дверь со стороны пассажира распахивается.
 
-[CoffeeUnknown]
-|26_35>Two-way trip to city hall, please!
- I've got a meeting to get to.
+[КофеНеизвестно]
+|26_35>Двусторонняя поездка в ратушу, пожалуйста!
+У меня встреча, на которую нужно попасть.
 
-[Narrator]
-|26_36>Wait a minute.
- You know that voice!
- Could it be...
+[Рассказчик]
+|26_36>Подождите минутку.
+Вы знаете этот голос!
+Не может быть...
 
-[Coffee]
-|26_37>%FNAME%? What are you doing here?
- Are you going to city hall, too?
+[Кофе]
+|26_37>%FNAME%? Что вы делаете здесь?
+Вы тоже идете в ратушу?
 
-[Narrator]
-|26_38>It's Coco!
- You eagerly explain that this is your new job!
- You're an assistant taxi driver now.
+[Рассказчик]
+|26_38>Это Коко!
+Вы с радостью объясняете, что это ваша новая работа!
+Вы теперь помощник водителя такси.
 
-[Coffee]
-|26_39>Wow! ♪ Already promoted?!
- That's amazing! ♪♪ I'm so happy for you!
- If I'd known, I'd have brought you a coffee.
+[Кофе]
+|26_39>Вау! ♪ Уже получили повышение?!
+Это потрясающе! ♪♪ Я так счастлива за вас!
+Если бы я знала, я бы принесла вам кофе.
 
-[Narrator]
-|26_40>Uh-oh.
- Rivet's disappointment is almost palpable,
- though she doesn't bother correcting your behavior.
->Rolling her eyes, she starts the car.
- The engine whirrs to life.
- She pulls out of the parking spot, and away you go!
+[Рассказчик]
+|26_40>Упс.
+Разочарование Ривет почти осязаемо,
+хотя она не беспокоится о том, чтобы исправить ваше поведение.
+>Закатывая глаза, она запускает машину.
+Двигатель оживает.
+Она выезжает с парковочного места, и в путь!
 

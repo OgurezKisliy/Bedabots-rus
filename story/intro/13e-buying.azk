@@ -1,89 +1,89 @@
-[Narrator]
->You strike up a conversation with one of the many salesmen around.
->Despite being an older guy, he clearly knows what he's talking about when it comes to Bedabots.
->He speaks with passion about the differences between the three models you're interested in.
->Nothing he says manages to change your mind, however.
-|pay>Within the span of a few minutes, your order for a discounted SH0CK/K1TTY has been placed.
->Happy with his sale -- even if it's just a cheap model -- the employee picks up the standby-mode Shockitty put on display in the showroom, and carries it over to the maintenance station.
-|13_33_1>After some brief configuration, a vaguely humanoid-looking set of automated mechanical machinery begins to perform a routine checkup on your chosen Bedabot.
+[Рассказчик]
+>Вы начинаете разговор с одним из многих продавцов вокруг.
+>Несмотря на то, что он старый парень, он явно знает, о чем говорит, когда дело доходит до Bedabot.
+>Он говорит с увлечением о разнице между тремя моделями, в которых вы заинтересованы.
+>Однако ничего, что он говорит, не меняет вашего мнения.
+|pay>В течение нескольких минут ваш заказ на скидочный SH0CK/K1TTY был размещен.
+>Довольный своей продажей - даже если это просто дешевая модель - сотрудник поднимает Shockitty в режиме ожидания, выставленную на демонстрацию в шоуруме, и несет её к станции обслуживания.
+|13_33_1>После некоторой краткой конфигурации, смутно гуманоидно выглядящий набор автоматизированного механического оборудования начинает выполнять рутинную проверку вашего выбранного Bedabot.
 
->The clerk disappears into one of many backrooms to fetch an accessory kit, allowing you to marvel at the advanced technology put on display.
->The maintenance machine autonomously brushes, cleans, polishes and lubricates every single last part of your Bedabot-to-be.
->Her limbs are detached from the central torso one-by-one, all bearings and joints given a thorough application of futuristic industrial lube.
->Unlike the sticky black stuff you're used to working with, this appears to be some kind of odourless, transparent, viscous liquid.
->According to a nearby information panel, it'll form into a slippery [i]gel[/i] once it starts to settle.
->An exceptionally smooth surface that'll last for decades to come, slickening locomotion and lessening wear.
->Wow, even the lube in Mintai is decades ahead of anything you've ever seen on the countryside!
+>Клерк исчезает в одну из многих задних комнат, чтобы принести набор аксессуаров, позволяя вам восхититься продвинутой технологией, выставленной на демонстрацию.
+Машина обслуживания автономно чистит, моет, полирует и смазывает каждую последнюю часть вашего будущего Bedabot.
+Её конечности отсоединяются от центрального торса по одной, все подшипники и суставы получают тщательное применение футуристической промышленной смазки.
+В отличие от липкой черной вещи, с которой вы привыкли работать, это, по-видимому, какая-то бесцветная, прозрачная, вязкая жидкость.
+Согласно информационной панели поблизости, она превратится в скользкий [i]гель[/i], как только начнет оседать.
+Особо гладкая поверхность, которая продлится десятилетиями, сглаживая движение и уменьшая износ.
+Вау, даже смазка в Минтае на десятилетия впереди всего, что вы когда-либо видели на сельской местности!
 
-|13_33_2>After the maintenance tool finishes its polishing pass, a few data-links are plugged into the still-dormant Bedabot.
->Her systems suddenly spring to life, extremities twitching and shuddering as streams of data flash across her retina-displays!
->According to the info stand, this is supposed to be part of the [i]boot sequence[/i].
->The standby robot and the maintenance machine are working in tandem to check the operational status of all of her parts.
->"This is to ensure your new companion won't come with any defects." or so the text you're reading assures.
->Exactly as the panel details, the showroom model's erratic motions soon come to a halt.
->A pleasant, feminine, robotic voice emanates not from the Bedabot, but from the maintenance machinery she's attached to.
+|13_33_2>После того как инструмент обслуживания завершает свой полировальный проход, несколько ссылок на данные подключаются к все еще спящему Bedabot.
+Её системы внезапно приходят в жизнь, конечности подергиваются и дрожат, когда потоки данных мелькают по её ретина-дисплеям!
+Согласно информационной стойке, это должно быть частью [i]последовательности загрузки[/i].
+Робот в режиме ожидания и машина обслуживания работают вместе, чтобы проверить рабочее состояние всех её частей.
+«Это чтобы убедиться, что ваш новый компаньон не будет иметь никаких дефектов», или так текст, который вы читаете, гарантирует.
+Точно как детали панели, непостоянные движения модели шоурума вскоре останавливаются.
+Приятный, женственный, роботизированный голос исходит не от Bedabot, а от машины обслуживания, к которой она прикреплена.
 
-[MaintenanceMachine]
->Startup check complete.
->All systems nominal.
->Thank you for choosing Azuki Maintenance Services.
+[МашинаОбслуживания]
+>Проверка запуска завершена.
+>Все системы в норме.
+>Спасибо, что выбрали сервисы обслуживания Azuki.
 
-[Narrator]
->With those words and a pneumatic hiss, the data link between the two robots is severed.
->The data-stream pops out of existence, leaving an empty void in its wake.
->For a few moments, the Bedabot falls silent, entirely still and unmoving, in utter peace and tranquility.
-|13_33_3>Then, a pair of pretty eyes slowly begin to light up, sentience gradually, yet tangibly awakening inside of the soft-synthetic shell.
-|unlock>Shockitty has successfully booted.
->Not just [i]any[/i] SH0CK/K1TTY.
->[b]Your[/b] Shockitty.
->Your very own Bedabot!
->You empty-mindedly stare at her in bewildered amazement.
+[Рассказчик]
+>С этими словами и пневматическим шипением, связь данных между двумя роботами прерывается.
+Поток данных исчезает из существования, оставляя пустоту на своем пути.
+В течение нескольких минут Bedabot замолкает, совершенно неподвижная и не двигающаяся, в абсолютном мире и спокойствии.
+|13_33_3>Затем пара красивых глаз медленно начинает загораться, сознание постепенно, но ощутимо пробуждается внутри мягкого синтетического корпуса.
+|unlock>Shockitty успешно загрузилась.
+>Не просто [i]любой[/i] SH0CK/K1TTY.
+>[b]Ваша[/b] Shockitty.
+>Ваш собственный Bedabot!
+>Вы пустомысленно смотрите на неё в сбитом с толку изумлении.
 
-|13_33_4>The salesman returns from the backroom, just in time to witness her take her first few steps out of the maintenance machine.
->Shockitty quietly takes in her surroundings, curiously looking around while softly stretching her limbs.
->You marvel at her pristine body, glinting, gleaming and shining in the dealership's sparkling light.
-|13_33_5>You admire her electrically conductive hands, fitted with removable, protective, red-colored finger-covers, like a pair of fashionable, insulating gloves.
-|13_33_6>You fawn all over the Bedabot's dainty, plug-heeled feet, tip-tapping across the showroom floor. 
->They look so cool!!
-|13_33_7>When she pivots to regard the clerk, you get a good look at her soft, synthetic rear, perfectly accentuated by a slender tail.
->She's everything you ever dreamed of and then some.
->The two of you haven't even spoken yet, but you're already more than certain that this is the best money you've ever spent.
-|13_33_8>That's when Shockitty turns to face you, her gorgeous blue eyes snapping you out of your daydreaming daze.
->You put on your biggest, best, most confident and heart-felt of smiles, trying to appear as kind-hearted as you possibly can.
+|13_33_4>Продавец возвращается из задней комнаты, как раз вовремя, чтобы стать свидетелем того, как она делает свои первые несколько шагов из машины обслуживания.
+Shockitty тихо осматривает свое окружение, любопытно оглядываясь, мягко растягивая свои конечности.
+Вы восхититесь её безупречным телом, сверкающим, блещущим и сияющим в искрящемся свете дилера.
+|13_33_5>Вы восхищаетесь её электропроводящими руками, оснащенными съемными, защитными, красного цвета напальчниками, как пара модных, изолирующих перчаток.
+|13_33_6>Вы обожаете изящные, на каблучках ноги Bedabot, цокая по полу шоурума. 
+>Они выглядят так круто!!
+|13_33_7>Когда она поворачивается, чтобы взглянуть на клерка, вы хорошо видите её мягкий, синтетический зад, идеально подчеркнутый тонким хвостом.
+Она - всё, о чем вы когда-либо мечтали, и даже больше.
+Вы двое даже еще не говорили, но вы уже более чем уверены, что это лучшие деньги, которые вы когда-либо тратили.
+|13_33_8>Вот тогда Shockitty поворачивается, чтобы посмотреть на вас, её красивые синие глаза вырывают вас из вашего состояния мечтательности.
+Вы надеваете свою самую большую, лучшую, самую уверенную и искреннюю улыбку, пытаясь выглядеть настолько добрым сердцем, насколько это возможно.
 
 >. . .
 
-|13_33_9>Shockitty's gaze falls upon a huge, muscular giant of a man, ominously towering over her, with a creepy, forced grin on his face.
->For an awkward split-second or two, she stares in disbelief at your massive frame, refusing to accept the data her eyes are relaying.
->Her once-neutral posture swiftly shifts to a more reserved one, her entire body starting to shiver and shake in abject horror!
->She squeals and mewls in shock, even her tail standing at attention as she is overcome by fear at the sight of her new [i]master[/i].
-|13_33_10>Beset by fright, the scared Bedabot retreats behind the cover of the Azuki clerk, hiding behind his legs.
->What just happened?
->Was it something you said?
->The salesman gives you an indifferent shrug.
->He's earned his keep.
->She's your problem now.
->Stepping away from the cowering cat, he puts her accessory kit on the counter, leaving you to figure out how to best approach your new companion.
-|13_33_11>Dropping down to a kneeling position, trying to look at least a little bit less intimidating, you extend your hand and call out for Shockitty.
->She has nothing to worry about!
->You're her new owner!
->You're going to play games together and go to work together, and have all sorts of fun!
->Your appeasement does not seem to be working.
->The Bedabot continues to shy away from you, frightened by your -- admittedly kind of poor -- first impression.
-|13_33_12>Unable to get through to her, you briefly consider your options.
->Do you ask the clerk for some fresh fish and a bowl of milk?
->Or maybe you can shine a laser pointer to divert her attention?
->Does the accessory kit come with any cat toys, or do you have to buy those separately?
+|13_33_9>Взгляд Shockitty падает на огромного, мускулистого гиганта мужчины, зловеще нависающего над ней, с жуткой, навязчивой ухмылкой на его лице.
+В течение неловкой доли секунды или двух, она смотрит с недоверием на ваш массивный корпус, отказываясь принять данные, которые передают её глаза.
+Её когда-то нейтральная поза быстро сдвигается к более сдержанной, её всё тело начинает дрожать и трястись в абсолютном ужасе!
+Она визжит и мяукает от шока, даже её хвост стоит настороже, когда она преодолевается страхом при виде своего нового [i]господина[/i].
+|13_33_10>Охваченная страхом, напуганный Bedabot отступает за прикрытие клерка Azuki, скрываясь за его ногами.
+Что только что произошло?
+Это было что-то, что вы сказали?
+Продавец дает вам безразличное пожатие плечами.
+Он заслужил своё содержание.
+Она ваша проблема теперь.
+Отступая от трясящейся кошки, он кладёт её набор аксессуаров на стойку, оставляя вам выяснить, как лучше всего подойти к вашему новому компаньону.
+|13_33_11>Опускаясь в положение на коленях, пытаясь выглядеть хотя бы немного менее пугающим, вы протягиваете свою руку и зовете Shockitty.
+Ей не о чем беспокоиться!
+Вы её новый владелец!
+Вы будете играть в игры вместе и идти на работу вместе, и иметь все виды веселья!
+Ваше успокоение, по-видимому, не работает.
+Bedabot продолжает уклоняться от вас, напуганный вашим - признаюсь, довольно плохим - первым впечатлением.
+|13_33_12>Не в состоянии донести до неё, вы кратко рассматриваете свои варианты.
+>Вы просите клерка о некоторой свежей рыбе и миске молока?
+>Или, возможно, вы можете светить лазерной указкой, чтобы отвлечь её внимание?
+>Набор аксессуаров поставляется с любыми игрушками для кошек, или вам нужно покупать их отдельно?
 
->As you ponder the situation some more, your thoughts drift to Coco, and how she'd deal with this situation.
->Wait a minute...
->That's it!
-|13_33_13>Coco!
->Once more, you take a knee.
->This time, you ask Shockitty if she'd like to come see a friend of yours.
->A fellow Bedabot, just like her!
->That last bit finally manages to snag her attention.
->Her ears turn towards you, slowly followed by the rest of her head.
->While still apprehensive, it seems like you've at least managed to intrigue the scaredy-cat.
->Time to see if Coco can help Shockitty realize that you're not a monster after all!
+>Пока вы размышляете о ситуации немного больше, ваши мысли блуждают к Коко и о том, как она справилась бы с этой ситуацией.
+Подождите минутку...
+Вот оно!
+|13_33_13>Коко!
+Еще раз, вы становитесь на колено.
+На этот раз вы спрашиваете Shockitty, не хотела бы она пойти увидеть друга вас.
+Другой Bedabot, точно как она!
+Последний кусок наконец справляется с тем, чтобы поймать её внимание.
+Её уши поворачиваются к вам, медленно следуя за остальной частью её головы.
+Хотя всё еще опасаясь, кажется, что вы, по крайней мере, справились с тем, чтобы заинтриговать напуганную кошку.
+Время увидеть, может ли Коко помочь Shockitty осознать, что вы не монстр после всего!
 
