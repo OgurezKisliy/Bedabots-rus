@@ -1,39 +1,39 @@
 
-## Комментарий.	Всё, что идёт после ## в строке, будет проигнорировано.
-[Shockitty]					## Имя персонажа. Применяет стандартизированные стили ко всему последующему тексту, пока не встретится новое имя персонажа.
->Вот что я говорю!	## Стандартная реплика. Будет отображена в соответствии со стилем текущего говорящего. Может содержать BBCode.
- Я тоже это говорю!		## Несколько реплик отображаются на новых строках в одном и том же текстовом поле.
->Это новое текстовое поле!		## Используй >, чтобы начать новый фрагмент текста.
->							## Это обозначает пустую, независимую реплику.
-|identifier>К этому можно программно привязаться!		## Идентификаторы позволяют привязывать код. Они не отображаются.
-[Narrator] |example>Это не работает!						## Любой текст после имени персонажа будет отброшен.
- 															## Пустые строки игнорируются.
->Твоё имя — %FNAME%.								## %FNAME% вставляет имя персонажа игрока.
-У тебя есть %CASH% иен наличными.								## %CASH% вставляет текущее количество денег персонажа игрока.
+## Commentary.	Anything past ## in a line will be ignored.
+[Shockitty]					## Character name. Applies standardized styles to all subsequent text until a new character name is encountered.
+>Вот что я говорю!	## A standard line of dialogue. Will be rendered according to the current speaker's style. May include BBcode.
+ Я также это говорю!		## Multiple lines of dialogue will be shown on new lines in the same textbox.
+>Это новый текстовый блок!		## Use > to start a new piece of text.
+>							## This indicates a blank, empty, standalone storyline.
+|identifier>К этому можно программно подключиться!		## Identifiers allow for code hooking. They will not be rendered.
+[Narrator] |example>This does not work!						## Any text after a character name will be discarded.
+															## Blank lines are ignored.
+>Ваше имя — %FNAME%.								## %FNAME% inserts the player character's first name.
+У вас при себе %CASH% иен.								## %CASH% inserts the player character's current amount of money.
 
-=>|question1|		## Это оператор перехода. Он привязывается к предыдущей строке и гарантирует, что следующей показанной строкой будет строка с идентификатором question1.
+=>|question1|		## This is a goto statement. It will attach to the previous line, and make sure the next line shown is the line with identifier question1.
 >Из-за оператора перехода эти три строки будут пропущены!
->Обрати внимание: последняя строка файла сюжета НЕ может содержать оператор перехода, так как он автоматически завершает сцену.
->Аналогично, первая строка файла сюжета тоже НЕ может содержать оператор перехода.
+>Обратите внимание: последняя строка файла сюжета НЕ может содержать оператор перехода — он автоматически завершает сцену.
+>Аналогично, первая строка файла сюжета также НЕ может содержать оператор перехода.
 
-|question1>Это вопрос с множественным выбором!									## Это то же самое, что и любая другая строка с идентификатором. Вопросом её делают три следующие строки, ссылающиеся на неё.
-+*|question1|=>|choice1| Это повторяемый выбор. 							## Он принадлежит question1 и ведёт к choice1. Он должен быть определён после question1.
--*|question1|=>|choice2| Это неповторяемый выбор. 						## Он останется, но будет заблокирован после использования. Он принадлежит question1 и ведёт к choice2.
-x*|question1|=>|choice3| Это выбор, который исчезнет после использования.		## Он принадлежит question1 и ведёт к choice3.
+|question1>Это вопрос с несколькими вариантами ответа!									## It's the same as any other line with an identifier. What makes it a choice, is the following three lines referencing it.
++*|question1|=>|choice1| Это повторяемый вариант выбора. 							## It belongs to question1, and leads to choice1. It must be defined after question1.
+-*|question1|=>|choice2| Это неповторяемый вариант выбора. 							## It will remain present, but be locked after use. It belongs to question1, and leads to choice2.
+x*|question1|=>|choice3| Это вариант выбора, который исчезнет после использования.					## It belongs to question1, and leads to choice3.
 
-|choice1>Это то, что покажется при выборе первого варианта.
+|choice1>Вот что покажется при выборе первого варианта.
 >Его можно увидеть несколько раз, потому что он возвращается к вопросу.
 =>|question1|
 
-|choice2>Это то, что покажется при выборе второго варианта.
->Его можно увидеть только раз, несмотря на возврат к вопросу.
+|choice2>Вот что покажется при выборе второго варианта.
+>Его можно увидеть только один раз, несмотря на возврат к вопросу.
 =>|question1|
 
-|choice3>Это то, что покажется при выборе третьего варианта.
->Его можно увидеть только раз, потому что он не возвращается к вопросу.
->Даже если бы он возвращался к вопросу, третий выбор уже отсутствовал бы.
+|choice3>Вот что покажется при выборе третьего варианта.
+>Его можно увидеть только один раз, потому что он не возвращается к вопросу.
+>Даже если бы он и возвращался к вопросу, третьего варианта выбора уже не было бы.
 
->abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
-abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
-abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
-abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyz abcdefghijklmnopqrtuvwxyzasdasd---
+>абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюяасдасд---
+абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюяасдасд---
+абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюяасдасд---
+абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюя абвгдеёжзийклмнопрстуфхцчшщъыьэюяасдасд---

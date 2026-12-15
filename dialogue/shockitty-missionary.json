@@ -1,37 +1,37 @@
 {
 	"dialogue": [
 		{
-			"text": "Вот так...?",
+			"text": "Так...?",
 			"probability": 150,
 			"tags": ["SHOW"]
 		},
 		{
-			"text": "Ня...",
+			"text": "Мя...",
 			"probability": 125,
 			"tags": ["SHOW"]
 		},
 		{
-			"text": "Нян...",
+			"text": "Мя-а...",
 			"probability": 125,
 			"tags": ["SHOW"]
 		},
 		{
-			"text": "Д-двигать хвостом?┠",
+			"text": "Д-двинуть мой хвост?┠",
 			"probability": 75,
 			"tags": ["SHOW"]
 		},
 		{
-			"text": "Размахивать...чем?",
+			"text": "Помашеть...чем?",
 			"probability": 75,
 			"tags": ["SHOW"]
 		},
 		{
-			"text": "Раздвинуть...что?",
+			"text": "Развести...что?",
 			"probability": 75,
 			"tags": ["SHOW"]
 		},
 		{
-			"text": "Я так беззащитна...",
+			"text": "Я себя так обнажённо чувствую...",
 			"probability": 50,
 			"tags": ["SHOW"]
 		},
@@ -44,7 +44,7 @@
 		
 		
 		{
-			"text": "Какой большой...",
+			"text": "Какой он большой...",
 			"probability": 75,
 			"tags": ["HOVER"]
 		},
@@ -54,37 +54,37 @@
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Господина...",
+			"text": "Хозяина...",
 			"probability": 75,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Господина...┻",
+			"text": "Хозяина...┻",
 			"probability": 25,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Влезет?┠",
+			"text": "Войдёт?┠",
 			"probability": 75,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Хорошо пахнет ┫",
+			"text": "Приятно пахнет ┫",
 			"probability": 100,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Ня...",
+			"text": "Мя...",
 			"probability": 75,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Нян...",
+			"text": "Мя-а...",
 			"probability": 75,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Уже почти...",
+			"text": "Так близко...",
 			"probability": 100,
 			"tags": ["HOVER"]
 		},
@@ -99,17 +99,17 @@
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Пульсирует ┿",
+			"text": "Он пульсирует ┿",
 			"probability": 75,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Всунь ┫",
+			"text": "Вставь его ┫",
 			"probability": 25,
 			"tags": ["HOVER"]
 		},
 		{
-			"text": "Не получится...",
+			"text": "Он не будет...",
 			"probability": 25,
 			"tags": ["HOVER"]
 		},
@@ -137,32 +137,32 @@
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Так тепло...",
+			"text": "Он такой тёплый...",
 			"probability": 50,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Господина...",
+			"text": "Хозяина...",
 			"probability": 100,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Господина...┻",
+			"text": "Хозяина...┻",
 			"probability": 50,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Человеческое...",
+			"text": "У человека...",
 			"probability": 40,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Человеческое...┻",
+			"text": "У человека...┻",
 			"probability": 20,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Всунь ┫",
+			"text": "Вставь его ┫",
 			"probability": 75,
 			"tags": ["PROD"]
 		},
@@ -187,12 +187,12 @@
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Такой толстый...",
+			"text": "Какой толстый...",
 			"probability": 50,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Не влезет┠",
+			"text": "Он не поместится┠",
 			"probability": 25,
 			"tags": ["PROD"]
 		},
@@ -202,7 +202,7 @@
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Не-а...",
+			"text": "Ничего себе...",
 			"probability": 25,
 			"tags": ["PROD"]
 		},
@@ -212,7 +212,7 @@
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Господин...",
+			"text": "Хозяин...",
 			"probability": 100,
 			"tags": ["PROD"]
 		},
@@ -222,17 +222,17 @@
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Господин ┻",
+			"text": "Хозяин ┻",
 			"probability": 50,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Ня...",
+			"text": "Мя...",
 			"probability": 50,
 			"tags": ["PROD"]
 		},
 		{
-			"text": "Нян...",
+			"text": "Мя-а...",
 			"probability": 50,
 			"tags": ["PROD"]
 		},
@@ -290,7 +290,7 @@
 			"tags": ["TIP"]
 		},
 		{
-			"text": "Хорошо ┻",
+			"text": "Приятно ┻",
 			"probability": 25,
 			"tags": ["TIP"]
 		},
@@ -305,7 +305,7 @@
 			"tags": ["TIP"]
 		},
 		{
-			"text": "Такой толстый...",
+			"text": "Какой толстый...",
 			"probability": 50,
 			"tags": ["TIP"]
 		},
@@ -315,7 +315,7 @@
 			"tags": ["TIP"]
 		},
 		{
-			"text": "Господин...",
+			"text": "Хозяин...",
 			"probability": 100,
 			"tags": ["TIP"]
 		},
@@ -325,7 +325,7 @@
 			"tags": ["TIP"]
 		},
 		{
-			"text": "Господин ┻",
+			"text": "Хозяин ┻",
 			"probability": 50,
 			"tags": ["TIP"]
 		},
@@ -335,12 +335,12 @@
 			"tags": ["TIP"]
 		},
 		{
-			"text": "Ня...",
+			"text": "Мя...",
 			"probability": 25,
 			"tags": ["TIP"]
 		},
 		{
-			"text": "Нян...",
+			"text": "Мя-а...",
 			"probability": 25,
 			"tags": ["TIP"]
 		},
@@ -353,7 +353,7 @@
 			"tags": ["LIGHT"]
 		},
 		{
-			"text": "Так глубоко!",
+			"text": "Как глубоко!",
 			"probability": 50,
 			"tags": ["LIGHT"]
 		},
@@ -393,7 +393,7 @@
 			"tags": ["LIGHT"]
 		},
 		{
-			"text": "Такой толстый!",
+			"text": "Какой толстый!",
 			"probability": 50,
 			"tags": ["LIGHT"]
 		},
@@ -403,7 +403,7 @@
 			"tags": ["LIGHT"]
 		},
 		{
-			"text": "Чудесно ┻",
+			"text": "Прекрасно ┻",
 			"probability": 75,
 			"tags": ["LIGHT"]
 		},
@@ -413,7 +413,7 @@
 			"tags": ["LIGHT"]
 		},
 		{
-			"text": "Господин ┻",
+			"text": "Хозяин ┻",
 			"probability": 100,
 			"tags": ["LIGHT"]
 		},
@@ -433,12 +433,12 @@
 			"tags": ["LIGHT", "silly"]
 		},
 		{
-			"text": "Ня!",
+			"text": "Мя!",
 			"probability": 25,
 			"tags": ["LIGHT"]
 		},
 		{
-			"text": "Нян!",
+			"text": "Мя-а!",
 			"probability": 25,
 			"tags": ["LIGHT"]
 		},
@@ -451,7 +451,7 @@
 			"tags": ["HEAVY"]
 		},
 		{
-			"text": "Ох! ┻",
+			"text": "О! ┻",
 			"probability": 50,
 			"tags": ["HEAVY"]
 		},
@@ -491,7 +491,7 @@
 			"tags": ["HEAVY"]
 		},
 		{
-			"text": "Прошу тебя! ┻",
+			"text": "Пожалуйста! ┻",
 			"probability": 50,
 			"tags": ["HEAVY"]
 		},
@@ -506,14 +506,14 @@
 			"tags": ["HEAVY"]
 		},
 		{
-			"text": "Такой толстый! ┫",
+			"text": "Какой толстый! ┫",
 			"probability": 50,
 			"tags": ["HEAVY"]
 		},
 		{
-			"text": "Так глубоко! ┫",
+			"text": "Как глубоко! ┫",
 			"probability": 50,
-		"tags": ["HEAVY"]
+			"tags": ["HEAVY"]
 		},
 		{
 			"text": "Так хорошо! ┻",
@@ -526,7 +526,7 @@
 			"tags": ["HEAVY"]
 		},
 		{
-			"text": "Господин! ┻",
+			"text": "Хозяин! ┻",
 			"probability": 100,
 			"tags": ["HEAVY"]
 		},
@@ -554,7 +554,7 @@
 		
 		
 		{
-			"text": "Я вот-вот—!",
+			"text": "Я вот-вот—",
 			"probability": 100,
 			"tags": ["MUTUAL", "MUTUAL1"]
 		},
@@ -564,7 +564,7 @@
 			"tags": ["MUTUAL", "MUTUAL2"]
 		},
 		{
-			"text": "Оххх! ┻",
+			"text": "Ох! ┻",
 			"probability": 100,
 			"tags": ["MUTUAL", "MUTUAL3"]
 		},
@@ -579,12 +579,12 @@
 			"tags": ["MUTUAL", "MUTUAL5"]
 		},
 		{
-			"text": "Господин...",
+			"text": "Хозяин...",
 			"probability": 100,
 			"tags": ["MUTUAL", "MUTUAL6"]
 		},
 		{
-			"text": "...я люблю тебя ┻",
+			"text": "...люблю тебя ┻",
 			"probability": 100,
 			"tags": ["MUTUAL", "MUTUAL7"]
 		},
@@ -597,7 +597,7 @@
 			"tags": ["SELFISH", "SELFISH1"]
 		},
 		{
-			"text": "Оххх! ┻",
+			"text": "Ох! ┻",
 			"probability": 100,
 			"tags": ["SELFISH", "SELFISH2"]
 		},
@@ -617,12 +617,12 @@
 			"tags": ["SELFISH", "SELFISH5"]
 		},
 		{
-			"text": "Господин! ┻",
+			"text": "Хозяин! ┻",
 			"probability": 100,
 			"tags": ["SELFISH", "SELFISH6"]
 		},
 		{
-			"text": "Я люблю тебя ┻",
+			"text": "Люблю тебя ┻",
 			"probability": 100,
 			"tags": ["SELFISH", "SELFISH7"]
 		},
@@ -635,7 +635,7 @@
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Я так полна...┻",
+			"text": "Я так наполнена...┻",
 			"probability": 100,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
@@ -645,17 +645,17 @@
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Я люблю тебя ┻",
+			"text": "Люблю тебя ┻",
 			"probability": 100,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Господин %FNAME% ┻",
+			"text": "Хозяин %FNAME% ┻",
 			"probability": 100,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Мой господин ┻",
+			"text": "Мой хозяин ┻",
 			"probability": 100,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
@@ -675,22 +675,22 @@
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Ня ┻",
+			"text": "Мя ┻",
 			"probability": 10,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Нян ┻",
+			"text": "Мя-а ┻",
 			"probability": 10,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Ня ┫",
+			"text": "Мя ┫",
 			"probability": 10,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
 		{
-			"text": "Нян ┫",
+			"text": "Мя-а ┫",
 			"probability": 10,
 			"tags": ["POSTMUTUAL", "POSTSELFISH"]
 		},
@@ -703,3 +703,4 @@
 		}
 	]
 }
+
